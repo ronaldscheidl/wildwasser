@@ -1,0 +1,89 @@
+{
+  "generatedAt": "2026-12-01T22:40:35Z",
+  "sections": 2802,
+  "byCountry": {
+    "CH": 313,
+    "DE": 687,
+    "FR": 1002,
+    "AT": 335,
+    "IT": 465
+  },
+  "byCountrySource": {
+    "AT:osm": 49,
+    "AT:rivermap": 286,
+    "CH:osm": 17,
+    "CH:rivermap": 296,
+    "DE:osm": 570,
+    "DE:rivermap": 117,
+    "FR:osm": 387,
+    "FR:rivermap": 615,
+    "IT:osm": 49,
+    "IT:rivermap": 416
+  },
+  "rivermap": 1730,
+  "osmKept": 1072,
+  "osmDroppedAsDuplicate": 146,
+  "withPath": 2735,
+  "withCalibration": 1522,
+  "pois": {
+    "hazard": 40,
+    "portage": 4,
+    "weir": 1
+  },
+  "poiCountries": {
+    "DE": 19,
+    "IT": 2,
+    "AT": 8,
+    "CH": 2,
+    "FR": 14
+  },
+  "osm": {
+    "AT": {
+      "file": "AT.json",
+      "gradedWays": 101,
+      "sections": 101,
+      "pois": 22,
+      "poisFromCenterExtract": 0
+    },
+    "DE": {
+      "file": "DE.json",
+      "gradedWays": 680,
+      "sections": 626,
+      "pois": 21
+    },
+    "CH": {
+      "file": "CH.json",
+      "gradedWays": 41,
+      "sections": 31,
+      "pois": 4
+    },
+    "IT": {
+      "file": "IT.json",
+      "gradedWays": 273,
+      "sections": 213,
+      "pois": 14
+    },
+    "FR": {
+      "file": "FR.json",
+      "gradedWays": 647,
+      "sections": 367,
+      "pois": 49
+    },
+    "weirs": 2,
+    "countryFix": {
+      "sectionsChanged": 177,
+      "sectionsDropped": 120,
+      "poisChanged": 15,
+      "poisDropped": 44
+    }
+  },
+  "gaugesLocated": 444,
+  "gaugeMatch": {
+    "atSections": 335,
+    "matched": 164,
+    "unmatched": 171,
+    "unitMatch": 58,
+    "medianKm": 3.1,
+    "p90Km": 12.8
+  }
+}

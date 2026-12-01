@@ -1,0 +1,28 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: var(--font-sans), "Source Sans 3", ui-sans-serif, sans-serif;
+  --font-display: var(--font-display), Georgia, serif;
+}
+
+html {
+  font-family: var(--font-sans), "Source Sans 3", ui-sans-serif, sans-serif;
+}
+
+body {
+  margin: 0;
+  background: #f4f1ea;
+  color: #1c1917;
+}
+
+.font-display {
+  font-family: var(--font-display), Georgia, serif;
+  font-weight: 560;
+  letter-spacing: -0.03em;
+}
+
+button,
+input,
+select {
+  font: inherit;
+}

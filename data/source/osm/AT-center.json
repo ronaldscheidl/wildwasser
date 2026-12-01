@@ -1,0 +1,2931 @@
+{
+  "version": 0.6,
+  "generator": "Overpass API 0.7.62.7 375dc00a",
+  "osm3s": {
+    "timestamp_osm_base": "2026-12-01T21:50:38Z",
+    "timestamp_areas_base": "2026-12-01T18:34:19Z",
+    "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
+  },
+  "elements": [
+
+{
+  "type": "node",
+  "id": 54566434,
+  "lat": 47.2855869,
+  "lon": 10.9859243,
+  "tags": {
+    "whitewater": "put_in;egress"
+  }
+},
+{
+  "type": "node",
+  "id": 54566664,
+  "lat": 47.2767565,
+  "lon": 10.9587205,
+  "tags": {
+    "whitewater": "put_in;egress"
+  }
+},
+{
+  "type": "node",
+  "id": 54592713,
+  "lat": 47.2177851,
+  "lon": 10.7533542,
+  "tags": {
+    "whitewater": "put_in"
+  }
+},
+{
+  "type": "node",
+  "id": 269875896,
+  "lat": 47.3769127,
+  "lon": 11.3654312,
+  "tags": {
+    "whitewater": "put_in"
+  }
+},
+{
+  "type": "node",
+  "id": 323746158,
+  "lat": 47.9127330,
+  "lon": 12.9558068,
+  "tags": {
+    "canoe": "yes",
+    "canoe:K1": "conditional",
+    "canoe:K2": "conditional",
+    "description": "Aufgelöste Sohlrampe, die mittig (Beschilderung folgen) durchfahren werden kann. Kann durch Ausstieg umgangen werden.",
+    "rapids": "1",
+    "waterway": "rapids",
+    "whitewater:hint": "stay_centered"
+  }
+},
+{
+  "type": "node",
+  "id": 408044676,
+  "lat": 47.4250011,
+  "lon": 10.5825816,
+  "tags": {
+    "name": "Forchach - Hängebrücke",
+    "whitewater": "put_in;egress"
+  }
+},
+{
+  "type": "node",
+  "id": 946050435,
+  "lat": 47.5769428,
+  "lon": 13.2675319,
+  "tags": {
+    "whitewater": "put_in;egress"
+  }
+},
+{
+  "type": "node",
+  "id": 1088101465,
+  "lat": 46.9267619,
+  "lon": 13.2031544,
+  "tags": {
+    "whitewater:section_grade": "3"
+  }
+},
+{
+  "type": "node",
+  "id": 1163400928,
+  "lat": 47.3848506,
+  "lon": 10.5570542,
+  "tags": {
+    "whitewater": "put_in"
+  }
+},
+{
+  "type": "node",
+  "id": 1164870865,
+  "lat": 47.2689261,
+  "lon": 10.3992526,
+  "tags": {
+    "name": "Bach Sportplatz",
+    "whitewater": "put_in;egress"
+  }
+},
+{
+  "type": "node",
+  "id": 1165429394,
+  "lat": 47.2525919,
+  "lon": 10.3225426,
+  "tags": {
+    "name": "Steeg/Walchen - Styrolerhof",
+    "whitewater": "put_in;egress"
+  }
+},
+{
+  "type": "node",
+  "id": 1194097168,
+  "lat": 47.2596530,
+  "lon": 10.8769959,
+  "tags": {
+    "whitewater": "put_in;egress"
+  }
+},
+{
+  "type": "node",
+  "id": 1194103301,
+  "lat": 47.1998532,
+  "lon": 10.8993917,
+  "tags": {
+    "whitewater": "put_in;egress"
+  }
+},
+{
+  "type": "node",
+  "id": 1313939564,
+  "lat": 47.6716338,
+  "lon": 15.1750199,
+  "tags": {
+    "name": "Weichselboden",
+    "whitewater": "egress"
+  }
+},
+{
+  "type": "node",
+  "id": 1313939594,
+  "lat": 47.7088284,
+  "lon": 15.2470625,
+  "tags": {
+    "whitewater": "put_in"
+  }
+},
+{
+  "type": "node",
+  "id": 1314068770,
+  "lat": 47.6670598,
+  "lon": 14.9862535,
+  "tags": {
+    "whitewater": "put_in"
+  }
+},
+{
+  "type": "node",
+  "id": 1315002179,
+  "lat": 47.6854714,
+  "lon": 14.9267226,
+  "tags": {
+    "name": "Fachwerk",
+    "whitewater": "put_in;egress",
+    "whitewater:put_in;egress": "rubble"
+  }
+},
+{
+  "type": "node",
+  "id": 1315002215,
+  "lat": 47.6980936,
+  "lon": 14.8741565,
+  "tags": {
+    "name": "Wasserlochklamm",
+    "whitewater": "restplace"
+  }
+},
+{
+  "type": "node",
+  "id": 1315002232,
+  "lat": 47.7124167,
+  "lon": 14.8307944,
+  "tags": {
+    "name": "Erzhalden",
+    "whitewater": "put_in;egress",
+    "whitewater:put_in;egress": "rubble"
+  }
+},
+{
+  "type": "node",
+  "id": 1368699234,
+  "lat": 47.5643463,
+  "lon": 13.7213691,
+  "tags": {
+    "whitewater": "egress"
+  }
+},
+{
+  "type": "node",
+  "id": 1382268606,
+  "lat": 47.6724888,
+  "lon": 14.7404095,
+  "tags": {
+    "name": "Weiberlauf",
+    "whitewater": "egress"
+  }
+},
+{
+  "type": "node",
+  "id": 1738337240,
+  "lat": 47.5889671,
+  "lon": 13.2841916,
+  "tags": {
+    "whitewater": "put_in;egress"
+  }
+},
+{
+  "type": "node",
+  "id": 1738374393,
+  "lat": 47.5883522,
+  "lon": 12.6950514,
+  "tags": {
+    "whitewater": "put_in;egress"
+  }
+},
+{
+  "type": "node",
+  "id": 1738374394,
+  "lat": 47.6028614,
+  "lon": 12.7042858,
+  "tags": {
+    "name": "Au",
+    "whitewater": "put_in;egress"
+  }
+},
+{
+  "type": "node",
+  "id": 1744024335,
+  "lat": 47.5737979,
+  "lon": 13.3851627,
+  "tags": {
+    "whitewater": "put_in"
+  }
+},
+{
+  "type": "node",
+  "id": 1747635430,
+  "lat": 47.2593216,
+  "lon": 10.8761251,
+  "tags": {
+    "whitewater": "put_in;egress"
+  }
+},
+{
+  "type": "node",
+  "id": 1747643238,
+  "lat": 47.1969321,
+  "lon": 10.9027900,
+  "tags": {
+    "whitewater": "put_in"
+  }
+},
+{
+  "type": "node",
+  "id": 1777107842,
+  "lat": 47.4028179,
+  "lon": 11.8224536,
+  "tags": {
+    "whitewater": "put_in;egress"
+  }
+},
+{
+  "type": "node",
+  "id": 1801025952,
+  "lat": 47.5801676,
+  "lon": 14.5544236,
+  "tags": {
+    "leisure": "slipway",
+    "name": "Gesäuse - Eisenbahnbrücke",
+    "operating": "car",
+    "operator": "www.rafting.at",
+    "whitewater": "put-in;egress"
+  }
+},
+{
+  "type": "node",
+  "id": 1836239239,
+  "lat": 47.6606410,
+  "lon": 12.7477557,
+  "tags": {
+    "name": "Unken, Camping am Steinpass",
+    "whitewater": "put_in"
+  }
+},
+{
+  "type": "node",
+  "id": 1836239246,
+  "lat": 47.6451535,
+  "lon": 12.7315482,
+  "tags": {
+    "name": "Unken",
+    "whitewater": "put_in;egress"
+  }
+},
+{
+  "type": "node",
+  "id": 1836239294,
+  "lat": 47.6271367,
+  "lon": 12.7223117,
+  "tags": {
+    "whitewater": "put_in"
+  }
+},
+{
+  "type": "node",
+  "id": 2054600438,
+  "lat": 47.6625850,
+  "lon": 12.4171947,
+  "tags": {
+    "canoe": "put_in",
+    "description": "Zugang über eine steinerne Rampe",
+    "whitewater": "put_in"
+  }
+},
+{
+  "type": "node",
+  "id": 2338390982,
+  "lat": 47.2565294,
+  "lon": 10.8705930,
+  "tags": {
+    "whitewater": "put_in;egress"
+  }
+},
+{
+  "type": "node",
+  "id": 2354462035,
+  "lat": 47.2408834,
+  "lon": 10.2829794,
+  "tags": {
+    "whitewater": "put_in"
+  }
+},
+{
+  "type": "node",
+  "id": 2354462039,
+  "lat": 47.3149634,
+  "lon": 10.4986092,
+  "tags": {
+    "whitewater": "put_in;egress"
+  }
+},
+{
+  "type": "node",
+  "id": 2354462040,
+  "lat": 47.3842769,
+  "lon": 10.5561968,
+  "tags": {
+    "description": "Schnelle Strömung auf der Kiesbank, kein richtiges Kehrwasser. Bei Ausstieg besser etwas Abstand zu den Mitpaddlern halten.",
+    "whitewater": "egress"
+  }
+},
+{
+  "type": "node",
+  "id": 2354462044,
+  "lat": 47.3846253,
+  "lon": 10.5572266,
+  "tags": {
+    "description": "Sehr hoher und wuchtiger Schwall. Evtl. vorher links anlanden und besichtigen. Leichtere Route rechts",
+    "name": "Wildsau",
+    "waterway": "hazard",
+    "whitewater:rapid_grade": "3",
+    "whitewater:rapid_name": "Wildsau"
+  }
+},
+{
+  "type": "node",
+  "id": 2354462046,
+  "lat": 47.4404738,
+  "lon": 10.6463877,
+  "tags": {
+    "description": "Beliebter Ausstieg der Wildwasserfahrer bei Weißenbach. Es wird selten weiter gepaddelt.",
+    "name": "Ehenbichl - Riedener Brücke",
+    "whitewater": "egress"
+  }
+},
+{
+  "type": "node",
+  "id": 2359541589,
+  "lat": 47.4462948,
+  "lon": 11.8885602,
+  "tags": {
+    "whitewater": "egress"
+  }
+},
+{
+  "type": "node",
+  "id": 2359541590,
+  "lat": 47.4807075,
+  "lon": 11.8659297,
+  "tags": {
+    "whitewater": "put_in;egress"
+  }
+},
+{
+  "type": "node",
+  "id": 2359541591,
+  "lat": 47.5009979,
+  "lon": 11.8964130,
+  "tags": {
+    "whitewater": "put_in;egress"
+  }
+},
+{
+  "type": "node",
+  "id": 2359541592,
+  "lat": 47.5383000,
+  "lon": 11.9162000,
+  "tags": {
+    "whitewater": "put_in;egress"
+  }
+},
+{
+  "type": "node",
+  "id": 2359541593,
+  "lat": 47.5505387,
+  "lon": 11.9040188,
+  "tags": {
+    "whitewater": "put_in"
+  }
+},
+{
+  "type": "node",
+  "id": 2360663972,
+  "lat": 47.1514790,
+  "lon": 11.8325730,
+  "tags": {
+    "name": "Kraftwerk Bösdornau",
+    "whitewater": "put_in"
+  }
+},
+{
+  "type": "node",
+  "id": 2360663973,
+  "lat": 47.1596591,
+  "lon": 11.8411143,
+  "tags": {
+    "description": "Fahrt beenden, es folgen ab 200m unfahbare Wehre!",
+    "name": "Gstan Brücke",
+    "whitewater": "egress"
+  }
+},
+{
+  "type": "node",
+  "id": 2362380941,
+  "lat": 47.0457200,
+  "lon": 11.3576800,
+  "tags": {
+    "name": "Gschnitz",
+    "whitewater": "put_in"
+  }
+},
+{
+  "type": "node",
+  "id": 2362380942,
+  "lat": 47.0917600,
+  "lon": 11.4652600,
+  "tags": {
+    "destination": "egress",
+    "est_width": "5",
+    "intermittent": "yes",
+    "name": "Steinach",
+    "note": "Oder whitewater=put_in falls Einstieg",
+    "waterway": "riverbed",
+    "whitewater": "egress"
+  }
+},
+{
+  "type": "node",
+  "id": 2925059678,
+  "lat": 47.6619558,
+  "lon": 12.4204777,
+  "tags": {
+    "canoe": "put_in",
+    "description": "Zugang über eine große Blocksteine",
+    "name": "Lofererbach",
+    "whitewater": "put_in"
+  }
+},
+{
+  "type": "node",
+  "id": 2939484644,
+  "lat": 46.6700139,
+  "lon": 12.9765984,
+  "tags": {
+    "whitewater": "egress"
+  }
+},
+{
+  "type": "node",
+  "id": 2939484646,
+  "lat": 46.6832559,
+  "lon": 12.8769631,
+  "tags": {
+    "whitewater": "put_in;egress"
+  }
+},
+{
+  "type": "node",
+  "id": 2939484647,
+  "lat": 46.7010962,
+  "lon": 12.7677001,
+  "tags": {
+    "whitewater": "put_in"
+  }
+},
+{
+  "type": "node",
+  "id": 3524169960,
+  "lat": 47.7025862,
+  "lon": 14.8654967,
+  "tags": {
+    "description": "Kajak Ein-/Ausstiegsstelle",
+    "name": "Schönau",
+    "slipway": "whitewater",
+    "whitewater": "put_in;egress"
+  }
+},
+{
+  "type": "node",
+  "id": 3594357273,
+  "lat": 47.6655133,
+  "lon": 15.1638647,
+  "tags": {
+    "name": "Weichselboden",
+    "whitewater": "put_in;egress"
+  }
+},
+{
+  "type": "node",
+  "id": 3747922253,
+  "lat": 47.6899232,
+  "lon": 14.7779191,
+  "tags": {
+    "name": "Saggraben",
+    "whitewater": "put_in;egress",
+    "whitewater:put_in;egress": "rubble"
+  }
+},
+{
+  "type": "node",
+  "id": 3747933135,
+  "lat": 47.6877312,
+  "lon": 14.8857397,
+  "tags": {
+    "name": "Petrus I",
+    "whitewater": "put_in;egress",
+    "whitewater:put_in;egress": "rubble"
+  }
+},
+{
+  "type": "node",
+  "id": 4210520382,
+  "lat": 47.5808133,
+  "lon": 14.5793249,
+  "tags": {
+    "name": "Bruckgraben",
+    "operator": "www.rafting.at",
+    "whitewater": "put-in;egress"
+  }
+},
+{
+  "type": "node",
+  "id": 4331290640,
+  "lat": 47.6479216,
+  "lon": 15.1077100,
+  "tags": {
+    "whitewater": "put-in;egress"
+  }
+},
+{
+  "type": "node",
+  "id": 4331290641,
+  "lat": 47.6578948,
+  "lon": 15.0495299,
+  "tags": {
+    "whitewater": "put-in;egress"
+  }
+},
+{
+  "type": "node",
+  "id": 4331290642,
+  "lat": 47.6634217,
+  "lon": 14.9889034,
+  "tags": {
+    "whitewater": "put-in;egress"
+  }
+},
+{
+  "type": "node",
+  "id": 4331290643,
+  "lat": 47.6694493,
+  "lon": 15.1718359,
+  "tags": {
+    "whitewater": "egress"
+  }
+},
+{
+  "type": "node",
+  "id": 4331290645,
+  "lat": 47.6870300,
+  "lon": 15.1606948,
+  "tags": {
+    "whitewater": "put-in;egress"
+  }
+},
+{
+  "type": "node",
+  "id": 4331290646,
+  "lat": 47.7024377,
+  "lon": 15.1642340,
+  "tags": {
+    "whitewater": "put-in"
+  }
+},
+{
+  "type": "node",
+  "id": 4331290665,
+  "lat": 47.7194324,
+  "lon": 15.1607270,
+  "tags": {
+    "whitewater": "put-in;egress"
+  }
+},
+{
+  "type": "node",
+  "id": 4331290666,
+  "lat": 47.7266395,
+  "lon": 15.2830988,
+  "tags": {
+    "whitewater": "put-in"
+  }
+},
+{
+  "type": "node",
+  "id": 4331290667,
+  "lat": 47.7624371,
+  "lon": 15.3099932,
+  "tags": {
+    "whitewater": "egress"
+  }
+},
+{
+  "type": "node",
+  "id": 4331290668,
+  "lat": 47.7673644,
+  "lon": 15.3445830,
+  "tags": {
+    "whitewater": "put-in;egress"
+  }
+},
+{
+  "type": "node",
+  "id": 4331290669,
+  "lat": 47.8056039,
+  "lon": 15.3570691,
+  "tags": {
+    "whitewater": "put-in"
+  }
+},
+{
+  "type": "node",
+  "id": 4679801693,
+  "lat": 47.6515705,
+  "lon": 12.4270096,
+  "tags": {
+    "canoe": "yes",
+    "canoe:K1": "conditional",
+    "canoe:K2": "conditional",
+    "description": "Sohlschwelle. Rechts befahrbar",
+    "whitewater:hint": "stay_right"
+  }
+},
+{
+  "type": "node",
+  "id": 4684070875,
+  "lat": 47.6211517,
+  "lon": 12.4648940,
+  "tags": {
+    "canoe": "put_in",
+    "description": "Mit Schildern \"Zum Einstieg\" beschriftet. Einstieg unter der Brücke. Über grobe, einzementierte Steine erreichbar.",
+    "name": "Hager-Brücke",
+    "whitewater": "put_in"
+  }
+},
+{
+  "type": "node",
+  "id": 4937244605,
+  "lat": 46.8236327,
+  "lon": 12.7629514,
+  "tags": {
+    "whitewater": "put_in;egress"
+  }
+},
+{
+  "type": "node",
+  "id": 4937252543,
+  "lat": 46.7902423,
+  "lon": 12.8743322,
+  "tags": {
+    "whitewater": "put_in;egress"
+  }
+},
+{
+  "type": "node",
+  "id": 4940683761,
+  "lat": 46.9213765,
+  "lon": 12.6018548,
+  "tags": {
+    "whitewater": "put_in;egress"
+  }
+},
+{
+  "type": "node",
+  "id": 4940695364,
+  "lat": 46.8711465,
+  "lon": 12.6769003,
+  "tags": {
+    "whitewater": "put_in;egress"
+  }
+},
+{
+  "type": "node",
+  "id": 4940711311,
+  "lat": 46.8002522,
+  "lon": 12.7448326,
+  "tags": {
+    "whitewater": "put_in;egress"
+  }
+},
+{
+  "type": "node",
+  "id": 6204166779,
+  "lat": 47.2795763,
+  "lon": 10.4143086,
+  "tags": {
+    "name": "Obergiblen-Schwimmbad",
+    "whitewater": "put_in;egress"
+  }
+},
+{
+  "type": "node",
+  "id": 6236027927,
+  "lat": 47.3801425,
+  "lon": 10.5506732,
+  "tags": {
+    "name": "Stanzach - Brücke nach Vorderhornbach",
+    "whitewater": "put_in;egress"
+  }
+},
+{
+  "type": "node",
+  "id": 6331274642,
+  "lat": 46.7850846,
+  "lon": 12.6841922,
+  "tags": {
+    "canoe": "yes",
+    "fixme": "not sure if this is a good egress, i had to climb the wall by the weir.",
+    "name": "easy egress prior to 6 weirs",
+    "waterway": "access_point",
+    "whitewater": "egress"
+  }
+},
+{
+  "type": "node",
+  "id": 6693338152,
+  "lat": 47.6798687,
+  "lon": 12.3946702,
+  "tags": {
+    "canoe": "put_in",
+    "description": "Letztmöglich Ausstiegsstelle vor der Klamm. Auch gut für Pausen",
+    "whitewater": "rest_area"
+  }
+},
+{
+  "type": "node",
+  "id": 7029879668,
+  "lat": 47.6634678,
+  "lon": 12.4003624,
+  "tags": {
+    "canoe": "yes",
+    "canoe:K1": "suitable",
+    "description": "Sohlschwelle. Rechts einfach befahrbar",
+    "whitewater:hint": "stay_right"
+  }
+},
+{
+  "type": "node",
+  "id": 7552605720,
+  "lat": 47.5791403,
+  "lon": 14.5588267,
+  "tags": {
+    "leisure": "slipway",
+    "name": "Gofer",
+    "whitewater": "put-in;egress"
+  }
+},
+{
+  "type": "node",
+  "id": 8756033929,
+  "lat": 46.8985689,
+  "lon": 13.5289385,
+  "tags": {
+    "whitewater": "put_in;egress",
+    "whitewater:egress": "yes",
+    "whitewater:put_in": "yes",
+    "whitewater:section_name": "Gmünd - Altersberg"
+  }
+},
+{
+  "type": "node",
+  "id": 8756033930,
+  "lat": 46.8076359,
+  "lon": 13.4962726,
+  "tags": {
+    "whitewater": "egress",
+    "whitewater:egress": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 8756033931,
+  "lat": 46.7227314,
+  "lon": 13.6377101,
+  "tags": {
+    "whitewater": "egress",
+    "whitewater:egress": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 8756033932,
+  "lat": 46.7442881,
+  "lon": 13.5888671,
+  "tags": {
+    "whitewater": "put_in;egress"
+  }
+},
+{
+  "type": "node",
+  "id": 8756033933,
+  "lat": 46.8700453,
+  "lon": 13.3210217,
+  "tags": {
+    "whitewater": "egress",
+    "whitewater:egress": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 8756033934,
+  "lat": 46.9030048,
+  "lon": 13.2585718,
+  "tags": {
+    "whitewater": "put_in;egress"
+  }
+},
+{
+  "type": "node",
+  "id": 8756033935,
+  "lat": 46.9301723,
+  "lon": 13.1987344,
+  "tags": {
+    "whitewater": "put_in;egress",
+    "whitewater:egress": "yes",
+    "whitewater:put_in": "yes",
+    "whitewater:section_grade": "2+;3",
+    "whitewater:section_name": "Obervellach - Campanula (Rottau)"
+  }
+},
+{
+  "type": "node",
+  "id": 8756033936,
+  "lat": 46.9833563,
+  "lon": 12.8778409,
+  "tags": {
+    "whitewater": "put_in"
+  }
+},
+{
+  "type": "node",
+  "id": 8756033937,
+  "lat": 46.9726855,
+  "lon": 12.8893610,
+  "tags": {
+    "whitewater": "put_in;egress"
+  }
+},
+{
+  "type": "node",
+  "id": 8756033938,
+  "lat": 46.8663159,
+  "lon": 12.8875613,
+  "tags": {
+    "whitewater": "egress"
+  }
+},
+{
+  "type": "node",
+  "id": 8756033939,
+  "lat": 46.8640016,
+  "lon": 12.9695524,
+  "tags": {
+    "whitewater": "put_in"
+  }
+},
+{
+  "type": "node",
+  "id": 8756033940,
+  "lat": 46.8903118,
+  "lon": 13.0470521,
+  "tags": {
+    "whitewater": "egress"
+  }
+},
+{
+  "type": "node",
+  "id": 8756033941,
+  "lat": 46.9326010,
+  "lon": 13.1122553,
+  "tags": {
+    "whitewater": "put_in;egress",
+    "whitewater:egress": "yes",
+    "whitewater:put_in": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 8790010844,
+  "lat": 46.9498137,
+  "lon": 13.6105794,
+  "tags": {
+    "whitewater": "put_in",
+    "whitewater:put_in": "yes",
+    "whitewater:section_grade": "3",
+    "whitewater:section_name": "Obere Lieser"
+  }
+},
+{
+  "type": "node",
+  "id": 8790010845,
+  "lat": 46.8501653,
+  "lon": 13.5008348,
+  "tags": {
+    "whitewater": "put_in;egress",
+    "whitewater:egress": "yes",
+    "whitewater:put_in": "yes",
+    "whitewater:section_grade": "3",
+    "whitewater:section_name": "Nickelbauerbrücke - Seebach"
+  }
+},
+{
+  "type": "node",
+  "id": 8790038620,
+  "lat": 46.9336474,
+  "lon": 13.0927300,
+  "tags": {
+    "whitewater": "put_in",
+    "whitewater:put_in": "yes",
+    "whitewater:section_grade": "3",
+    "whitewater:section_name": "Flattach - Obervellach"
+  }
+},
+{
+  "type": "node",
+  "id": 8952177463,
+  "lat": 47.4189603,
+  "lon": 13.7823586,
+  "tags": {
+    "whitewater": "egress"
+  }
+},
+{
+  "type": "node",
+  "id": 8952177464,
+  "lat": 47.4187634,
+  "lon": 13.7833878,
+  "tags": {
+    "whitewater": "put_in"
+  }
+},
+{
+  "type": "node",
+  "id": 9970677847,
+  "lat": 46.7799475,
+  "lon": 12.6463855,
+  "tags": {
+    "whitewater": "hazard"
+  }
+},
+{
+  "type": "node",
+  "id": 9970677848,
+  "lat": 46.7800469,
+  "lon": 12.6462132,
+  "tags": {
+    "waterway": "access_point",
+    "whitewater": "egress"
+  }
+},
+{
+  "type": "node",
+  "id": 9970677849,
+  "lat": 46.7798862,
+  "lon": 12.6466874,
+  "tags": {
+    "waterway": "access_point",
+    "whitewater": "put_in"
+  }
+},
+{
+  "type": "node",
+  "id": 9970679701,
+  "lat": 46.8334966,
+  "lon": 12.7481569,
+  "tags": {
+    "whitewater": "egress"
+  }
+},
+{
+  "type": "node",
+  "id": 9970712414,
+  "lat": 46.7853967,
+  "lon": 12.6866551,
+  "tags": {
+    "whitewater": "hazard"
+  }
+},
+{
+  "type": "node",
+  "id": 9970712415,
+  "lat": 46.7853772,
+  "lon": 12.6876671,
+  "tags": {
+    "whitewater": "hazard"
+  }
+},
+{
+  "type": "node",
+  "id": 9970712416,
+  "lat": 46.7853696,
+  "lon": 12.6883960,
+  "tags": {
+    "whitewater": "hazard"
+  }
+},
+{
+  "type": "node",
+  "id": 9970714917,
+  "lat": 46.7853473,
+  "lon": 12.6894404,
+  "tags": {
+    "whitewater": "hazard"
+  }
+},
+{
+  "type": "node",
+  "id": 9970714918,
+  "lat": 46.7853456,
+  "lon": 12.6896599,
+  "tags": {
+    "whitewater": "hazard"
+  }
+},
+{
+  "type": "node",
+  "id": 9970714919,
+  "lat": 46.7853295,
+  "lon": 12.6903416,
+  "tags": {
+    "whitewater": "hazard"
+  }
+},
+{
+  "type": "node",
+  "id": 9971411151,
+  "lat": 46.7792330,
+  "lon": 12.6410534,
+  "tags": {
+    "whitewater": "put_in"
+  }
+},
+{
+  "type": "node",
+  "id": 9971411156,
+  "lat": 46.8008060,
+  "lon": 12.7455243,
+  "tags": {
+    "name": "Einlauf",
+    "whitewater": "hazard"
+  }
+},
+{
+  "type": "node",
+  "id": 9971421823,
+  "lat": 46.7469179,
+  "lon": 12.9594938,
+  "tags": {
+    "whitewater": "egress"
+  }
+},
+{
+  "type": "node",
+  "id": 11928398121,
+  "lat": 47.6980813,
+  "lon": 14.8742068,
+  "tags": {
+    "whitewater": "put_in"
+  }
+},
+{
+  "type": "node",
+  "id": 12053348296,
+  "lat": 47.2836535,
+  "lon": 10.4350567,
+  "tags": {
+    "name": "Nikolausbrücke",
+    "waterway": "hazard",
+    "whitewater:description": "dangerous bridge post"
+  }
+},
+{
+  "type": "node",
+  "id": 12075194097,
+  "lat": 47.2598964,
+  "lon": 10.3712819,
+  "tags": {
+    "name": "Stockacher Brücke - Sulzl",
+    "whitewater": "put_in;egress"
+  }
+},
+{
+  "type": "node",
+  "id": 12075194099,
+  "lat": 47.2797394,
+  "lon": 10.4143094,
+  "tags": {
+    "bicycle": "yes",
+    "description": "Informationstafel Zum Naturpark Tiroler Lech (Wander, Radfahern, Wildwasser)",
+    "hiking": "yes",
+    "information": "guidepost",
+    "name": "Obergieblen Schwimmbad",
+    "operator": "Naturpark Tiroler Lech",
+    "ref": "D",
+    "tourism": "information",
+    "whitewater": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 12075194100,
+  "lat": 47.2595228,
+  "lon": 10.3722569,
+  "tags": {
+    "bicycle": "yes",
+    "description": "Informationstafel Zum Naturpark Tiroler Lech (Wander, Radfahern, Wildwasser)",
+    "hiking": "yes",
+    "information": "guidepost",
+    "name": "Stockacher Brücke - Sulzl",
+    "operator": "Naturpark Tiroler Lech",
+    "ref": "B",
+    "tourism": "information",
+    "whitewater": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 12075194101,
+  "lat": 47.2688268,
+  "lon": 10.3995813,
+  "tags": {
+    "bicycle": "yes",
+    "description": "Informationstafel Zum Naturpark Tiroler Lech (Wander, Radfahern, Wildwasser)",
+    "hiking": "yes",
+    "information": "guidepost",
+    "name": "Bach Sportplatz",
+    "operator": "Naturpark Tiroler Lech",
+    "ref": "C",
+    "tourism": "information",
+    "whitewater": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 12075194102,
+  "lat": 47.3352152,
+  "lon": 10.5357046,
+  "tags": {
+    "bicycle": "yes",
+    "description": "Informationstafel Zum Naturpark Tiroler Lech (Wander, Radfahern, Wildwasser)",
+    "hiking": "yes",
+    "information": "guidepost",
+    "name": "Elmen - Naturparkhaus",
+    "operator": "Naturpark Tiroler Lech",
+    "ref": "E",
+    "tourism": "information",
+    "whitewater": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 12075194103,
+  "lat": 47.3347701,
+  "lon": 10.5350113,
+  "tags": {
+    "name": "Elmen - Naturparkhaus",
+    "whitewater": "put_in;egress"
+  }
+},
+{
+  "type": "node",
+  "id": 12075194104,
+  "lat": 47.3553350,
+  "lon": 10.5461809,
+  "tags": {
+    "name": "Elmen/Martinau - Brücke nach Vorderhornbach",
+    "whitewater": "put_in;egress"
+  }
+},
+{
+  "type": "node",
+  "id": 12075194105,
+  "lat": 47.3555010,
+  "lon": 10.5461569,
+  "tags": {
+    "bicycle": "yes",
+    "description": "Informationstafel Zum Naturpark Tiroler Lech (Wander, Radfahern, Wildwasser)",
+    "hiking": "yes",
+    "information": "guidepost",
+    "name": "Elmen/Martinau - Brücke nach Vorderhornbach",
+    "operator": "Naturpark Tiroler Lech",
+    "ref": "F",
+    "tourism": "information",
+    "whitewater": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 12075194119,
+  "lat": 47.3800333,
+  "lon": 10.5509875,
+  "tags": {
+    "bicycle": "yes",
+    "description": "Informationstafel Zum Naturpark Tiroler Lech (Wander, Radfahern, Wildwasser)",
+    "hiking": "yes",
+    "information": "guidepost",
+    "name": "Stanzach - Brücke nach Vorderhronbach",
+    "operator": "Naturpark Tiroler Lech",
+    "ref": "G",
+    "tourism": "information",
+    "whitewater": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 12075194123,
+  "lat": 47.4215444,
+  "lon": 10.5851127,
+  "tags": {
+    "bicycle": "yes",
+    "description": "Informationstafel Zum Naturpark Tiroler Lech (Wander, Radfahern, Wildwasser)",
+    "hiking": "yes",
+    "information": "guidepost",
+    "name": "Forchach - Hängebrücke",
+    "operator": "Naturpark Tiroler Lech",
+    "ref": "H",
+    "tourism": "information",
+    "whitewater": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 12075194129,
+  "lat": 47.4392738,
+  "lon": 10.6468633,
+  "tags": {
+    "bicycle": "yes",
+    "description": "Informationstafel Zum Naturpark Tiroler Lech (Wander, Radfahern, Wildwasser)",
+    "hiking": "yes",
+    "information": "guidepost",
+    "name": "Ehenbichl - Riedener Brücke",
+    "operator": "Naturpark Tiroler Lech",
+    "ref": "J",
+    "tourism": "information",
+    "whitewater": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 14069146249,
+  "lat": 47.6887961,
+  "lon": 14.8832915,
+  "tags": {
+    "name": "Petrus II",
+    "whitewater": "put_in;egress",
+    "whitewater:put_in;egress": "rubble"
+  }
+},
+{
+  "type": "node",
+  "id": 14383722743,
+  "lat": 46.7860210,
+  "lon": 12.6931225,
+  "tags": {
+    "canoe": "yes",
+    "waterway": "access_point",
+    "whitewater": "put_in"
+  }
+},
+{
+  "type": "way",
+  "id": 4910889,
+  "center": {
+    "lat": 47.2246180,
+    "lon": 10.8491230
+  },
+  "tags": {
+    "name": "Ötztaler Ache",
+    "waterway": "river",
+    "whitewater:section_grade": "4"
+  }
+},
+{
+  "type": "way",
+  "id": 7266334,
+  "center": {
+    "lat": 47.2137599,
+    "lon": 10.7795731
+  },
+  "tags": {
+    "name": "Inn",
+    "waterway": "river",
+    "whitewater:section_grade": "3",
+    "whitewater:section_name": "Imster Schlucht"
+  }
+},
+{
+  "type": "way",
+  "id": 30535422,
+  "center": {
+    "lat": 47.6654830,
+    "lon": 15.0042376
+  },
+  "tags": {
+    "name": "Salza",
+    "source": "plan.at 2009",
+    "waterway": "river",
+    "whitewater:section_grade": "2-3",
+    "whitewater:section_name": "Brunner Wellen",
+    "width": "20"
+  }
+},
+{
+  "type": "way",
+  "id": 31066695,
+  "center": {
+    "lat": 47.2047377,
+    "lon": 10.8859974
+  },
+  "tags": {
+    "name": "Ötztaler Ache",
+    "waterway": "river",
+    "whitewater:section_grade": "4"
+  }
+},
+{
+  "type": "way",
+  "id": 40883265,
+  "center": {
+    "lat": 47.6236318,
+    "lon": 12.7177983
+  },
+  "tags": {
+    "boat": "no",
+    "name": "Saalach",
+    "waterway": "river",
+    "whitewater:section_grade": "3"
+  }
+},
+{
+  "type": "way",
+  "id": 45732121,
+  "center": {
+    "lat": 47.3108744,
+    "lon": 10.4962522
+  },
+  "tags": {
+    "name": "Lech",
+    "waterway": "river",
+    "whitewater:section_grade": "2"
+  }
+},
+{
+  "type": "way",
+  "id": 47975016,
+  "center": {
+    "lat": 46.7545795,
+    "lon": 12.9500638
+  },
+  "tags": {
+    "name": "Drau",
+    "source": "landsat",
+    "waterway": "river",
+    "whitewater:section_grade": "1"
+  }
+},
+{
+  "type": "way",
+  "id": 47975023,
+  "center": {
+    "lat": 46.7711420,
+    "lon": 12.9138018
+  },
+  "tags": {
+    "name": "Drau",
+    "source": "geoimage.at",
+    "waterway": "river",
+    "whitewater:section_grade": "1"
+  }
+},
+{
+  "type": "way",
+  "id": 48599553,
+  "center": {
+    "lat": 46.8974022,
+    "lon": 13.2596555
+  },
+  "tags": {
+    "name": "Möll",
+    "source": "geoimage.at",
+    "waterway": "river",
+    "whitewater:section_grade": "2"
+  }
+},
+{
+  "type": "way",
+  "id": 64674996,
+  "center": {
+    "lat": 46.8238408,
+    "lon": 12.7904723
+  },
+  "tags": {
+    "admin_level": "8",
+    "boundary": "administrative",
+    "name": "Drau",
+    "source": "landsat",
+    "waterway": "river",
+    "whitewater:section_grade": "2"
+  }
+},
+{
+  "type": "way",
+  "id": 64675002,
+  "center": {
+    "lat": 46.8193890,
+    "lon": 12.8052586
+  },
+  "tags": {
+    "admin_level": "8",
+    "boundary": "administrative",
+    "name": "Drau",
+    "source": "landsat",
+    "waterway": "river",
+    "whitewater:section_grade": "2"
+  }
+},
+{
+  "type": "way",
+  "id": 64677836,
+  "center": {
+    "lat": 46.8150975,
+    "lon": 12.8218482
+  },
+  "tags": {
+    "admin_level": "8",
+    "boundary": "administrative",
+    "name": "Drau",
+    "source": "landsat",
+    "waterway": "river",
+    "whitewater:section_grade": "1"
+  }
+},
+{
+  "type": "way",
+  "id": 64677837,
+  "center": {
+    "lat": 46.8133179,
+    "lon": 12.8312795
+  },
+  "tags": {
+    "admin_level": "8",
+    "boundary": "administrative",
+    "name": "Drau",
+    "source": "landsat",
+    "waterway": "river",
+    "whitewater:section_grade": "2"
+  }
+},
+{
+  "type": "way",
+  "id": 65254840,
+  "center": {
+    "lat": 46.7852101,
+    "lon": 12.8842231
+  },
+  "tags": {
+    "name": "Drau",
+    "source": "landsat",
+    "waterway": "river",
+    "whitewater:section_grade": "1"
+  }
+},
+{
+  "type": "way",
+  "id": 78531505,
+  "center": {
+    "lat": 47.3782053,
+    "lon": 11.3512500
+  },
+  "tags": {
+    "name": "Isar",
+    "waterway": "river",
+    "whitewater:section_grade": "3"
+  }
+},
+{
+  "type": "way",
+  "id": 115286917,
+  "center": {
+    "lat": 47.6343598,
+    "lon": 12.7282633
+  },
+  "tags": {
+    "name": "Saalach",
+    "waterway": "river",
+    "whitewater:section_grade": "2"
+  }
+},
+{
+  "type": "way",
+  "id": 116586064,
+  "center": {
+    "lat": 47.5895195,
+    "lon": 13.2787463
+  },
+  "tags": {
+    "name": "Lammer",
+    "source": "plan.at 2009",
+    "waterway": "river",
+    "whitewater:section_grade": "2"
+  }
+},
+{
+  "type": "way",
+  "id": 124116793,
+  "center": {
+    "lat": 47.6726535,
+    "lon": 14.7406541
+  },
+  "tags": {
+    "highway": "path",
+    "whitewater": "egress"
+  }
+},
+{
+  "type": "way",
+  "id": 128294343,
+  "center": {
+    "lat": 47.6524551,
+    "lon": 15.1135645
+  },
+  "tags": {
+    "intermittent": "no",
+    "name": "Salza",
+    "tidal": "no",
+    "waterway": "river",
+    "whitewater:section_grade": "1-2",
+    "width": "15"
+  }
+},
+{
+  "type": "way",
+  "id": 130047788,
+  "center": {
+    "lat": 47.7869950,
+    "lon": 15.3517393
+  },
+  "tags": {
+    "name": "Walster",
+    "waterway": "river",
+    "whitewater:section_grade": "1-2"
+  }
+},
+{
+  "type": "way",
+  "id": 145895062,
+  "center": {
+    "lat": 47.6574232,
+    "lon": 12.4136099
+  },
+  "tags": {
+    "canoe": "yes",
+    "canoe:K1": "suitable",
+    "canoe:K2": "suitable",
+    "canoe:conditional": "no @ (Sep 15 - May 31; 19:00-09:00)",
+    "canoe:rowboat": "unsuitable",
+    "name": "Großache",
+    "name:at": "Großache",
+    "waterway": "river",
+    "whitewater:section_grade": "1"
+  }
+},
+{
+  "type": "way",
+  "id": 154740726,
+  "center": {
+    "lat": 46.8148057,
+    "lon": 12.7575272
+  },
+  "tags": {
+    "admin_level": "8",
+    "boundary": "administrative",
+    "name": "Drau",
+    "source": "data.tirol.gv.at",
+    "waterway": "river",
+    "whitewater:section_grade": "2"
+  }
+},
+{
+  "type": "way",
+  "id": 154740730,
+  "center": {
+    "lat": 46.8213036,
+    "lon": 12.7644084
+  },
+  "tags": {
+    "name": "Drau",
+    "source": "data.tirol.gv.at",
+    "waterway": "river",
+    "whitewater:section_grade": "2"
+  }
+},
+{
+  "type": "way",
+  "id": 157917907,
+  "center": {
+    "lat": 47.2169835,
+    "lon": 10.7672100
+  },
+  "tags": {
+    "name": "Inn",
+    "name:rm": "En",
+    "waterway": "river",
+    "whitewater:section_grade": "3",
+    "whitewater:section_name": "Imster Schlucht",
+    "wikidata": "Q14369"
+  }
+},
+{
+  "type": "way",
+  "id": 158015597,
+  "center": {
+    "lat": 47.6794243,
+    "lon": 12.3948794
+  },
+  "tags": {
+    "canoe": "yes",
+    "canoe:K1": "suitable",
+    "canoe:K2": "suitable",
+    "canoe:conditional": "no @ (Sep 15 - May 31; 19:00-09:00)",
+    "canoe:rowboat": "unsuitable",
+    "name": "Großache",
+    "name:at": "Großache",
+    "waterway": "river",
+    "whitewater:section_grade": "2"
+  }
+},
+{
+  "type": "way",
+  "id": 158021197,
+  "center": {
+    "lat": 47.5865665,
+    "lon": 12.6974179
+  },
+  "tags": {
+    "boat": "no",
+    "name": "Saalach",
+    "waterway": "river",
+    "whitewater:section_grade": "4"
+  }
+},
+{
+  "type": "way",
+  "id": 158959655,
+  "center": {
+    "lat": 47.2457281,
+    "lon": 10.8571938
+  },
+  "tags": {
+    "name": "Inn",
+    "waterway": "river",
+    "whitewater:section_grade": "3",
+    "whitewater:section_name": "Imster Schlucht",
+    "wikidata": "Q14369"
+  }
+},
+{
+  "type": "way",
+  "id": 159044262,
+  "center": {
+    "lat": 46.8278321,
+    "lon": 12.7779781
+  },
+  "tags": {
+    "name": "Drau",
+    "waterway": "river",
+    "whitewater:section_grade": "2"
+  }
+},
+{
+  "type": "way",
+  "id": 159055594,
+  "center": {
+    "lat": 46.8000479,
+    "lon": 12.8573030
+  },
+  "tags": {
+    "admin_level": "8",
+    "boundary": "administrative",
+    "name": "Drau",
+    "source": "landsat",
+    "waterway": "river",
+    "whitewater:section_grade": "1"
+  }
+},
+{
+  "type": "way",
+  "id": 161882273,
+  "center": {
+    "lat": 47.5955624,
+    "lon": 12.6998825
+  },
+  "tags": {
+    "boat": "no",
+    "name": "Saalach",
+    "waterway": "river",
+    "whitewater:section_grade": "5"
+  }
+},
+{
+  "type": "way",
+  "id": 161882274,
+  "center": {
+    "lat": 47.6115133,
+    "lon": 12.7091039
+  },
+  "tags": {
+    "boat": "no",
+    "name": "Saalach",
+    "waterway": "river",
+    "whitewater:section_grade": "3"
+  }
+},
+{
+  "type": "way",
+  "id": 161960658,
+  "center": {
+    "lat": 47.5832164,
+    "lon": 13.7439253
+  },
+  "tags": {
+    "name": "Koppentraun",
+    "waterway": "river",
+    "whitewater:section_grade": "4"
+  }
+},
+{
+  "type": "way",
+  "id": 162532619,
+  "center": {
+    "lat": 47.5842191,
+    "lon": 13.3464914
+  },
+  "tags": {
+    "name": "Lammer",
+    "source": "geoimage.at",
+    "waterway": "river",
+    "whitewater:section_grade": "2"
+  }
+},
+{
+  "type": "way",
+  "id": 162532620,
+  "center": {
+    "lat": 47.5915103,
+    "lon": 13.2933335
+  },
+  "tags": {
+    "name": "Lammer",
+    "source": "geoimage.at",
+    "waterway": "river",
+    "whitewater:section_grade": "2"
+  }
+},
+{
+  "type": "way",
+  "id": 162532621,
+  "center": {
+    "lat": 47.5945940,
+    "lon": 13.3056575
+  },
+  "tags": {
+    "name": "Lammer",
+    "source": "geoimage.at",
+    "waterway": "river",
+    "whitewater:section_grade": "3"
+  }
+},
+{
+  "type": "way",
+  "id": 162534313,
+  "center": {
+    "lat": 47.5796163,
+    "lon": 13.2673079
+  },
+  "tags": {
+    "name": "Lammer",
+    "source": "plan.at 2009",
+    "waterway": "river",
+    "whitewater:section_grade": "1"
+  }
+},
+{
+  "type": "way",
+  "id": 162537674,
+  "center": {
+    "lat": 47.5860958,
+    "lon": 13.2689461
+  },
+  "tags": {
+    "name": "Lammer",
+    "source": "plan.at 2009",
+    "waterway": "river",
+    "whitewater:section_grade": "4"
+  }
+},
+{
+  "type": "way",
+  "id": 162976119,
+  "center": {
+    "lat": 47.2179529,
+    "lon": 10.7545450
+  },
+  "tags": {
+    "name": "Inn",
+    "name:rm": "En",
+    "waterway": "river",
+    "whitewater:section_grade": "3",
+    "whitewater:section_name": "Imster Schlucht"
+  }
+},
+{
+  "type": "way",
+  "id": 168727083,
+  "center": {
+    "lat": 47.6979652,
+    "lon": 15.2272983
+  },
+  "tags": {
+    "name": "Salza",
+    "waterway": "river",
+    "whitewater:section_grade": "2",
+    "whitewater:section_name": "Klausschlucht"
+  }
+},
+{
+  "type": "way",
+  "id": 172226322,
+  "center": {
+    "lat": 46.8314359,
+    "lon": 12.7627127
+  },
+  "tags": {
+    "name": "Isel",
+    "source": "plan.at 2008",
+    "waterway": "river",
+    "whitewater:section_grade": "4"
+  }
+},
+{
+  "type": "way",
+  "id": 172648779,
+  "center": {
+    "lat": 46.9141002,
+    "lon": 13.2301597
+  },
+  "tags": {
+    "name": "Möll",
+    "source": "geoimage.at",
+    "waterway": "river",
+    "whitewater:section_grade": "2"
+  }
+},
+{
+  "type": "way",
+  "id": 172761212,
+  "center": {
+    "lat": 47.6294084,
+    "lon": 12.7255275
+  },
+  "tags": {
+    "boat": "no",
+    "name": "Saalach",
+    "waterway": "river",
+    "whitewater:section_grade": "2"
+  }
+},
+{
+  "type": "way",
+  "id": 172763413,
+  "center": {
+    "lat": 47.6488023,
+    "lon": 12.7380416
+  },
+  "tags": {
+    "name": "Saalach",
+    "waterway": "river",
+    "whitewater:section_grade": "2"
+  }
+},
+{
+  "type": "way",
+  "id": 172811409,
+  "center": {
+    "lat": 46.9081212,
+    "lon": 13.2431589
+  },
+  "tags": {
+    "name": "Möll",
+    "source": "geoimage.at",
+    "waterway": "river",
+    "whitewater:section_grade": "2"
+  }
+},
+{
+  "type": "way",
+  "id": 175015024,
+  "center": {
+    "lat": 46.9229914,
+    "lon": 13.2106971
+  },
+  "tags": {
+    "name": "Möll",
+    "source": "landsat",
+    "waterway": "river",
+    "whitewater:section_grade": "2"
+  }
+},
+{
+  "type": "way",
+  "id": 181818046,
+  "center": {
+    "lat": 46.8104064,
+    "lon": 12.8382092
+  },
+  "tags": {
+    "admin_level": "8",
+    "boundary": "administrative",
+    "name": "Drau",
+    "source": "landsat",
+    "waterway": "river",
+    "whitewater:section_grade": "1"
+  }
+},
+{
+  "type": "way",
+  "id": 182527196,
+  "center": {
+    "lat": 46.8786264,
+    "lon": 13.2980823
+  },
+  "tags": {
+    "name": "Möll",
+    "source": "landsat",
+    "waterway": "river",
+    "whitewater:section_grade": "3"
+  }
+},
+{
+  "type": "way",
+  "id": 182965797,
+  "center": {
+    "lat": 47.6877035,
+    "lon": 14.9085139
+  },
+  "tags": {
+    "name": "Salza",
+    "source": "plan.at 2009",
+    "waterway": "river",
+    "whitewater:section_grade": "2",
+    "width": "20"
+  }
+},
+{
+  "type": "way",
+  "id": 182965799,
+  "center": {
+    "lat": 47.6739977,
+    "lon": 14.7473385
+  },
+  "tags": {
+    "name": "Salza",
+    "waterway": "river",
+    "whitewater:section_grade": "1",
+    "width": "20"
+  }
+},
+{
+  "type": "way",
+  "id": 182965800,
+  "center": {
+    "lat": 47.6948030,
+    "lon": 14.7992363
+  },
+  "tags": {
+    "name": "Salza",
+    "waterway": "river",
+    "whitewater:section_grade": "2+",
+    "width": "20"
+  }
+},
+{
+  "type": "way",
+  "id": 199738605,
+  "center": {
+    "lat": 47.3830354,
+    "lon": 11.2761209
+  },
+  "tags": {
+    "name": "Isar",
+    "waterway": "river",
+    "whitewater:section_grade": "3"
+  }
+},
+{
+  "type": "way",
+  "id": 199738606,
+  "center": {
+    "lat": 47.3802358,
+    "lon": 11.2874881
+  },
+  "tags": {
+    "name": "Isar",
+    "waterway": "river",
+    "whitewater:section_grade": "3"
+  }
+},
+{
+  "type": "way",
+  "id": 204889547,
+  "center": {
+    "lat": 47.2150611,
+    "lon": 10.8610956
+  },
+  "tags": {
+    "name": "Ötztaler Ache",
+    "waterway": "river",
+    "whitewater:section_grade": "4"
+  }
+},
+{
+  "type": "way",
+  "id": 217756383,
+  "center": {
+    "lat": 47.2215278,
+    "lon": 10.8090499
+  },
+  "tags": {
+    "name": "Inn",
+    "waterway": "river",
+    "whitewater:section_grade": "3",
+    "whitewater:section_name": "Imster Schlucht",
+    "wikidata": "Q14369"
+  }
+},
+{
+  "type": "way",
+  "id": 226679771,
+  "center": {
+    "lat": 47.3726283,
+    "lon": 10.5449423
+  },
+  "tags": {
+    "name": "Lech",
+    "waterway": "river",
+    "whitewater:section_grade": "1-2"
+  }
+},
+{
+  "type": "way",
+  "id": 226679773,
+  "center": {
+    "lat": 47.2733903,
+    "lon": 10.3882405
+  },
+  "tags": {
+    "name": "Lech",
+    "waterway": "river",
+    "whitewater:section_grade": "2"
+  }
+},
+{
+  "type": "way",
+  "id": 226679774,
+  "center": {
+    "lat": 47.3845637,
+    "lon": 10.5566465
+  },
+  "tags": {
+    "whitewater": "portage_way"
+  }
+},
+{
+  "type": "way",
+  "id": 253310793,
+  "center": {
+    "lat": 46.8117504,
+    "lon": 12.7561690
+  },
+  "tags": {
+    "admin_level": "8",
+    "boundary": "administrative",
+    "name": "Drau",
+    "source": "data.tirol.gv.at",
+    "waterway": "river",
+    "whitewater:section_grade": "2"
+  }
+},
+{
+  "type": "way",
+  "id": 297274397,
+  "center": {
+    "lat": 47.3776469,
+    "lon": 11.3136432
+  },
+  "tags": {
+    "name": "Isar",
+    "waterway": "river",
+    "whitewater:section_grade": "3"
+  }
+},
+{
+  "type": "way",
+  "id": 418120555,
+  "center": {
+    "lat": 47.5951266,
+    "lon": 13.3031302
+  },
+  "tags": {
+    "name": "Lammer",
+    "source": "geoimage.at",
+    "waterway": "river",
+    "whitewater:section_grade": "3"
+  }
+},
+{
+  "type": "way",
+  "id": 423002580,
+  "center": {
+    "lat": 47.4328617,
+    "lon": 10.6114883
+  },
+  "tags": {
+    "name": "Lech",
+    "waterway": "river",
+    "whitewater:section_grade": "1-2"
+  }
+},
+{
+  "type": "way",
+  "id": 430240460,
+  "center": {
+    "lat": 46.9319198,
+    "lon": 13.1140277
+  },
+  "tags": {
+    "area": "yes",
+    "leisure": "pitch",
+    "name": "Wildwasserarena Mölltal",
+    "sport": "canoe",
+    "wheelchair": "yes",
+    "whitewater:section_grade": "3"
+  }
+},
+{
+  "type": "way",
+  "id": 435190516,
+  "center": {
+    "lat": 47.6947625,
+    "lon": 15.1625570
+  },
+  "tags": {
+    "alt_name": "Rotmoosbach",
+    "name": "Radmerbach",
+    "waterway": "stream",
+    "whitewater:section_grade": "3-4"
+  }
+},
+{
+  "type": "way",
+  "id": 435190520,
+  "center": {
+    "lat": 47.7098100,
+    "lon": 15.1640393
+  },
+  "tags": {
+    "alt_name": "Rotmoosbach",
+    "name": "Radmerbach",
+    "waterway": "stream",
+    "whitewater:section_grade": "4-5"
+  }
+},
+{
+  "type": "way",
+  "id": 435190525,
+  "center": {
+    "lat": 47.6781319,
+    "lon": 15.1668124
+  },
+  "tags": {
+    "alt_name": "Rotmoosbach",
+    "name": "Radmerbach",
+    "waterway": "stream",
+    "whitewater:section_grade": "2"
+  }
+},
+{
+  "type": "way",
+  "id": 435190532,
+  "center": {
+    "lat": 47.7614863,
+    "lon": 15.3263933
+  },
+  "tags": {
+    "name": "Salza",
+    "waterway": "river",
+    "whitewater:section_grade": "1-2",
+    "whitewater:section_name": "Rasing Schlucht"
+  }
+},
+{
+  "type": "way",
+  "id": 435190541,
+  "center": {
+    "lat": 47.6640998,
+    "lon": 15.0482787
+  },
+  "tags": {
+    "name": "Salza",
+    "source": "plan.at 2009",
+    "waterway": "river",
+    "whitewater:section_grade": "1-2",
+    "width": "20"
+  }
+},
+{
+  "type": "way",
+  "id": 707959446,
+  "center": {
+    "lat": 47.9130107,
+    "lon": 12.9554831
+  },
+  "tags": {
+    "canoe": "yes",
+    "canoe:K1": "suitable",
+    "canoe:K2": "suitable",
+    "canoe:description": "Aufgelöste Sohlrampe, die mittig (Beschilderung folgen) durchfahren werden kann. Kann durch Ausstieg umgangen werden.",
+    "canoe:rowboat": "unsuitable",
+    "name": "Salzach",
+    "rapids": "1",
+    "source": "http://wiki.openstreetmap.org/wiki/Import/Catalogue/Kreisgrenzen_Deutschland_2005",
+    "waterway": "river",
+    "whitewater:hint": "stay_centered"
+  }
+},
+{
+  "type": "way",
+  "id": 707960783,
+  "center": {
+    "lat": 47.8469890,
+    "lon": 13.0028662
+  },
+  "tags": {
+    "canoe": "yes",
+    "canoe:K1": "conditional",
+    "canoe:K2": "conditional",
+    "canoe:condition:de": "Flotte Strömung mit einzelnen Schwallstrecken.",
+    "name": "Saalach",
+    "waterway": "river",
+    "whitewater:section_grade": "1",
+    "width": "30"
+  }
+},
+{
+  "type": "way",
+  "id": 710698192,
+  "center": {
+    "lat": 47.6710506,
+    "lon": 12.3975420
+  },
+  "tags": {
+    "canoe": "yes",
+    "canoe:K1": "suitable",
+    "canoe:K2": "suitable",
+    "canoe:conditional": "no @ (Sep 15 - May 31; 19:00-09:00)",
+    "canoe:rowboat": "unsuitable",
+    "name": "Großache",
+    "name:at": "Großache",
+    "waterway": "river",
+    "whitewater:section_grade": "1"
+  }
+},
+{
+  "type": "way",
+  "id": 710698208,
+  "center": {
+    "lat": 47.6336201,
+    "lon": 12.4532792
+  },
+  "tags": {
+    "canoe": "yes",
+    "canoe:K1": "suitable",
+    "canoe:K2": "suitable",
+    "canoe:conditional": "no @ (Sep 15 - May 31; 19:00-09:00)",
+    "canoe:rowboat": "unsuitable",
+    "name": "Großache",
+    "name:at": "Großache",
+    "waterway": "river",
+    "whitewater:section_grade": "1"
+  }
+},
+{
+  "type": "way",
+  "id": 711503593,
+  "center": {
+    "lat": 47.6886823,
+    "lon": 12.3939350
+  },
+  "tags": {
+    "canoe": "yes",
+    "canoe:K1": "suitable",
+    "canoe:K2": "suitable",
+    "canoe:conditional": "no @ (Sep 15 - May 31; 19:00-09:00)",
+    "canoe:rowboat": "unsuitable",
+    "name": "Großache",
+    "name:at": "Großache",
+    "waterway": "river",
+    "whitewater:section_grade": "1"
+  }
+},
+{
+  "type": "way",
+  "id": 711503594,
+  "center": {
+    "lat": 47.6898546,
+    "lon": 12.3934940
+  },
+  "tags": {
+    "canoe": "yes",
+    "canoe:K1": "suitable",
+    "canoe:K2": "suitable",
+    "canoe:conditional": "no @ (Sep 15 - May 31)",
+    "canoe:rowboat": "unsuitable",
+    "name": "Großache",
+    "name:at": "Großache",
+    "waterway": "river",
+    "whitewater:section_grade": "2"
+  }
+},
+{
+  "type": "way",
+  "id": 711503599,
+  "center": {
+    "lat": 47.6894744,
+    "lon": 12.3938186
+  },
+  "tags": {
+    "canoe": "yes",
+    "canoe:K1": "suitable",
+    "canoe:K2": "suitable",
+    "canoe:conditional": "no @ (Sep 15 - May 31; 19:00-09:00)",
+    "canoe:description": "Schwallstrecke",
+    "canoe:rowboat": "unsuitable",
+    "name": "Großache",
+    "name:at": "Großache",
+    "source": "plan.at 2009",
+    "waterway": "river",
+    "whitewater:section_grade": "2"
+  }
+},
+{
+  "type": "way",
+  "id": 711854277,
+  "center": {
+    "lat": 47.6844054,
+    "lon": 12.3952069
+  },
+  "tags": {
+    "canoe": "yes",
+    "canoe:K1": "suitable",
+    "canoe:K2": "suitable",
+    "canoe:conditional": "no @ (Sep 15 - May 31; 19:00-09:00)",
+    "canoe:rowboat": "unsuitable",
+    "name": "Großache",
+    "name:at": "Großache",
+    "waterway": "river",
+    "whitewater:section_grade": "1"
+  }
+},
+{
+  "type": "way",
+  "id": 711854278,
+  "center": {
+    "lat": 47.6869776,
+    "lon": 12.3950352
+  },
+  "tags": {
+    "canoe": "yes",
+    "canoe:K1": "suitable",
+    "canoe:K2": "suitable",
+    "canoe:conditional": "no @ (Sep 15 - May 31; 19:00-09:00)",
+    "canoe:rowboat": "unsuitable",
+    "name": "Großache",
+    "name:at": "Großache",
+    "waterway": "river",
+    "whitewater:section_grade": "2"
+  }
+},
+{
+  "type": "way",
+  "id": 711854279,
+  "center": {
+    "lat": 47.6877558,
+    "lon": 12.3944889
+  },
+  "tags": {
+    "canoe": "yes",
+    "canoe:K1": "suitable",
+    "canoe:K2": "suitable",
+    "canoe:conditional": "no @ (Sep 15 - May 31; 19:00-09:00)",
+    "canoe:rowboat": "unsuitable",
+    "name": "Großache",
+    "name:at": "Großache",
+    "waterway": "river",
+    "whitewater:section_grade": "1"
+  }
+},
+{
+  "type": "way",
+  "id": 752030981,
+  "center": {
+    "lat": 47.6646822,
+    "lon": 12.4000019
+  },
+  "tags": {
+    "canoe": "yes",
+    "canoe:K1": "suitable",
+    "canoe:K2": "suitable",
+    "canoe:conditional": "no @ (Sep 15 - May 31; 19:00-09:00)",
+    "canoe:rowboat": "unsuitable",
+    "name": "Großache",
+    "name:at": "Großache",
+    "waterway": "river",
+    "whitewater:section_grade": "1"
+  }
+},
+{
+  "type": "way",
+  "id": 752030983,
+  "center": {
+    "lat": 47.6635015,
+    "lon": 12.4002674
+  },
+  "tags": {
+    "canoe": "yes",
+    "canoe:K1": "suitable",
+    "canoe:K2": "suitable",
+    "canoe:conditional": "no @ (Sep 15 - May 31; 19:00-09:00)",
+    "canoe:rowboat": "unsuitable",
+    "rapids": "1",
+    "waterway": "link",
+    "whitewater:section_grade": "1"
+  }
+},
+{
+  "type": "way",
+  "id": 752161799,
+  "center": {
+    "lat": 47.6515025,
+    "lon": 12.4269723
+  },
+  "tags": {
+    "canoe": "yes",
+    "canoe:K1": "suitable",
+    "canoe:K2": "suitable",
+    "canoe:conditional": "no @ (Sep 15 - May 31; 19:00-09:00)",
+    "canoe:rowboat": "unsuitable",
+    "rapids": "1",
+    "waterway": "link",
+    "whitewater:section_grade": "1"
+  }
+},
+{
+  "type": "way",
+  "id": 752161801,
+  "center": {
+    "lat": 47.6502998,
+    "lon": 12.4308800
+  },
+  "tags": {
+    "canoe": "yes",
+    "canoe:K1": "suitable",
+    "canoe:K2": "suitable",
+    "canoe:conditional": "no @ (Sep 15 - May 31; 19:00-09:00)",
+    "canoe:rowboat": "unsuitable",
+    "name": "Großache",
+    "name:at": "Großache",
+    "waterway": "river",
+    "whitewater:section_grade": "1"
+  }
+},
+{
+  "type": "way",
+  "id": 756339798,
+  "center": {
+    "lat": 47.6470747,
+    "lon": 12.4378255
+  },
+  "tags": {
+    "canoe": "yes",
+    "canoe:K1": "suitable",
+    "canoe:K2": "suitable",
+    "canoe:conditional": "no @ (Sep 15 - May 31; 19:00-09:00)",
+    "canoe:rowboat": "unsuitable",
+    "name": "Großache",
+    "name:at": "Großache",
+    "waterway": "river",
+    "whitewater:section_grade": "1"
+  }
+},
+{
+  "type": "way",
+  "id": 756339799,
+  "center": {
+    "lat": 47.6456908,
+    "lon": 12.4413894
+  },
+  "tags": {
+    "canoe": "yes",
+    "canoe:K1": "suitable",
+    "canoe:K2": "suitable",
+    "canoe:conditional": "no @ (Sep 15 - May 31; 19:00-09:00)",
+    "canoe:rowboat": "unsuitable",
+    "description": "Holzpfähle knapp über Wasseroberfläche auf der linken Seite",
+    "name": "Großache",
+    "name:at": "Großache",
+    "waterway": "river",
+    "whitewater:hint": "stay_left",
+    "whitewater:section_grade": "1"
+  }
+},
+{
+  "type": "way",
+  "id": 756339801,
+  "center": {
+    "lat": 47.6488971,
+    "lon": 12.4346083
+  },
+  "tags": {
+    "canoe": "yes",
+    "canoe:K1": "conditional",
+    "canoe:K2": "conditional",
+    "canoe:condition:de": "Links Schwallstrecke. Rechts treideln oder umtragen. Rechte Seite hat für Befahrung meist zuwenig Wasser",
+    "canoe:conditional": "no @ (Sep 15 - May 31; 19:00-09:00)",
+    "canoe:rowboat": "unsuitable",
+    "waterway": "link",
+    "whitewater:hint": "stay_right",
+    "whitewater:section_grade": "1"
+  }
+},
+{
+  "type": "way",
+  "id": 756371679,
+  "center": {
+    "lat": 47.6138184,
+    "lon": 12.4689232
+  },
+  "tags": {
+    "description": "Holzpfähle knapp über Wasseroberfläche auf der rechten Seite",
+    "name": "Großache",
+    "name:at": "Großache",
+    "name:de": "Tiroler Achen",
+    "waterway": "river",
+    "whitewater:hint": "stay_left"
+  }
+},
+{
+  "type": "way",
+  "id": 766642618,
+  "center": {
+    "lat": 47.8383439,
+    "lon": 12.9987281
+  },
+  "tags": {
+    "canoe": "yes",
+    "canoe:K1": "conditional",
+    "canoe:K2": "conditional",
+    "canoe:condition:de": "Flotte Strömung mit einzelnen Schwallstrecken.",
+    "name": "Saalach",
+    "waterway": "river",
+    "whitewater:section_grade": "1",
+    "width": "30"
+  }
+},
+{
+  "type": "way",
+  "id": 877926378,
+  "center": {
+    "lat": 47.6643968,
+    "lon": 14.9794448
+  },
+  "tags": {
+    "name": "Salza",
+    "source": "plan.at 2009",
+    "waterway": "river",
+    "whitewater:section_grade": "2",
+    "width": "20"
+  }
+},
+{
+  "type": "way",
+  "id": 945822397,
+  "center": {
+    "lat": 46.8130155,
+    "lon": 13.4933791
+  },
+  "tags": {
+    "name": "Lieser",
+    "source": "plan.at 2008;geoimage.at;Landsat",
+    "waterway": "river",
+    "whitewater:section_grade": "4"
+  }
+},
+{
+  "type": "way",
+  "id": 945822398,
+  "center": {
+    "lat": 46.8583053,
+    "lon": 13.5098370
+  },
+  "tags": {
+    "name": "Lieser",
+    "source": "plan.at 2008;geoimage.at;Landsat",
+    "waterway": "river",
+    "whitewater:section_grade": "3-4"
+  }
+},
+{
+  "type": "way",
+  "id": 996670986,
+  "center": {
+    "lat": 47.8071575,
+    "lon": 15.3597041
+  },
+  "tags": {
+    "name": "Walster",
+    "waterway": "river",
+    "whitewater:section_grade": "1-2"
+  }
+},
+{
+  "type": "way",
+  "id": 1000519945,
+  "center": {
+    "lat": 47.8075075,
+    "lon": 15.3605879
+  },
+  "tags": {
+    "layer": "-1",
+    "name": "Walster",
+    "tunnel": "culvert",
+    "waterway": "river",
+    "whitewater:section_grade": "1-2"
+  }
+},
+{
+  "type": "way",
+  "id": 1088259620,
+  "center": {
+    "lat": 46.9275006,
+    "lon": 13.2020948
+  },
+  "tags": {
+    "name": "Möll",
+    "source": "landsat",
+    "waterway": "river",
+    "whitewater:section_grade": "3"
+  }
+},
+{
+  "type": "way",
+  "id": 1088334022,
+  "center": {
+    "lat": 46.8015424,
+    "lon": 12.7399261
+  },
+  "tags": {
+    "name": "Drau",
+    "name:de": "Drau",
+    "source": "geoimage.at;data.tirol.gv.at",
+    "waterway": "river",
+    "whitewater:section_grade": "3"
+  }
+},
+{
+  "type": "way",
+  "id": 1088334023,
+  "center": {
+    "lat": 46.7853625,
+    "lon": 12.6884559
+  },
+  "tags": {
+    "name": "Drau",
+    "name:de": "Drau",
+    "source": "geoimage.at;data.tirol.gv.at",
+    "waterway": "river",
+    "whitewater:section_grade": "6"
+  }
+},
+{
+  "type": "way",
+  "id": 1088334024,
+  "center": {
+    "lat": 46.7822929,
+    "lon": 12.6637949
+  },
+  "tags": {
+    "name": "Drau",
+    "name:de": "Drau",
+    "source": "geoimage.at;data.tirol.gv.at",
+    "waterway": "river",
+    "whitewater:section_grade": "3"
+  }
+},
+{
+  "type": "way",
+  "id": 1088334025,
+  "center": {
+    "lat": 46.7895421,
+    "lon": 12.7069019
+  },
+  "tags": {
+    "name": "Drau",
+    "name:de": "Drau",
+    "source": "geoimage.at;data.tirol.gv.at",
+    "waterway": "river",
+    "whitewater:section_grade": "3"
+  }
+},
+{
+  "type": "way",
+  "id": 1088334026,
+  "center": {
+    "lat": 46.7937445,
+    "lon": 12.7239455
+  },
+  "tags": {
+    "name": "Drau",
+    "name:de": "Drau",
+    "source": "geoimage.at;data.tirol.gv.at",
+    "waterway": "river",
+    "whitewater:section_grade": "4"
+  }
+},
+{
+  "type": "way",
+  "id": 1088334027,
+  "center": {
+    "lat": 46.8278403,
+    "lon": 12.7736051
+  },
+  "tags": {
+    "name": "Drau",
+    "source": "data.tirol.gv.at",
+    "waterway": "river",
+    "whitewater:section_grade": "3"
+  }
+},
+{
+  "type": "way",
+  "id": 1088335246,
+  "center": {
+    "lat": 46.8172580,
+    "lon": 12.8121437
+  },
+  "tags": {
+    "admin_level": "8",
+    "boundary": "administrative",
+    "name": "Drau",
+    "source": "landsat",
+    "waterway": "river",
+    "whitewater:section_grade": "1"
+  }
+},
+{
+  "type": "way",
+  "id": 1175357516,
+  "center": {
+    "lat": 47.6633171,
+    "lon": 15.0387902
+  },
+  "tags": {
+    "name": "Salza",
+    "source": "plan.at 2009",
+    "waterway": "river",
+    "whitewater:section_grade": "1-2",
+    "width": "20"
+  }
+},
+{
+  "type": "way",
+  "id": 1175357517,
+  "center": {
+    "lat": 47.6636933,
+    "lon": 15.0385383
+  },
+  "tags": {
+    "name": "Salza",
+    "source": "plan.at 2009",
+    "waterway": "river",
+    "whitewater:section_grade": "1-2",
+    "width": "20"
+  }
+},
+{
+  "type": "way",
+  "id": 1303887605,
+  "center": {
+    "lat": 47.4379936,
+    "lon": 10.6391925
+  },
+  "tags": {
+    "name": "Lech",
+    "waterway": "river",
+    "whitewater:section_grade": "1-2"
+  }
+},
+{
+  "type": "way",
+  "id": 1319710868,
+  "center": {
+    "lat": 47.5896302,
+    "lon": 13.2728117
+  },
+  "tags": {
+    "name": "Lammer",
+    "source": "plan.at 2009",
+    "waterway": "river",
+    "whitewater:section_grade": "4"
+  }
+},
+{
+  "type": "way",
+  "id": 1319710869,
+  "center": {
+    "lat": 47.5824801,
+    "lon": 13.2659014
+  },
+  "tags": {
+    "name": "Lammer",
+    "source": "plan.at 2009",
+    "waterway": "river",
+    "whitewater:section_grade": "4"
+  }
+},
+{
+  "type": "way",
+  "id": 1331454858,
+  "center": {
+    "lat": 46.8897046,
+    "lon": 13.2726390
+  },
+  "tags": {
+    "name": "Unterspülter stein",
+    "natural": "rock",
+    "whitewater": "hazard"
+  }
+},
+{
+  "type": "way",
+  "id": 1346343300,
+  "center": {
+    "lat": 47.2128594,
+    "lon": 10.8664376
+  },
+  "tags": {
+    "name": "Ötztaler Ache",
+    "waterway": "river",
+    "whitewater:section_grade": "4"
+  }
+}
+
+  ]
+}
