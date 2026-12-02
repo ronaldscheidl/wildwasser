@@ -7,7 +7,25 @@ type Cache = { at: number; rows: Section[] };
 const memory = globalThis as unknown as { __wwSections?: Cache };
 
 const COLUMNS =
-  "id,source,source_id,country,river,name,kind,put_in_lat,put_in_lng,take_out_lat,take_out_lng,grade,grade_min,grade_max,spot_grades,station_uuid,cal_lw,cal_mw,cal_hw,cal_mw_min,cal_mw_max,cal_unit,cal_indirect,external_url,gauge_quelle,gauge_id,gauge_name,gauge_river,gauge_lat,gauge_lon,gauge_distanz_km,gauge_parameter,gauge_einheit,gauge_verified,gauge_herkunft";
+  "id,source,source_id,country,river,name,kind,put_in_lat,put_in_lng,take_out_lat,take_out_lng,grade,grade_min,grade_max,spot_grades,station_uuid,cal_lw,cal_mw,cal_hw,cal_mw_min,cal_mw_max,cal_unit,cal_indirect,external_url,links,notes,gauge_quelle,gauge_id,gauge_name,gauge_river,gauge_lat,gauge_lon,gauge_distanz_km,gauge_parameter,gauge_einheit,gauge_verified,gauge_herkunft";
+
+function asLinks(value: unknown): Section["links"] {
+  if (!Array.isArray(value)) return [];
+  const links: Section["links"] = [];
+  for (const item of value) {
+    if (!item || typeof item !== "object") continue;
+    const label = String((item as { label?: unknown }).label ?? "").trim();
+    const href = String((item as { href?: unknown }).href ?? "").trim();
+    if (!label || !/^https?:\/\//.test(href) || links.some((link) => link.href === href)) continue;
+    links.push({ label, href });
+  }
+  return links;
+}
+
+function asNotes(value: unknown): string[] {
+  if (!Array.isArray(value)) return [];
+  return value.filter((item): item is string => typeof item === "string" && item.trim() !== "").map((item) => item.trim());
+}
 
 function asCountry(value: unknown): CountryCode {
   if (value === "AT" || value === "DE" || value === "CH" || value === "IT" || value === "FR") return value;
@@ -57,6 +75,8 @@ function mapRow(row: Record<string, unknown>): Section {
     calUnit: row.cal_unit === "cm" || row.cal_unit === "m3s" ? row.cal_unit : null,
     calIndirect: Boolean(row.cal_indirect),
     externalUrl: row.external_url == null ? null : String(row.external_url),
+    links: asLinks(row.links),
+    notes: asNotes(row.notes),
     gauge,
   };
 }

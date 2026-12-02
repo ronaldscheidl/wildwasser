@@ -20,6 +20,11 @@ export type GaugeLink = {
   hydrodienst?: string;
 };
 
+export type SectionLink = {
+  label: string;
+  href: string;
+};
+
 export type Section = {
   id: string;
   source: "rivermap" | "osm";
@@ -45,6 +50,8 @@ export type Section = {
   calUnit: CalUnit | null;
   calIndirect: boolean;
   externalUrl: string | null;
+  links: SectionLink[];
+  notes: string[];
   gauge: GaugeLink | null;
 };
 

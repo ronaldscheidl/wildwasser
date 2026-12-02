@@ -440,7 +440,10 @@ export function Explorer({ sections }: { sections: Section[] }) {
                         onClick={() => setGewaehlt(section.id)}
                       >
                         <td className="px-2 py-2 font-medium">{section.river}</td>
-                        <td className="px-2 py-2">{section.name}</td>
+                        <td className="px-2 py-2">
+                          <div>{section.name}</div>
+                          <Beschreibungen section={section} />
+                        </td>
                         <td className="px-2 py-2">{section.country}</td>
                         <td className="px-2 py-2">{section.grade || "–"}</td>
                         <td className="px-2 py-2">{formatKm(km)}</td>
@@ -488,6 +491,7 @@ export function Explorer({ sections }: { sections: Section[] }) {
                         ) : null}
                         {stufe ? <span className={`rounded-full px-2 py-0.5 ${LAGE_CLASS[stufe]}`}>{LAGE[stufe]}</span> : null}
                       </span>
+                      <Beschreibungen section={section} />
                     </button>
                   </li>
                 );
@@ -612,13 +616,46 @@ function Detail({
           </p>
         )}
       </div>
-      {section.externalUrl ? (
-        <p className="mt-3 text-sm">
-          <a className="text-[#1f4e5f] underline" href={section.externalUrl}>
-            Externe Beschreibung
-          </a>
+      <Beschreibungen section={section} ausführlich />
+    </article>
+  );
+}
+
+function Beschreibungen({ section, ausführlich = false }: { section: Section; ausführlich?: boolean }) {
+  const links = section.links ?? [];
+  const notes = section.notes ?? [];
+  const extra =
+    section.externalUrl && !links.some((link) => link.href === section.externalUrl)
+      ? [{ label: "Extern", href: section.externalUrl }]
+      : [];
+  const alle = [...links, ...extra];
+  if (alle.length === 0 && notes.length === 0) return null;
+  return (
+    <div className={ausführlich ? "mt-3 text-sm" : "mt-1 flex flex-wrap gap-x-3 gap-y-1 text-xs"}>
+      {ausführlich && notes.length > 0 ? (
+        <div className="mb-2 space-y-1 text-stone-700">
+          {notes.map((note) => (
+            <p key={note}>{note}</p>
+          ))}
+        </div>
+      ) : null}
+      {alle.length > 0 ? (
+        <p className={ausführlich ? "flex flex-wrap gap-x-3 gap-y-1" : "contents"}>
+          {ausführlich ? <span className="text-stone-500">Beschreibungen:</span> : null}
+          {alle.map((link) => (
+            <a
+              key={link.href}
+              href={link.href}
+              target="_blank"
+              rel="noreferrer"
+              className="text-[#1f4e5f] underline"
+              onClick={(event) => event.stopPropagation()}
+            >
+              {link.label}
+            </a>
+          ))}
         </p>
       ) : null}
-    </article>
+    </div>
   );
 }

@@ -51,7 +51,7 @@ export default function DatenPage() {
       <ul className="mt-2 list-disc space-y-1 pl-5 text-sm leading-relaxed">
         <li>Korrekturen an Name, Fluss, Schwierigkeit oder Koordinaten stehen in <code>ww_section_overrides</code>. Ein neuer Import überschreibt sie nicht.</li>
         <li>Eine geprüfte Pegelzuordnung ist eine Zeile in <code>ww_section_gauge</code> mit <code>herkunft = manual</code>. Automatische Vorschläge sind ungeprüft.</li>
-        <li>Das Feld für einen externen Beschreibungslink bleibt leer, bis es jemand einträgt. Es wird nicht aus anderen Seiten übernommen.</li>
+        <li>Jede Strecke verlinkt ihre Beschreibung: Rivermap-Abschnitte auf Rivermap, OpenStreetMap-Abschnitte auf die OSM-Linie. Wikipedia, Webseite oder Commons kommen dazu, wenn sie in den offenen Daten stehen. Kurze OSM-Hinweise werden mit angezeigt. Weitere Links kann man in <code>ww_section_overrides.external_url</code> eintragen. Texte von anderen Führern werden nicht übernommen.</li>
       </ul>
 
       <h2 className="mt-8 font-display text-2xl">Hinweis</h2>

@@ -68,10 +68,18 @@ export function SectionMap({
         >
           <Popup>
             <strong>{section.river}</strong>
-            <br />
-            {section.name}
-            <br />
-            WW {section.grade || "–"}
+              <br />
+              {section.name}
+              <br />
+              WW {section.grade || "–"}
+              {(section.links ?? []).map((link) => (
+                <span key={link.href}>
+                  <br />
+                  <a href={link.href} target="_blank" rel="noreferrer">
+                    {link.label}
+                  </a>
+                </span>
+              ))}
           </Popup>
         </CircleMarker>
       ))}

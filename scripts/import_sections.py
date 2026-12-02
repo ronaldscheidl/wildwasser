@@ -30,6 +30,7 @@ import math
 import os
 import re
 import sys
+import urllib.parse
 import urllib.request
 from collections import Counter, defaultdict
 from datetime import datetime, timezone
@@ -287,6 +288,60 @@ def load_paths(raw: dict) -> dict[str, list[list[float]]]:
     return paths
 
 
+def add_link(links: list[dict], label: str, href: str | None) -> None:
+    if not href or not href.startswith(("http://", "https://")):
+        return
+    if any(link["href"] == href for link in links):
+        return
+    links.append({"label": label, "href": href})
+
+
+def wikipedia_link(value: str | None, language: str | None = None) -> dict | None:
+    if not value:
+        return None
+    text = value.strip()
+    lang = language
+    title = text
+    if lang is None and ":" in text:
+        maybe, rest = text.split(":", 1)
+        if re.fullmatch(r"[a-z]{2,3}", maybe):
+            lang, title = maybe, rest
+    if not lang or not re.fullmatch(r"[a-z]{2,3}", lang) or not title.strip():
+        return None
+    slug = urllib.parse.quote(title.strip().replace(" ", "_"), safe="()_")
+    return {"label": f"Wikipedia ({lang})", "href": f"https://{lang}.wikipedia.org/wiki/{slug}"}
+
+
+def links_and_notes_from_tags(tags: dict, osm_id: int | str) -> tuple[list[dict], list[str]]:
+    links: list[dict] = []
+    add_link(links, "OpenStreetMap", f"https://www.openstreetmap.org/way/{osm_id}")
+    for key, value in tags.items():
+        if not isinstance(value, str):
+            continue
+        if key == "wikipedia":
+            link = wikipedia_link(value)
+        elif key.startswith("wikipedia:"):
+            link = wikipedia_link(value, key.split(":", 1)[1])
+        else:
+            link = None
+        if link:
+            add_link(links, link["label"], link["href"])
+    add_link(links, "Webseite", tags.get("website") or tags.get("contact:website"))
+    add_link(links, "Weiterer Link", tags.get("url") if isinstance(tags.get("url"), str) else None)
+    commons = tags.get("wikimedia_commons")
+    if isinstance(commons, str) and commons.strip():
+        slug = urllib.parse.quote(commons.strip().replace(" ", "_"), safe="()_:")
+        add_link(links, "Wikimedia Commons", f"https://commons.wikimedia.org/wiki/{slug}")
+    notes: list[str] = []
+    for key in ("whitewater:description", "canoe:description", "description"):
+        text = tags.get(key)
+        if isinstance(text, str):
+            cleaned = " ".join(text.split())
+            if cleaned and cleaned not in notes and len(cleaned) <= 400:
+                notes.append(cleaned)
+    return links, notes
+
+
 def rivermap_sections(raw: dict, paths: dict[str, list[list[float]]]) -> list[dict]:
     rows = []
     for item in raw["data"]["sections"]:
@@ -302,6 +357,8 @@ def rivermap_sections(raw: dict, paths: dict[str, list[list[float]]]) -> list[di
         calibration = item.get("calibration") or {}
         unit = cal_unit(calibration.get("units"))
         uuid = str(item["uuid"])
+        links: list[dict] = []
+        add_link(links, "Rivermap", item.get("url") if isinstance(item.get("url"), str) else None)
         rows.append(
             {
                 "id": f"rivermap:{uuid}",
@@ -328,6 +385,8 @@ def rivermap_sections(raw: dict, paths: dict[str, list[list[float]]]) -> list[di
                 "calUnit": unit,
                 "calIndirect": bool(calibration.get("isIndirect")) if calibration else False,
                 "externalUrl": None,
+                "links": links,
+                "notes": [],
                 "gauge": None,
                 "path": paths.get(uuid),
             }
@@ -381,6 +440,7 @@ def osm_sections(country: str, elements: list[dict]) -> tuple[list[dict], list[d
         if not section_name or norm_token(section_name) == norm_token(river):
             section_name = "ohne Abschnittsname"
         grade, grade_min, grade_max = parse_grade(str(tags.get("whitewater:section_grade")))
+        links, notes = links_and_notes_from_tags(tags, element["id"])
         put_lon, put_lat = put
         take_lat = take_lon = None
         if take and (take[0] != put[0] or take[1] != put[1]):
@@ -411,6 +471,8 @@ def osm_sections(country: str, elements: list[dict]) -> tuple[list[dict], list[d
                 "calUnit": None,
                 "calIndirect": False,
                 "externalUrl": None,
+                "links": links,
+                "notes": notes,
                 "gauge": None,
                 "path": simplify(coords) if len(coords) > 1 else None,
             }
@@ -967,6 +1029,8 @@ def upsert_supabase(sections: list[dict], pois: list[dict], gauges: list[dict]) 
                 "cal_mw_max": section["calMwMax"],
                 "cal_unit": section["calUnit"],
                 "cal_indirect": section["calIndirect"],
+                "links": section.get("links") or [],
+                "notes": section.get("notes") or [],
                 "path": {"type": "LineString", "coordinates": section["path"]} if section.get("path") else None,
             }
         )
