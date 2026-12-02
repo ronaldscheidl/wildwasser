@@ -906,6 +906,58 @@ def description_score(section: dict, entry: dict) -> int:
     return 0
 
 
+def lfc_catalog_sections() -> list[dict]:
+    path = SOURCE / "lfc_sections.json"
+    if not path.exists():
+        print("keine LFC-Streckenliste", flush=True)
+        return []
+    rows = []
+    for item in json.loads(path.read_text()):
+        lat, lon = item.get("putInLat"), item.get("putInLng")
+        if not valid_coord(lat, lon):
+            continue
+        end_lat, end_lon = item.get("takeOutLat"), item.get("takeOutLng")
+        if not valid_coord(end_lat, end_lon):
+            end_lat, end_lon = None, None
+        grade, grade_min, grade_max = parse_grade(item.get("grade") or "")
+        bid = str(item["bid"])
+        name = (item.get("section") or "").strip() or "ohne Abschnittsname"
+        rows.append(
+            {
+                "id": f"lfc:{bid}",
+                "source": "lfc",
+                "sourceId": bid,
+                "country": item.get("country") or "AT",
+                "river": (item.get("river") or "").strip() or "ohne Flussname",
+                "name": name,
+                "kind": "section",
+                "putInLat": lat,
+                "putInLng": lon,
+                "takeOutLat": end_lat,
+                "takeOutLng": end_lon,
+                "grade": grade,
+                "gradeMin": grade_min,
+                "gradeMax": grade_max,
+                "spotGrades": None,
+                "stationUuid": None,
+                "calLw": None,
+                "calMw": None,
+                "calHw": None,
+                "calMwMin": None,
+                "calMwMax": None,
+                "calUnit": None,
+                "calIndirect": False,
+                "externalUrl": None,
+                "links": [{"label": f"LFC: {name}", "href": f"https://lfc.at/fluesse.php?bid={bid}"}],
+                "notes": [],
+                "gauge": None,
+                "path": item.get("path") or None,
+            }
+        )
+    print(f"LFC-Strecken aufgenommen: {len(rows)}", flush=True)
+    return rows
+
+
 def load_lfc_index() -> list[dict]:
     path = SOURCE / "lfc_index.json"
     if not path.exists():
@@ -1225,6 +1277,7 @@ def main() -> int:
     osm_kept, dropped = dedupe_osm(osm_rows, base)
     sections = base + osm_kept
     lfc_stats = attach_description_links(sections)
+    sections = sections + lfc_catalog_sections()
     gauges = fetch_gauges(args.offline)
     gauge_stats = assign_gauges(sections, gauges)
     by_country = Counter(section["country"] for section in sections)
@@ -1245,6 +1298,7 @@ def main() -> int:
         "gaugesLocated": len(gauges),
         "gaugeMatch": gauge_stats,
         "lfcLinks": lfc_stats,
+        "lfcSections": sum(1 for section in sections if section["source"] == "lfc"),
     }
     write_outputs(sections, pois, stats)
     upsert_supabase(sections, pois, gauges)

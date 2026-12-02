@@ -22,6 +22,37 @@ const LAND: Record<string, string> = {
   CH: "Schweiz",
   IT: "Italien",
   FR: "Frankreich",
+  SI: "Slowenien",
+  CZ: "Tschechien",
+  SK: "Slowakei",
+  HU: "Ungarn",
+  HR: "Kroatien",
+  PL: "Polen",
+  NO: "Norwegen",
+  ES: "Spanien",
+  GB: "Vereinigtes Königreich",
+  GR: "Griechenland",
+  TR: "Türkei",
+  NL: "Niederlande",
+  BE: "Belgien",
+  LU: "Luxemburg",
+  BA: "Bosnien und Herzegowina",
+  ME: "Montenegro",
+  AL: "Albanien",
+  BG: "Bulgarien",
+  RO: "Rumänien",
+  RS: "Serbien",
+  PT: "Portugal",
+  DK: "Dänemark",
+  UA: "Ukraine",
+  GE: "Georgien",
+  NZ: "Neuseeland",
+  US: "Vereinigte Staaten",
+  CR: "Costa Rica",
+  EC: "Ecuador",
+  DO: "Dominikanische Republik",
+  IN: "Indien",
+  KG: "Kirgisistan",
 };
 const ART: Record<string, string> = {
   section: "Abschnitt",
@@ -283,7 +314,7 @@ export function Explorer({ sections }: { sections: Section[] }) {
             <p className="text-xs font-semibold uppercase tracking-[0.16em] text-[#1f4e5f]">Wildwasser</p>
             <h1 className="font-display text-3xl text-stone-900 sm:text-4xl">Strecken</h1>
             <p className="mt-1 max-w-2xl text-sm text-stone-600">
-              Abschnitte in Österreich, Deutschland, der Schweiz, Italien und Frankreich. Schwierigkeit, Entfernung ab einem freien Startpunkt, Pegel als Orientierung.
+              Abschnitte aus Rivermap und OpenStreetMap, dazu alle Führer des Linzer Faltboot Clubs (früher kajak.at). Schwierigkeit, Entfernung ab einem freien Startpunkt, Pegel als Orientierung.
             </p>
           </div>
           <Link href="/daten" className="text-sm font-medium text-[#1f4e5f] underline-offset-2 hover:underline">
@@ -338,11 +369,14 @@ export function Explorer({ sections }: { sections: Section[] }) {
           <label className="text-sm">
             <span className="mb-1 block text-stone-600">Land</span>
             <select value={land} onChange={(event) => setLand(event.target.value)} className="w-full rounded-lg border border-stone-300 bg-white px-2 py-2">
-              {Object.entries(LAND).map(([code, label]) => (
-                <option key={code} value={code}>
-                  {label}
-                </option>
-              ))}
+              <option value="alle">alle Länder</option>
+              {[...new Set(sections.map((section) => section.country))]
+                .sort((a, b) => (LAND[a] ?? a).localeCompare(LAND[b] ?? b, "de"))
+                .map((code) => (
+                  <option key={code} value={code}>
+                    {LAND[code] ?? code}
+                  </option>
+                ))}
             </select>
           </label>
           <label className="text-sm">
@@ -551,7 +585,7 @@ function Detail({
     .join(" · ");
   return (
     <article className="rounded-xl border border-stone-200 bg-white p-4">
-      <p className="text-xs uppercase tracking-wide text-stone-500">{LAND[section.country]} · {ART[section.kind] ?? section.kind}</p>
+      <p className="text-xs uppercase tracking-wide text-stone-500">{LAND[section.country] ?? section.country} · {ART[section.kind] ?? section.kind}</p>
       <h2 className="font-display text-2xl">
         {section.river}
         <span className="text-stone-500"> · {section.name}</span>
@@ -578,7 +612,7 @@ function Detail({
         </div>
         <div>
           <dt className="text-stone-500">Quelle</dt>
-          <dd>{section.source === "rivermap" ? "Rivermap" : "OpenStreetMap"}</dd>
+          <dd>{section.source === "rivermap" ? "Rivermap" : section.source === "lfc" ? "LFC, früher kajak.at" : "OpenStreetMap"}</dd>
         </div>
       </dl>
       <div className="mt-3 rounded-lg bg-stone-50 p-3 text-sm">

@@ -28,7 +28,7 @@ function asNotes(value: unknown): string[] {
 }
 
 function asCountry(value: unknown): CountryCode {
-  if (value === "AT" || value === "DE" || value === "CH" || value === "IT" || value === "FR") return value;
+  if (typeof value === "string" && /^[A-Z]{2}$/.test(value)) return value;
   return "AT";
 }
 
@@ -52,7 +52,7 @@ function mapRow(row: Record<string, unknown>): Section {
       : null;
   return {
     id: String(row.id),
-    source: row.source === "osm" ? "osm" : "rivermap",
+    source: row.source === "osm" ? "osm" : row.source === "lfc" ? "lfc" : "rivermap",
     sourceId: String(row.source_id ?? ""),
     country: asCountry(row.country),
     river: String(row.river ?? ""),

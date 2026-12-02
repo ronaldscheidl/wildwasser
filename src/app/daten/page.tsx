@@ -51,7 +51,7 @@ export default function DatenPage() {
       <ul className="mt-2 list-disc space-y-1 pl-5 text-sm leading-relaxed">
         <li>Korrekturen an Name, Fluss, Schwierigkeit oder Koordinaten stehen in <code>ww_section_overrides</code>. Ein neuer Import überschreibt sie nicht.</li>
         <li>Eine geprüfte Pegelzuordnung ist eine Zeile in <code>ww_section_gauge</code> mit <code>herkunft = manual</code>. Automatische Vorschläge sind ungeprüft.</li>
-        <li>Jede Strecke verlinkt ihre Beschreibung. Rivermap-Abschnitte öffnen Rivermap, OpenStreetMap-Abschnitte die OSM-Linie. Wo der Name eindeutig zusammenpasst, kommt zusätzlich der Führer des Linzer Faltboot Clubs dazu, die frühere kajak.at-Datenbank, mit Text, Fotos und Video auf deren Seite. Wikipedia oder eine Webseite kommen dazu, wenn sie in den offenen Daten stehen. Der Text und die Bilder bleiben dort, sie werden hier nicht kopiert. Weitere Links kann man in <code>ww_section_overrides.external_url</code> eintragen.</li>
+        <li>Alle Abschnitte der LFC-Flussdatenbank, früher kajak.at, sind als eigene Strecken dabei, mit Linie und Link auf die Beschreibung. Text, Fotos und Videos bleiben auf lfc.at. Rivermap- und OSM-Strecken verlinken zusätzlich dorthin, wenn der Name klar zusammenpasst. Wikipedia oder eine Webseite kommen dazu, wenn sie in den offenen Daten stehen. Weitere Links kann man in <code>ww_section_overrides.external_url</code> eintragen.</li>
       </ul>
 
       <h2 className="mt-8 font-display text-2xl">Hinweis</h2>

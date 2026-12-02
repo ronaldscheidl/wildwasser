@@ -1,4 +1,4 @@
-export type CountryCode = "AT" | "DE" | "CH" | "IT" | "FR";
+export type CountryCode = string;
 export type CalUnit = "cm" | "m3s";
 export type PegelQuelle = "noe" | "ooe" | "bund";
 export type PegelParameter = "W" | "Q";
@@ -27,7 +27,7 @@ export type SectionLink = {
 
 export type Section = {
   id: string;
-  source: "rivermap" | "osm";
+  source: "rivermap" | "osm" | "lfc";
   sourceId: string;
   country: CountryCode;
   river: string;
