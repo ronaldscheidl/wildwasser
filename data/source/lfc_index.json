@@ -1,0 +1,5105 @@
+[
+ {
+  "bid": "280",
+  "river": "Alm",
+  "section": "Jagersimmerl - Grünau",
+  "grade": "I-II",
+  "country": "AT"
+ },
+ {
+  "bid": "22",
+  "river": "Feldaist",
+  "section": "Pregarten - Kriehmühle",
+  "grade": "IV",
+  "country": "AT"
+ },
+ {
+  "bid": "122",
+  "river": "Gimbach",
+  "section": "Gimbach",
+  "grade": "IV-V",
+  "country": "AT"
+ },
+ {
+  "bid": "33",
+  "river": "Große Mühl",
+  "section": "Aigen - Haslach",
+  "grade": "I-II",
+  "country": "AT"
+ },
+ {
+  "bid": "181",
+  "river": "Große Naarn",
+  "section": "Ruine Ruttenstein - Pierbach",
+  "grade": "II-IV",
+  "country": "AT"
+ },
+ {
+  "bid": "116",
+  "river": "Große Rodl",
+  "section": "Gramastetten - Rottenegg",
+  "grade": "III-V",
+  "country": "AT"
+ },
+ {
+  "bid": "31",
+  "river": "Koppentraun",
+  "section": "Bad Aussee - Koppenrast",
+  "grade": "IV",
+  "country": "AT"
+ },
+ {
+  "bid": "114",
+  "river": "Krumme Steyrling",
+  "section": "Oberlauf",
+  "grade": "III",
+  "country": "AT"
+ },
+ {
+  "bid": "124",
+  "river": "Krumme Steyrling",
+  "section": "Endschlucht",
+  "grade": "II-III",
+  "country": "AT"
+ },
+ {
+  "bid": "118",
+  "river": "Laussabach",
+  "section": "Wasserfall",
+  "grade": "IV",
+  "country": "AT"
+ },
+ {
+  "bid": "111",
+  "river": "Mitterweißenbach",
+  "section": "Mitterweißenbach",
+  "grade": "II-III",
+  "country": "AT"
+ },
+ {
+  "bid": "119",
+  "river": "Naarn",
+  "section": "Naarnschluchten",
+  "grade": "IV-V",
+  "country": "AT"
+ },
+ {
+  "bid": "281",
+  "river": "Reichraming",
+  "section": "Weißwasser - Reichraming",
+  "grade": "II-IV",
+  "country": "AT"
+ },
+ {
+  "bid": "198",
+  "river": "Rettenbach",
+  "section": "Standardstrecke",
+  "grade": "III-V",
+  "country": "AT"
+ },
+ {
+  "bid": "176",
+  "river": "Schwarze Aist",
+  "section": "Harrachstal - Weitersfelden",
+  "grade": "II-IV",
+  "country": "AT"
+ },
+ {
+  "bid": "46",
+  "river": "Steyr",
+  "section": "Stromboding - Elisabethsee (Obere Steyr)",
+  "grade": "III",
+  "country": "AT"
+ },
+ {
+  "bid": "70",
+  "river": "Steyr",
+  "section": "Klaus - Agonitz",
+  "grade": "II",
+  "country": "AT"
+ },
+ {
+  "bid": "47",
+  "river": "Steyr",
+  "section": "Agonitz - Haunoldmühle (Untere Steyr)",
+  "grade": "II",
+  "country": "AT"
+ },
+ {
+  "bid": "49",
+  "river": "Teichl",
+  "section": "Windischgarsten - Elisabethsee",
+  "grade": "II-III",
+  "country": "AT"
+ },
+ {
+  "bid": "58",
+  "river": "Traun",
+  "section": "Lauffen - Ebensee",
+  "grade": "II",
+  "country": "AT"
+ },
+ {
+  "bid": "117",
+  "river": "Traun",
+  "section": "Traunfall - Welser Wehr",
+  "grade": "I-II",
+  "country": "AT"
+ },
+ {
+  "bid": "115",
+  "river": "Vorderer Rettenbach",
+  "section": "Brücke - Stausee",
+  "grade": "II-IV",
+  "country": "AT"
+ },
+ {
+  "bid": "123",
+  "river": "Vorderer Rinnbach",
+  "section": "Vorderer Rinnbach",
+  "grade": "III-IV",
+  "country": "AT"
+ },
+ {
+  "bid": "125",
+  "river": "Waldaist",
+  "section": "Riedlhammerkatarakt",
+  "grade": "IV-V",
+  "country": "AT"
+ },
+ {
+  "bid": "50",
+  "river": "Waldaist",
+  "section": "Schafflmühle - Hohensteg",
+  "grade": "II-III",
+  "country": "AT"
+ },
+ {
+  "bid": "94",
+  "river": "Aschach",
+  "section": "Kropfmühle - Steinwänd (Waldschlucht)",
+  "grade": "I-III",
+  "country": "AT"
+ },
+ {
+  "bid": "132",
+  "river": "Donau",
+  "section": "Erlau - Inzell",
+  "grade": "0",
+  "country": "AT"
+ },
+ {
+  "bid": "137",
+  "river": "Donau",
+  "section": "Inzell - Linz",
+  "grade": "0",
+  "country": "AT"
+ },
+ {
+  "bid": "140",
+  "river": "Donau",
+  "section": "Fischwanderhilfe Ottensheim",
+  "grade": "0",
+  "country": "AT"
+ },
+ {
+  "bid": "138",
+  "river": "Donau",
+  "section": "Linz - Wallsee",
+  "grade": "0",
+  "country": "AT"
+ },
+ {
+  "bid": "784",
+  "river": "Donau",
+  "section": "Linz Tunnelrunde",
+  "grade": "0-I",
+  "country": "AT"
+ },
+ {
+  "bid": "129",
+  "river": "Donau",
+  "section": "Umgehungsgerinne Asten",
+  "grade": "0-I",
+  "country": "AT"
+ },
+ {
+  "bid": "197",
+  "river": "Feldaist",
+  "section": "Selker - Pregarten (Obere Feldaist)",
+  "grade": "I-III",
+  "country": "AT"
+ },
+ {
+  "bid": "121",
+  "river": "Frauenweissenbach",
+  "section": "Oberlauf",
+  "grade": "III-V",
+  "country": "AT"
+ },
+ {
+  "bid": "178",
+  "river": "Gosaubach",
+  "section": "Ausleitungsstrecke",
+  "grade": "III-V",
+  "country": "AT"
+ },
+ {
+  "bid": "69",
+  "river": "Große Mühl",
+  "section": "Grenze - Klaffer (Oberlauf)",
+  "grade": "I",
+  "country": "AT"
+ },
+ {
+  "bid": "157",
+  "river": "Große Mühl",
+  "section": "Haslach - Stausee Neufelden",
+  "grade": "I-II",
+  "country": "AT"
+ },
+ {
+  "bid": "113",
+  "river": "Große Mühl",
+  "section": "Neufelden - Donaumündung (Unterlauf)",
+  "grade": "II-IV",
+  "country": "AT"
+ },
+ {
+  "bid": "159",
+  "river": "Große Rodl",
+  "section": "Untergeng - Grammastetten",
+  "grade": "II-IV",
+  "country": "AT"
+ },
+ {
+  "bid": "436",
+  "river": "Ipfbach",
+  "section": "St. Florian - Donau",
+  "grade": "I-II",
+  "country": "AT"
+ },
+ {
+  "bid": "57",
+  "river": "Ischl",
+  "section": "Strobl - Bad Ischl",
+  "grade": "II",
+  "country": "AT"
+ },
+ {
+  "bid": "196",
+  "river": "Kleine Rodl",
+  "section": "Stausee - Rottenegg",
+  "grade": "III-V",
+  "country": "AT"
+ },
+ {
+  "bid": "95",
+  "river": "Krems",
+  "section": "Achleiten - Neuhofen",
+  "grade": "I-II",
+  "country": "AT"
+ },
+ {
+  "bid": "64",
+  "river": "Krumme Steyrling",
+  "section": "Bodinggraben - Haunoldmühle",
+  "grade": "II-III",
+  "country": "AT"
+ },
+ {
+  "bid": "160",
+  "river": "Laussabach",
+  "section": "Unterlaussa - Kraftwerk",
+  "grade": "II-IV",
+  "country": "AT"
+ },
+ {
+  "bid": "437",
+  "river": "Mitterwasser",
+  "section": "Großer Weikerlsee - Donau",
+  "grade": "I-II",
+  "country": "AT"
+ },
+ {
+  "bid": "342",
+  "river": "Naarn",
+  "section": "Schwemmnaarn",
+  "grade": "I",
+  "country": "AT"
+ },
+ {
+  "bid": "341",
+  "river": "Naarn",
+  "section": "Perg - Donaualtarm (Unterlauf)",
+  "grade": "I-II",
+  "country": "AT"
+ },
+ {
+  "bid": "120",
+  "river": "Offenseebach",
+  "section": "No Brainer Wasserfälle",
+  "grade": "V",
+  "country": "AT"
+ },
+ {
+  "bid": "291",
+  "river": "Osterbach",
+  "section": "Fronau - Oberkappel (Unterlauf)",
+  "grade": "II-IV",
+  "country": "AT"
+ },
+ {
+  "bid": "179",
+  "river": "Pesenbach",
+  "section": "Gerling - Mühllacken",
+  "grade": "III-VI",
+  "country": "AT"
+ },
+ {
+  "bid": "194",
+  "river": "Pießling",
+  "section": "Pießling Ursprung - Roßleiten (Oberlauf)",
+  "grade": "IV-V",
+  "country": "AT"
+ },
+ {
+  "bid": "195",
+  "river": "Pießling",
+  "section": "Roßleiten - Wehr (Unterlauf)",
+  "grade": "II-III",
+  "country": "AT"
+ },
+ {
+  "bid": "289",
+  "river": "Ranna",
+  "section": "Wildenranna - Oberkappel (Oberlauf)",
+  "grade": "I-II",
+  "country": "AT"
+ },
+ {
+  "bid": "185",
+  "river": "Rindbach",
+  "section": "Rindbach",
+  "grade": "III-V",
+  "country": "AT"
+ },
+ {
+  "bid": "986",
+  "river": "Schwarzaubach",
+  "section": "Hörzenschlag - Königswiesen",
+  "grade": "III-V",
+  "country": "AT"
+ },
+ {
+  "bid": "177",
+  "river": "Steinbach",
+  "section": "Steinbachgraben",
+  "grade": "IV-V",
+  "country": "AT"
+ },
+ {
+  "bid": "274",
+  "river": "Steinerne Mühl",
+  "section": "Helfenberg - Haslach",
+  "grade": "I-III",
+  "country": "AT"
+ },
+ {
+  "bid": "282",
+  "river": "Steyr",
+  "section": "Aschach - Steyr",
+  "grade": "I",
+  "country": "AT"
+ },
+ {
+  "bid": "1068",
+  "river": "Steyrling",
+  "section": "Steyrling - Eisenbahnbrücke (Klamm)",
+  "grade": "II-IV",
+  "country": "AT"
+ },
+ {
+  "bid": "439",
+  "river": "Traun",
+  "section": "Wels - Pucking",
+  "grade": "I",
+  "country": "AT"
+ },
+ {
+  "bid": "438",
+  "river": "Traun",
+  "section": "Pucking - Traunmündung",
+  "grade": "I-II",
+  "country": "AT"
+ },
+ {
+  "bid": "72",
+  "river": "Vöckla",
+  "section": "Timelkam - Wankham",
+  "grade": "I-II",
+  "country": "AT"
+ },
+ {
+  "bid": "183",
+  "river": "Waldaist",
+  "section": "Weitersfelden - Schwaighof",
+  "grade": "I-V",
+  "country": "AT"
+ },
+ {
+  "bid": "1069",
+  "river": "Weißenbach (Bad G.)",
+  "section": "Chorinsky Klause - Weißenbach",
+  "grade": "II-IV",
+  "country": "AT"
+ },
+ {
+  "bid": "276",
+  "river": "Enns",
+  "section": "Mandling - Schladming",
+  "grade": "II-III",
+  "country": "AT"
+ },
+ {
+  "bid": "346",
+  "river": "Enns",
+  "section": "Schladming - Gesäuseeingang (Wanderstrecke)",
+  "grade": "I-II",
+  "country": "AT"
+ },
+ {
+  "bid": "210",
+  "river": "Enns",
+  "section": "Gstatterbodenstrecke",
+  "grade": "II-IV",
+  "country": "AT"
+ },
+ {
+  "bid": "150",
+  "river": "Enns",
+  "section": "Kummerbrücke",
+  "grade": "III-V",
+  "country": "AT"
+ },
+ {
+  "bid": "1104",
+  "river": "Große Sölk",
+  "section": "St. Nikolai - Stausee (Standardstrecke) †",
+  "grade": "III-V",
+  "country": "AT"
+ },
+ {
+  "bid": "999",
+  "river": "Grundlseetraun",
+  "section": "Grundlsee - Bad Aussee",
+  "grade": "II-III",
+  "country": "AT"
+ },
+ {
+  "bid": "216",
+  "river": "Gulling",
+  "section": "Oppenberg - Kraftwerk (Standardstrecke)",
+  "grade": "II-IV",
+  "country": "AT"
+ },
+ {
+  "bid": "73",
+  "river": "Hinterwildalpenbach",
+  "section": "Waldbad - Salza",
+  "grade": "III-IV",
+  "country": "AT"
+ },
+ {
+  "bid": "1105",
+  "river": "Kleine Sölk",
+  "section": "Standardstrecke",
+  "grade": "III-IV",
+  "country": "AT"
+ },
+ {
+  "bid": "521",
+  "river": "Mur",
+  "section": "Murau - Unzmarkt",
+  "grade": "I-II",
+  "country": "AT"
+ },
+ {
+  "bid": "771",
+  "river": "Mur",
+  "section": "Mühlgang - Slalomstrecke",
+  "grade": "I",
+  "country": "AT"
+ },
+ {
+  "bid": "769",
+  "river": "Mur",
+  "section": "Weinzödl - KC Graz",
+  "grade": "I-III",
+  "country": "AT"
+ },
+ {
+  "bid": "292",
+  "river": "Mur",
+  "section": "Oberschwarza - Sveti Martin na Muri (Grenzmur)",
+  "grade": "I-II",
+  "country": "AT"
+ },
+ {
+  "bid": "913",
+  "river": "Mürz",
+  "section": "Frein - Ende S-Kurve (Totes Weib Schlucht)",
+  "grade": "II-III",
+  "country": "AT"
+ },
+ {
+  "bid": "914",
+  "river": "Mürz",
+  "section": "Ende S-Kurve - Mürzsteg",
+  "grade": "II",
+  "country": "AT"
+ },
+ {
+  "bid": "343",
+  "river": "Raab",
+  "section": "Arzberg - Grillbichl (Obere Raabklamm)",
+  "grade": "II",
+  "country": "AT"
+ },
+ {
+  "bid": "344",
+  "river": "Raab",
+  "section": "Mortantsch - St. Ruprecht (Kleine Raabklamm)",
+  "grade": "I-II",
+  "country": "AT"
+ },
+ {
+  "bid": "456",
+  "river": "Salza",
+  "section": "Walster Mündung - Rasing (Rasing Schlucht)",
+  "grade": "I-II",
+  "country": "AT"
+ },
+ {
+  "bid": "63",
+  "river": "Salza",
+  "section": "Greith - Weichselboden (Klausgraben)",
+  "grade": "II",
+  "country": "AT"
+ },
+ {
+  "bid": "87",
+  "river": "Salza",
+  "section": "Prescenyklause - Wildalpen",
+  "grade": "I-III",
+  "country": "AT"
+ },
+ {
+  "bid": "254",
+  "river": "Salza",
+  "section": "Wildalpen - Fachwerk",
+  "grade": "II-III",
+  "country": "AT"
+ },
+ {
+  "bid": "255",
+  "river": "Salza",
+  "section": "Fachwerk - Saggraben",
+  "grade": "II-III",
+  "country": "AT"
+ },
+ {
+  "bid": "294",
+  "river": "Schwarze Sulm",
+  "section": "Grabenjosl - Schwanberg",
+  "grade": "IV-V",
+  "country": "AT"
+ },
+ {
+  "bid": "347",
+  "river": "Sulm",
+  "section": "Gleinstätten - Leibnitz (Wanderstrecke)",
+  "grade": "0-I",
+  "country": "AT"
+ },
+ {
+  "bid": "1098",
+  "river": "Talbach",
+  "section": "Untertal - Schladming (Talbachklamm)",
+  "grade": "IV-V",
+  "country": "AT"
+ },
+ {
+  "bid": "213",
+  "river": "Untertalbach",
+  "section": "Hinkerlehen - Untertal (Klamm)",
+  "grade": "IV-V",
+  "country": "AT"
+ },
+ {
+  "bid": "1089",
+  "river": "Altausseer Traun",
+  "section": "See - Mündung",
+  "grade": "II-III",
+  "country": "AT"
+ },
+ {
+  "bid": "1096",
+  "river": "Donnersbach",
+  "section": "Oberlauf †",
+  "grade": "II-IV",
+  "country": "AT"
+ },
+ {
+  "bid": "1093",
+  "river": "Donnersbach",
+  "section": "Klamm",
+  "grade": "III-V",
+  "country": "AT"
+ },
+ {
+  "bid": "1103",
+  "river": "Erzbach",
+  "section": "Leopoldsteiner See - Hieflau (Standardstrecke) †",
+  "grade": "II-III",
+  "country": "AT"
+ },
+ {
+  "bid": "351",
+  "river": "Feistritz",
+  "section": "Rettenegg - Strallegg (Obere)",
+  "grade": "II-III",
+  "country": "AT"
+ },
+ {
+  "bid": "1013",
+  "river": "Feistritz",
+  "section": "Neudörfl - Schlosstal (Mittlere)",
+  "grade": "II",
+  "country": "AT"
+ },
+ {
+  "bid": "356",
+  "river": "Finstergrabenbach",
+  "section": "Quellbäche - Radmer",
+  "grade": "II-III",
+  "country": "AT"
+ },
+ {
+  "bid": "348",
+  "river": "Kainach",
+  "section": "Voitsberg - Gaisfeld (Oberlauf)",
+  "grade": "II",
+  "country": "AT"
+ },
+ {
+  "bid": "349",
+  "river": "Kainach",
+  "section": "Gaisfeld - Lieboch (Mittellauf)",
+  "grade": "I-II",
+  "country": "AT"
+ },
+ {
+  "bid": "350",
+  "river": "Kainach",
+  "section": "Lieboch - Wildon (Unterlauf)",
+  "grade": "I-II",
+  "country": "AT"
+ },
+ {
+  "bid": "352",
+  "river": "Liesing",
+  "section": "Timmersdorf - Mur (Unterlauf)",
+  "grade": "I-II",
+  "country": "AT"
+ },
+ {
+  "bid": "1090",
+  "river": "Mendlingbach",
+  "section": "Großegg - Lassing (Oberlauf)",
+  "grade": "II-III",
+  "country": "AT"
+ },
+ {
+  "bid": "353",
+  "river": "Mendlingbach",
+  "section": "Lassing - vor Staumauer (Unterlauf)",
+  "grade": "III",
+  "country": "AT"
+ },
+ {
+  "bid": "768",
+  "river": "Mur",
+  "section": "KC Graz - Kalsdorf",
+  "grade": "I-II",
+  "country": "AT"
+ },
+ {
+  "bid": "770",
+  "river": "Mur",
+  "section": "Kalsdorf - Wildon",
+  "grade": "I-II",
+  "country": "AT"
+ },
+ {
+  "bid": "1002",
+  "river": "Obertalbach",
+  "section": "Hopfriesen - Gmeiner (Oberlauf)",
+  "grade": "II-IV",
+  "country": "AT"
+ },
+ {
+  "bid": "1091",
+  "river": "Obertalbach",
+  "section": "Gmeiner - Untertal (Klamm)",
+  "grade": "IV-V",
+  "country": "AT"
+ },
+ {
+  "bid": "525",
+  "river": "Ödenseetraun",
+  "section": "Kainisch - Unterkainisch",
+  "grade": "II-IV",
+  "country": "AT"
+ },
+ {
+  "bid": "1094",
+  "river": "Radmer",
+  "section": "Radmer - Erzbach",
+  "grade": "II-IV",
+  "country": "AT"
+ },
+ {
+  "bid": "692",
+  "river": "Rotmoosbach",
+  "section": "Dürradmer - Rotmoos (Dürradmer Schlucht)",
+  "grade": "III-V",
+  "country": "AT"
+ },
+ {
+  "bid": "1095",
+  "river": "Rotmoosbach",
+  "section": "Unterer Rotmoosbach",
+  "grade": "II-IV",
+  "country": "AT"
+ },
+ {
+  "bid": "523",
+  "river": "Salza",
+  "section": "Gußwerk - Greith",
+  "grade": "I-II",
+  "country": "AT"
+ },
+ {
+  "bid": "345",
+  "river": "Teigitsch",
+  "section": "Stampf - Edelschrott (Oberlauf)",
+  "grade": "II-III",
+  "country": "AT"
+ },
+ {
+  "bid": "1092",
+  "river": "Untertalbach",
+  "section": "Riesachfälle - GH Tetter (Oberlauf)",
+  "grade": "I-IV",
+  "country": "AT"
+ },
+ {
+  "bid": "1099",
+  "river": "Walster",
+  "section": "Hubertussee - Salzamündung",
+  "grade": "I-II",
+  "country": "AT"
+ },
+ {
+  "bid": "298",
+  "river": "Braunau",
+  "section": "Schrems - Gmünd",
+  "grade": "I-IV",
+  "country": "AT"
+ },
+ {
+  "bid": "441",
+  "river": "Enns",
+  "section": "Garsten - Thaling",
+  "grade": "I-II",
+  "country": "AT"
+ },
+ {
+  "bid": "67",
+  "river": "Erlauf",
+  "section": "Erlaufboden - Kienberg (Standardstrecke)",
+  "grade": "II-III",
+  "country": "AT"
+ },
+ {
+  "bid": "209",
+  "river": "Erlauf",
+  "section": "Purgstall - Türkensturz (Purgstallschlucht)",
+  "grade": "I-II",
+  "country": "AT"
+ },
+ {
+  "bid": "528",
+  "river": "Große Krems",
+  "section": "Brauhaus - Hohenstein",
+  "grade": "II-III",
+  "country": "AT"
+ },
+ {
+  "bid": "793",
+  "river": "Große Krems",
+  "section": "Hohenstein - Imbach",
+  "grade": "II-III",
+  "country": "AT"
+ },
+ {
+  "bid": "199",
+  "river": "Großer Kamp",
+  "section": "Heumühle - Ritterkamp",
+  "grade": "II-III",
+  "country": "AT"
+ },
+ {
+  "bid": "235",
+  "river": "Kamp",
+  "section": "Roiten - Utissenbach",
+  "grade": "I-III",
+  "country": "AT"
+ },
+ {
+  "bid": "522",
+  "river": "Kamp",
+  "section": "Wegscheid - Rosenburg",
+  "grade": "I-II",
+  "country": "AT"
+ },
+ {
+  "bid": "226",
+  "river": "Kleiner Kamp",
+  "section": "Wiesmühle - Rapottenstein (Schütt)",
+  "grade": "II-IV",
+  "country": "AT"
+ },
+ {
+  "bid": "302",
+  "river": "Lainsitz",
+  "section": "Roßbruck - Weitra (Gabrielental)",
+  "grade": "I-III",
+  "country": "AT"
+ },
+ {
+  "bid": "305",
+  "river": "Mährische Thaya",
+  "section": "Weikertschlag - Raabs (Unterlauf)",
+  "grade": "I",
+  "country": "AT"
+ },
+ {
+  "bid": "417",
+  "river": "March",
+  "section": "Bernhardsthal - Devín",
+  "grade": "I",
+  "country": "AT"
+ },
+ {
+  "bid": "418",
+  "river": "Mühlkamp",
+  "section": "Schloss Grafenegg - Altenwörth",
+  "grade": "I-II",
+  "country": "AT"
+ },
+ {
+  "bid": "331",
+  "river": "Ötscherbach",
+  "section": "Schleierfall - Erlaufboden (Ötschergräben)",
+  "grade": "III-V",
+  "country": "AT"
+ },
+ {
+  "bid": "419",
+  "river": "Pulkau",
+  "section": "Schwarze Brücke - Pulkau",
+  "grade": "II-III",
+  "country": "AT"
+ },
+ {
+  "bid": "420",
+  "river": "Pulkau",
+  "section": "Pulkau - Zellerndorf",
+  "grade": "I-II",
+  "country": "AT"
+ },
+ {
+  "bid": "306",
+  "river": "Purzelkamp",
+  "section": "Waldhausen - Rastenfeld",
+  "grade": "I-III",
+  "country": "AT"
+ },
+ {
+  "bid": "977",
+  "river": "Schwarza",
+  "section": "Singerin - Rax Seilbahn",
+  "grade": "I-III",
+  "country": "AT"
+ },
+ {
+  "bid": "309",
+  "river": "Seebsbach",
+  "section": "Aigen - Raabs (Unterlauf)",
+  "grade": "I-III",
+  "country": "AT"
+ },
+ {
+  "bid": "74",
+  "river": "Ybbs",
+  "section": "Langau - Lunz",
+  "grade": "I-II",
+  "country": "AT"
+ },
+ {
+  "bid": "852",
+  "river": "Ybbs",
+  "section": "Hollenstein - Ofenbach",
+  "grade": "I-II",
+  "country": "AT"
+ },
+ {
+  "bid": "307",
+  "river": "Zwettl",
+  "section": "Wurmbrand - Klingenmühle (Oberlauf)",
+  "grade": "I-II",
+  "country": "AT"
+ },
+ {
+  "bid": "421",
+  "river": "Zwettl",
+  "section": "Syrafeld - Zwettl",
+  "grade": "I-II",
+  "country": "AT"
+ },
+ {
+  "bid": "990",
+  "river": "Angerbach",
+  "section": "Annagraben - Erlaufboden (Standardstrecke)",
+  "grade": "II-IV",
+  "country": "AT"
+ },
+ {
+  "bid": "332",
+  "river": "Blindbach",
+  "section": "Kleinwolfstein - Thalling (Waldschlucht)",
+  "grade": "I-III",
+  "country": "AT"
+ },
+ {
+  "bid": "139",
+  "river": "Donau",
+  "section": "Wallsee - Ybbs",
+  "grade": "0",
+  "country": "AT"
+ },
+ {
+  "bid": "268",
+  "river": "Donau",
+  "section": "Ybbs - Aggsbach Markt",
+  "grade": "0",
+  "country": "AT"
+ },
+ {
+  "bid": "269",
+  "river": "Donau",
+  "section": "Aggsbach Markt - Mautern",
+  "grade": "0",
+  "country": "AT"
+ },
+ {
+  "bid": "415",
+  "river": "Donau",
+  "section": "Spitz - Krems",
+  "grade": "0",
+  "country": "AT"
+ },
+ {
+  "bid": "270",
+  "river": "Donau",
+  "section": "Mautern - Tulln",
+  "grade": "0",
+  "country": "AT"
+ },
+ {
+  "bid": "271",
+  "river": "Donau",
+  "section": "Tulln - Wien",
+  "grade": "0",
+  "country": "AT"
+ },
+ {
+  "bid": "272",
+  "river": "Donau",
+  "section": "Wien - Hainburg",
+  "grade": "0",
+  "country": "AT"
+ },
+ {
+  "bid": "273",
+  "river": "Donau",
+  "section": "Hainburg - Bratislava",
+  "grade": "0",
+  "country": "AT"
+ },
+ {
+  "bid": "299",
+  "river": "Elexenbach",
+  "section": "Groß-Neusiedl - Gmünd",
+  "grade": "I-III",
+  "country": "AT"
+ },
+ {
+  "bid": "442",
+  "river": "Enns",
+  "section": "Thaling - Donau",
+  "grade": "I",
+  "country": "AT"
+ },
+ {
+  "bid": "435",
+  "river": "Erla",
+  "section": "Erla - Wallsee",
+  "grade": "I-II",
+  "country": "AT"
+ },
+ {
+  "bid": "1018",
+  "river": "Erlauf",
+  "section": "Erlaufmäuer",
+  "grade": "IV-VI",
+  "country": "AT"
+ },
+ {
+  "bid": "1062",
+  "river": "Feistritz (Pitten)",
+  "section": "Kirchberg - Pitten",
+  "grade": "I-II",
+  "country": "AT"
+ },
+ {
+  "bid": "1058",
+  "river": "Große Ysper",
+  "section": "Altenmarkt - Ysper",
+  "grade": "II-IV",
+  "country": "AT"
+ },
+ {
+  "bid": "333",
+  "river": "Hammerbach",
+  "section": "Oberkirchen - Hollenstein",
+  "grade": "I-III",
+  "country": "AT"
+ },
+ {
+  "bid": "1067",
+  "river": "Hundsaubach",
+  "section": "Hundsaubach",
+  "grade": "III-IV",
+  "country": "AT"
+ },
+ {
+  "bid": "304",
+  "river": "Kleine Erlauf",
+  "section": "Zarnsdorf - Berging (Unterlauf)",
+  "grade": "I",
+  "country": "AT"
+ },
+ {
+  "bid": "416",
+  "river": "Kleine Ybbs",
+  "section": "Maria Seesal - Mündung",
+  "grade": "II-III",
+  "country": "AT"
+ },
+ {
+  "bid": "693",
+  "river": "Laabenbach",
+  "section": "Glashütte - Neustift-Innermanzing",
+  "grade": "I-III",
+  "country": "AT"
+ },
+ {
+  "bid": "334",
+  "river": "Lunzer Seebach",
+  "section": "Seebad - Mündung in Ybbs",
+  "grade": "II-III",
+  "country": "AT"
+ },
+ {
+  "bid": "1111",
+  "river": "Naßbach",
+  "section": "Hinternaßwald - Singerin",
+  "grade": "II-III",
+  "country": "AT"
+ },
+ {
+  "bid": "1063",
+  "river": "Neuhauser Bach",
+  "section": "Steilzone",
+  "grade": "III-V",
+  "country": "AT"
+ },
+ {
+  "bid": "1064",
+  "river": "Pielach",
+  "section": "Klause - Schwarzenbach (Oberste Pielach)",
+  "grade": "III-V",
+  "country": "AT"
+ },
+ {
+  "bid": "1065",
+  "river": "Pielach",
+  "section": "Laubenbachmühle - Kirchberg",
+  "grade": "II-III",
+  "country": "AT"
+ },
+ {
+  "bid": "335",
+  "river": "Pielach",
+  "section": "Kirchberg - Rabenstein",
+  "grade": "I-II",
+  "country": "AT"
+ },
+ {
+  "bid": "434",
+  "river": "Pielach",
+  "section": "Hofstetten - Melk",
+  "grade": "I-II",
+  "country": "AT"
+ },
+ {
+  "bid": "1112",
+  "river": "Piesting",
+  "section": "Zellenbach - Pernitz",
+  "grade": "II",
+  "country": "AT"
+ },
+ {
+  "bid": "1114",
+  "river": "Pitten",
+  "section": "Grimmenstein - Seebenstein",
+  "grade": "I-II",
+  "country": "AT"
+ },
+ {
+  "bid": "1113",
+  "river": "Preinbach",
+  "section": "Klammstrecke",
+  "grade": "II-IV",
+  "country": "AT"
+ },
+ {
+  "bid": "308",
+  "river": "Reißbach (Dračice)",
+  "section": "Litschau - Františkov",
+  "grade": "I-III",
+  "country": "AT"
+ },
+ {
+  "bid": "338",
+  "river": "Rotmoosbach",
+  "section": "Wasserfallstrecke",
+  "grade": "III-V",
+  "country": "AT"
+ },
+ {
+  "bid": "1117",
+  "river": "Sattelbach",
+  "section": "Hofwiese - Mündung",
+  "grade": "II",
+  "country": "AT"
+ },
+ {
+  "bid": "1115",
+  "river": "Schwechat",
+  "section": "Klausen-Leopoldsdorf - Baden",
+  "grade": "I-II",
+  "country": "AT"
+ },
+ {
+  "bid": "1066",
+  "river": "Steinbach",
+  "section": "Forsthaus - Tunnel",
+  "grade": "II-V",
+  "country": "AT"
+ },
+ {
+  "bid": "1116",
+  "river": "Traisen",
+  "section": "Traismauer - Zwentendorf",
+  "grade": "0-I",
+  "country": "AT"
+ },
+ {
+  "bid": "1038",
+  "river": "Triesting",
+  "section": "Altenmarkt - Fahrafeld",
+  "grade": "I-II",
+  "country": "AT"
+ },
+ {
+  "bid": "337",
+  "river": "Url",
+  "section": "Ertl - St.Peter (Oberlauf)",
+  "grade": "I-II",
+  "country": "AT"
+ },
+ {
+  "bid": "336",
+  "river": "Url",
+  "section": "Spiegelsberg - Greinsfurth (Unterlauf)",
+  "grade": "I-II",
+  "country": "AT"
+ },
+ {
+  "bid": "601",
+  "river": "Weitenbach",
+  "section": "Martinsberg - Würnsdorf (Steilzone)",
+  "grade": "IV-VI",
+  "country": "AT"
+ },
+ {
+  "bid": "1017",
+  "river": "Ybbs",
+  "section": "Seeburg - Waidhofen",
+  "grade": "I-II",
+  "country": "AT"
+ },
+ {
+  "bid": "339",
+  "river": "Ybbs",
+  "section": "Oismühle - Dorfmühle",
+  "grade": "I",
+  "country": "AT"
+ },
+ {
+  "bid": "340",
+  "river": "Ybbs",
+  "section": "Amstetten - Günzing (Rampenstrecke)",
+  "grade": "I-II",
+  "country": "AT"
+ },
+ {
+  "bid": "432",
+  "river": "Lafnitz",
+  "section": "Rohrbach - Burgau",
+  "grade": "I-II",
+  "country": "AT"
+ },
+ {
+  "bid": "429",
+  "river": "Lafnitz",
+  "section": "Burgau - Königsdorf",
+  "grade": "I-II",
+  "country": "AT"
+ },
+ {
+  "bid": "1110",
+  "river": "Leitha",
+  "section": "Wimpassing - Leithaprodersdorf",
+  "grade": "0-I",
+  "country": "AT"
+ },
+ {
+  "bid": "414",
+  "river": "Leitha",
+  "section": "Bruckneudorf - Nickelsdorf",
+  "grade": "0-I",
+  "country": "AT"
+ },
+ {
+  "bid": "1070",
+  "river": "Aubach",
+  "section": "Brücke - Aubachfall (Standardstrecke)",
+  "grade": "III-V",
+  "country": "AT"
+ },
+ {
+  "bid": "275",
+  "river": "Enns",
+  "section": "Radstadt - Mandling",
+  "grade": "I-II",
+  "country": "AT"
+ },
+ {
+  "bid": "1012",
+  "river": "Gasteiner Ache",
+  "section": "Bad Bruck - Breitenberg",
+  "grade": "I-II",
+  "country": "AT"
+ },
+ {
+  "bid": "994",
+  "river": "Lammer",
+  "section": "Annaberg - Schratten (Obere Lammer)",
+  "grade": "II-III",
+  "country": "AT"
+ },
+ {
+  "bid": "998",
+  "river": "Lammer",
+  "section": "Voglauerschlucht",
+  "grade": "II-IV",
+  "country": "AT"
+ },
+ {
+  "bid": "995",
+  "river": "Lammer",
+  "section": "Lammeröfen",
+  "grade": "IV-V",
+  "country": "AT"
+ },
+ {
+  "bid": "993",
+  "river": "Lammer",
+  "section": "Oberscheffau - Unterscheffau (Untere Lammer)",
+  "grade": "I-II",
+  "country": "AT"
+ },
+ {
+  "bid": "76",
+  "river": "Mur",
+  "section": "Tamsweg - St. Ruprecht",
+  "grade": "II-III",
+  "country": "AT"
+ },
+ {
+  "bid": "519",
+  "river": "Saalach",
+  "section": "Saalfelden - Weißbach",
+  "grade": "I-II",
+  "country": "AT"
+ },
+ {
+  "bid": "221",
+  "river": "Saalach",
+  "section": "Weißbach - Lofer (St. Martin Schlucht)",
+  "grade": "I-III",
+  "country": "AT"
+ },
+ {
+  "bid": "217",
+  "river": "Saalach",
+  "section": "Lofer - Au (Teufelsschlucht)",
+  "grade": "IV-V",
+  "country": "AT"
+ },
+ {
+  "bid": "34",
+  "river": "Saalach",
+  "section": "Au - Unken",
+  "grade": "II-III",
+  "country": "AT"
+ },
+ {
+  "bid": "520",
+  "river": "Saalach",
+  "section": "Unken - Fronau",
+  "grade": "I-II",
+  "country": "AT"
+ },
+ {
+  "bid": "992",
+  "river": "Salzach",
+  "section": "Högmoos - Mündung Trattenbach",
+  "grade": "III",
+  "country": "AT"
+ },
+ {
+  "bid": "1006",
+  "river": "Salzach",
+  "section": "Eschenau - Schwarzach (Raftstrecke)",
+  "grade": "III",
+  "country": "AT"
+ },
+ {
+  "bid": "1083",
+  "river": "Salzach",
+  "section": "Salzachöfen",
+  "grade": "III-V",
+  "country": "AT"
+ },
+ {
+  "bid": "1082",
+  "river": "Salzach",
+  "section": "Freilassing - Überackern",
+  "grade": "I",
+  "country": "AT"
+ },
+ {
+  "bid": "457",
+  "river": "Salzach",
+  "section": "Tittmoning - Überackern",
+  "grade": "0-I",
+  "country": "AT"
+ },
+ {
+  "bid": "985",
+  "river": "Strubbach (Loferbach",
+  "section": "Standardstrecke",
+  "grade": "III-IV",
+  "country": "AT"
+ },
+ {
+  "bid": "1084",
+  "river": "Taugl",
+  "section": "Klamm",
+  "grade": "III-V",
+  "country": "AT"
+ },
+ {
+  "bid": "78",
+  "river": "Taurach (süd)",
+  "section": "Mauterndorf - Tamsweg",
+  "grade": "II",
+  "country": "AT"
+ },
+ {
+  "bid": "1086",
+  "river": "Unkenbach",
+  "section": "Eiblklamm - Friedlwirt",
+  "grade": "II-V",
+  "country": "AT"
+ },
+ {
+  "bid": "1087",
+  "river": "Unkenbach",
+  "section": "Friedlwirt - Unken (Schlucht)",
+  "grade": "IV-V",
+  "country": "AT"
+ },
+ {
+  "bid": "1106",
+  "river": "Zinkenbach",
+  "section": "Zinkenbachklamm",
+  "grade": "III-IV",
+  "country": "AT"
+ },
+ {
+  "bid": "1071",
+  "river": "Felberbach",
+  "section": "Amerbach - GH Haidbach (Standardstrecke)",
+  "grade": "II-V",
+  "country": "AT"
+ },
+ {
+  "bid": "1074",
+  "river": "Fischach",
+  "section": "Seekirchen - Bergheim",
+  "grade": "I-II",
+  "country": "AT"
+ },
+ {
+  "bid": "1072",
+  "river": "Forstaubach",
+  "section": "Bachweg Schlucht",
+  "grade": "IV-V",
+  "country": "AT"
+ },
+ {
+  "bid": "1073",
+  "river": "Fuscher Ache",
+  "section": "Kapelle Embach - Fusch",
+  "grade": "II-IV",
+  "country": "AT"
+ },
+ {
+  "bid": "1076",
+  "river": "Großarlbach",
+  "section": "Wolfau - Kösslerhäusl (Klamm)",
+  "grade": "II-IV",
+  "country": "AT"
+ },
+ {
+  "bid": "1077",
+  "river": "Hollersbach",
+  "section": "Senninger Alm - Stausee",
+  "grade": "IV-V",
+  "country": "AT"
+ },
+ {
+  "bid": "1081",
+  "river": "Hüttwinklache",
+  "section": "Krumlbach - Wörth",
+  "grade": "II-V",
+  "country": "AT"
+ },
+ {
+  "bid": "1088",
+  "river": "Kleinarler Ache",
+  "section": "Jägersee - Wagrain (Standardstrecke)",
+  "grade": "II-IV",
+  "country": "AT"
+ },
+ {
+  "bid": "602",
+  "river": "Krimmler Ache",
+  "section": "Hölzlahner Alm - Schettbrücke",
+  "grade": "II-VI",
+  "country": "AT"
+ },
+ {
+  "bid": "1079",
+  "river": "Obersulzbach",
+  "section": "Steilzone",
+  "grade": "V",
+  "country": "AT"
+ },
+ {
+  "bid": "1078",
+  "river": "Obersulzbach",
+  "section": "Hängebrücke - Gefällsbremse (Standardstrecke)",
+  "grade": "III-V",
+  "country": "AT"
+ },
+ {
+  "bid": "734",
+  "river": "Saalach",
+  "section": "Jausern - Viehhofen (Oberlauf)",
+  "grade": "II-III",
+  "country": "AT"
+ },
+ {
+  "bid": "440",
+  "river": "Saalach",
+  "section": "Freilassing - Salzach",
+  "grade": "I",
+  "country": "AT"
+ },
+ {
+  "bid": "1000",
+  "river": "Schwarzenbach",
+  "section": "Schwarzenbach",
+  "grade": "III-V",
+  "country": "AT"
+ },
+ {
+  "bid": "1080",
+  "river": "Seidlwinklache",
+  "section": "Fleckweide - Wörth (Standardstrecke)",
+  "grade": "II-V",
+  "country": "AT"
+ },
+ {
+  "bid": "1085",
+  "river": "Taurach (nord)",
+  "section": "Wehr - Kettenanlegeplatz (Klamm)",
+  "grade": "III-IV",
+  "country": "AT"
+ },
+ {
+  "bid": "709",
+  "river": "Brandenberger Ache",
+  "section": "Valepp (Oberlauf)",
+  "grade": "II-IV",
+  "country": "AT"
+ },
+ {
+  "bid": "172",
+  "river": "Brandenberger Ache",
+  "section": "Pinegger Klamm",
+  "grade": "II-IV",
+  "country": "AT"
+ },
+ {
+  "bid": "1100",
+  "river": "Brandenberger Ache",
+  "section": "Tiefenbachklamm",
+  "grade": "IV-V",
+  "country": "AT"
+ },
+ {
+  "bid": "173",
+  "river": "Brandenberger Ache",
+  "section": "Unterlauf (Saugraben)",
+  "grade": "II-IV",
+  "country": "AT"
+ },
+ {
+  "bid": "1101",
+  "river": "Defereggenbach",
+  "section": "Oberhaus - Mautstelle (oberster)",
+  "grade": "IV-V",
+  "country": "AT"
+ },
+ {
+  "bid": "225",
+  "river": "Defereggenbach",
+  "section": "Wasserfallstrecke",
+  "grade": "IV-VI",
+  "country": "AT"
+ },
+ {
+  "bid": "224",
+  "river": "Defereggenbach",
+  "section": "St. Jakob - St. Veit (Standardstrecke)",
+  "grade": "II-IV",
+  "country": "AT"
+ },
+ {
+  "bid": "1102",
+  "river": "Defereggenbach",
+  "section": "Tunnelstrecke",
+  "grade": "IV-V",
+  "country": "AT"
+ },
+ {
+  "bid": "215",
+  "river": "Drau",
+  "section": "Amlach - Lienz (Slalomstrecke)",
+  "grade": "II-III",
+  "country": "AT"
+ },
+ {
+  "bid": "214",
+  "river": "Drau",
+  "section": "Lienz - Kamering (Wanderstrecke)",
+  "grade": "I-II",
+  "country": "AT"
+ },
+ {
+  "bid": "77",
+  "river": "Gschnitzbach",
+  "section": "Gschnitz - Trins",
+  "grade": "II",
+  "country": "AT"
+ },
+ {
+  "bid": "1109",
+  "river": "Gschnitzbach",
+  "section": "Trins - Steinach",
+  "grade": "III-IV",
+  "country": "AT"
+ },
+ {
+  "bid": "1123",
+  "river": "Hornbach",
+  "section": "Oberer Hornbach",
+  "grade": "III-V",
+  "country": "AT"
+ },
+ {
+  "bid": "1124",
+  "river": "Hornbach",
+  "section": "Unterer Hornbach",
+  "grade": "II-IV",
+  "country": "AT"
+ },
+ {
+  "bid": "1126",
+  "river": "Inn",
+  "section": "Finstermünzer Schlucht †",
+  "grade": "III-V",
+  "country": "AT"
+ },
+ {
+  "bid": "1127",
+  "river": "Inn",
+  "section": "Tösener Schlucht",
+  "grade": "II-IV",
+  "country": "AT"
+ },
+ {
+  "bid": "136",
+  "river": "Inn",
+  "section": "Fließ - Landeck (Landecker Schlucht)",
+  "grade": "III-V",
+  "country": "AT"
+ },
+ {
+  "bid": "524",
+  "river": "Inn",
+  "section": "Landeck - Imst",
+  "grade": "I-II",
+  "country": "AT"
+ },
+ {
+  "bid": "130",
+  "river": "Inn",
+  "section": "Imst - Haiming (Imster Schlucht)",
+  "grade": "III",
+  "country": "AT"
+ },
+ {
+  "bid": "603",
+  "river": "Inn",
+  "section": "Innsbruck - Schwaz",
+  "grade": "I-II",
+  "country": "AT"
+ },
+ {
+  "bid": "237",
+  "river": "Isar",
+  "section": "Hinterautal - Scharnitz (Oberlauf)",
+  "grade": "II-III",
+  "country": "AT"
+ },
+ {
+  "bid": "227",
+  "river": "Isel",
+  "section": "Hinterbichl - Bobojach (Hintere Isel)",
+  "grade": "III-IV",
+  "country": "AT"
+ },
+ {
+  "bid": "695",
+  "river": "Isel",
+  "section": "Bobojach - Gries (Durchbruchsschlucht)",
+  "grade": "IV-V",
+  "country": "AT"
+ },
+ {
+  "bid": "1122",
+  "river": "Isel",
+  "section": "Gries - Mitteldorf (Virgenschlucht)",
+  "grade": "IV-VI",
+  "country": "AT"
+ },
+ {
+  "bid": "229",
+  "river": "Isel",
+  "section": "Iselkatarakt",
+  "grade": "III-VI",
+  "country": "AT"
+ },
+ {
+  "bid": "266",
+  "river": "Isel",
+  "section": "Huben - Ainet",
+  "grade": "II-IV",
+  "country": "AT"
+ },
+ {
+  "bid": "534",
+  "river": "Isel",
+  "section": "Ainet - Lienz Kosakenfriedhof",
+  "grade": "II-III",
+  "country": "AT"
+ },
+ {
+  "bid": "1128",
+  "river": "Kalserbach",
+  "section": "Knopfbrücke - Schleierfall",
+  "grade": "IV-VI",
+  "country": "AT"
+ },
+ {
+  "bid": "675",
+  "river": "Kelchsauer Ache",
+  "section": "Langer Grund - Mauthaus",
+  "grade": "IV",
+  "country": "AT"
+ },
+ {
+  "bid": "676",
+  "river": "Kelchsauer Ache",
+  "section": "Mauthaus - Campingplatz (Standardstrecke)",
+  "grade": "III-IV",
+  "country": "AT"
+ },
+ {
+  "bid": "278",
+  "river": "Kössener Ache",
+  "section": "St. Johann - Kössen",
+  "grade": "I-II",
+  "country": "AT"
+ },
+ {
+  "bid": "279",
+  "river": "Kössener Ache",
+  "section": "Kössen - Marquartstein (Entenlochklamm)",
+  "grade": "I-II",
+  "country": "AT"
+ },
+ {
+  "bid": "361",
+  "river": "Lech",
+  "section": "Bushaltestelle - Lech",
+  "grade": "II-IV",
+  "country": "AT"
+ },
+ {
+  "bid": "1118",
+  "river": "Lech",
+  "section": "Lech - Warth (Lechschlucht)",
+  "grade": "IV-V",
+  "country": "AT"
+ },
+ {
+  "bid": "796",
+  "river": "Lech",
+  "section": "Warth - Steeg (Lechschlucht)",
+  "grade": "IV-V",
+  "country": "AT"
+ },
+ {
+  "bid": "79",
+  "river": "Lech",
+  "section": "Steeg - Bach",
+  "grade": "I-III",
+  "country": "AT"
+ },
+ {
+  "bid": "206",
+  "river": "Lech",
+  "section": "Bach - Häselgehr",
+  "grade": "I-II",
+  "country": "AT"
+ },
+ {
+  "bid": "207",
+  "river": "Lech",
+  "section": "Häselgehr - Stanzach",
+  "grade": "I-III",
+  "country": "AT"
+ },
+ {
+  "bid": "208",
+  "river": "Lech",
+  "section": "Stanzach - Weissenbach",
+  "grade": "I-III",
+  "country": "AT"
+ },
+ {
+  "bid": "1130",
+  "river": "Madaubach",
+  "section": "Standardstrecke",
+  "grade": "III-IV",
+  "country": "AT"
+ },
+ {
+  "bid": "764",
+  "river": "Melach",
+  "section": "Bodnerbrücke - Sellrain (Obere Melach) †",
+  "grade": "IV-V",
+  "country": "AT"
+ },
+ {
+  "bid": "1125",
+  "river": "Melach",
+  "section": "Sellrain - Kematen (Standardstrecke) †",
+  "grade": "IV-V",
+  "country": "AT"
+ },
+ {
+  "bid": "1137",
+  "river": "Ötztaler Ache",
+  "section": "Zwieselstein - Sölden (Kühtrain Schlucht)",
+  "grade": "IV-VI",
+  "country": "AT"
+ },
+ {
+  "bid": "1138",
+  "river": "Ötztaler Ache",
+  "section": "Sölden - Winkle (Obere Ötz)",
+  "grade": "IV-V",
+  "country": "AT"
+ },
+ {
+  "bid": "1135",
+  "river": "Ötztaler Ache",
+  "section": "Au - Köfels (Mittlere Ötz)",
+  "grade": "IV-VI",
+  "country": "AT"
+ },
+ {
+  "bid": "1134",
+  "river": "Ötztaler Ache",
+  "section": "Köfels - Umhausen (Köfelser Strecke)",
+  "grade": "IV-V",
+  "country": "AT"
+ },
+ {
+  "bid": "664",
+  "river": "Ötztaler Ache",
+  "section": "Tumpen - Habichen (Achstürze)",
+  "grade": "VI",
+  "country": "AT"
+ },
+ {
+  "bid": "1136",
+  "river": "Ötztaler Ache",
+  "section": "Habichen - Ötz (Wellerbrückenstrecke)",
+  "grade": "V-VI",
+  "country": "AT"
+ },
+ {
+  "bid": "175",
+  "river": "Ötztaler Ache",
+  "section": "Ötz - Haiming (Untere Ötz)",
+  "grade": "III-IV",
+  "country": "AT"
+ },
+ {
+  "bid": "797",
+  "river": "Pitzbach",
+  "section": "Kitzgarten- und Waldschlucht",
+  "grade": "IV-V",
+  "country": "AT"
+ },
+ {
+  "bid": "798",
+  "river": "Pitzbach",
+  "section": "Pitzschlucht",
+  "grade": "IV-V",
+  "country": "AT"
+ },
+ {
+  "bid": "1131",
+  "river": "Rißbach",
+  "section": "Hinterriß - Klamm (Standardstrecke)",
+  "grade": "II-IV",
+  "country": "AT"
+ },
+ {
+  "bid": "1139",
+  "river": "Rosanna",
+  "section": "oberste Rosanna",
+  "grade": "III-V",
+  "country": "AT"
+ },
+ {
+  "bid": "1140",
+  "river": "Rosanna",
+  "section": "St. Anton - Flirsch (Mittellauf)",
+  "grade": "II-III",
+  "country": "AT"
+ },
+ {
+  "bid": "1142",
+  "river": "Ruetz",
+  "section": "Milders - Medraz",
+  "grade": "II-IV",
+  "country": "AT"
+ },
+ {
+  "bid": "1143",
+  "river": "Ruetz",
+  "section": "Telfes - Unterberg (Ruetzschlucht)",
+  "grade": "IV-V",
+  "country": "AT"
+ },
+ {
+  "bid": "131",
+  "river": "Sanna",
+  "section": "Zusammenfluss - Landeck",
+  "grade": "III-IV",
+  "country": "AT"
+ },
+ {
+  "bid": "786",
+  "river": "Sill",
+  "section": "Mühlbachl - Europabrücke (Mittlere Sill)",
+  "grade": "III-V",
+  "country": "AT"
+ },
+ {
+  "bid": "1133",
+  "river": "Streimbach",
+  "section": "Sack - Straßenbrücke",
+  "grade": "III-IV",
+  "country": "AT"
+ },
+ {
+  "bid": "1147",
+  "river": "Tauernbach",
+  "section": "Raneburg - Gruben (Standardstrecke)",
+  "grade": "III-V",
+  "country": "AT"
+ },
+ {
+  "bid": "458",
+  "river": "Thierseer Ache",
+  "section": "Landl - Gasthaus Wachtl",
+  "grade": "II-III",
+  "country": "AT"
+ },
+ {
+  "bid": "1033",
+  "river": "Trisanna",
+  "section": "Galtür - Tschaffein",
+  "grade": "II",
+  "country": "AT"
+ },
+ {
+  "bid": "1032",
+  "river": "Trisanna",
+  "section": "Tschafein- Mathon (s'Kind)",
+  "grade": "II-III",
+  "country": "AT"
+ },
+ {
+  "bid": "1031",
+  "river": "Trisanna",
+  "section": "Mathon - Ischgl",
+  "grade": "II-III",
+  "country": "AT"
+ },
+ {
+  "bid": "984",
+  "river": "Trisanna",
+  "section": "Ebene - See",
+  "grade": "II-IV",
+  "country": "AT"
+ },
+ {
+  "bid": "1034",
+  "river": "Trisanna",
+  "section": "See - Sanna (Gfällschlucht)",
+  "grade": "III-IV",
+  "country": "AT"
+ },
+ {
+  "bid": "1148",
+  "river": "Venter Ache",
+  "section": "Obere Venter",
+  "grade": "IV-VI",
+  "country": "AT"
+ },
+ {
+  "bid": "604",
+  "river": "Venter Ache",
+  "section": "Heiligkreuzklamm",
+  "grade": "IV-V",
+  "country": "AT"
+ },
+ {
+  "bid": "1149",
+  "river": "Venter Ache",
+  "section": "Untere Venter",
+  "grade": "III-V",
+  "country": "AT"
+ },
+ {
+  "bid": "1004",
+  "river": "Villgratenbach",
+  "section": "Innervillgraten - Außervillgraten",
+  "grade": "III-IV",
+  "country": "AT"
+ },
+ {
+  "bid": "191",
+  "river": "Walchen",
+  "section": "Achenkirch - GH Marie (Wasserfallstrecke)",
+  "grade": "III-V",
+  "country": "AT"
+ },
+ {
+  "bid": "694",
+  "river": "Wildschönauer Ache",
+  "section": "Mühltal - Gasthaus (Kundler Klamm)",
+  "grade": "III-VI",
+  "country": "AT"
+ },
+ {
+  "bid": "678",
+  "river": "Windauer Ache",
+  "section": "Rainkarsee - Hopfgarten",
+  "grade": "II-V",
+  "country": "AT"
+ },
+ {
+  "bid": "1156",
+  "river": "Zemmbach",
+  "section": "Zemmschlucht",
+  "grade": "II-IV",
+  "country": "AT"
+ },
+ {
+  "bid": "1157",
+  "river": "Ziller",
+  "section": "Mayrhofen - Zell am Ziller",
+  "grade": "I-III",
+  "country": "AT"
+ },
+ {
+  "bid": "1158",
+  "river": "Ziller",
+  "section": "Zell am Ziller - Strass",
+  "grade": "I",
+  "country": "AT"
+ },
+ {
+  "bid": "726",
+  "river": "Aschauer Ache",
+  "section": "Gaisberg - Kirchberg (Mittellauf)",
+  "grade": "II-IV",
+  "country": "AT"
+ },
+ {
+  "bid": "1108",
+  "river": "Drau",
+  "section": "Hof - Abfaltersbach",
+  "grade": "IV-V",
+  "country": "AT"
+ },
+ {
+  "bid": "1107",
+  "river": "Drau",
+  "section": "Assling - Galitzenklamm",
+  "grade": "II-III",
+  "country": "AT"
+ },
+ {
+  "bid": "616",
+  "river": "Fieberbrunner Ache",
+  "section": "GH Eiserne Hand - St. Johann",
+  "grade": "I-III",
+  "country": "AT"
+ },
+ {
+  "bid": "617",
+  "river": "Gerlosbach",
+  "section": "GH Kühle Rast - Zell (Durchbruchklamm)",
+  "grade": "V-VI",
+  "country": "AT"
+ },
+ {
+  "bid": "674",
+  "river": "Gurgler Ache",
+  "section": "Obergurgl - Sahnestüberl",
+  "grade": "II-VI",
+  "country": "AT"
+ },
+ {
+  "bid": "662",
+  "river": "Gurgler Ache",
+  "section": "Sahnestüberl - Zwieselstein (Durchbruchstrecke)",
+  "grade": "VI",
+  "country": "AT"
+ },
+ {
+  "bid": "1129",
+  "river": "Kalserbach",
+  "section": "Schleierfall - Mündung (Durchbruch)",
+  "grade": "V-VI",
+  "country": "AT"
+ },
+ {
+  "bid": "663",
+  "river": "Niedertalbach",
+  "section": "Martin Busch Hütte - Vent (o. und. u. Abschnitt)",
+  "grade": "IV-VI",
+  "country": "AT"
+ },
+ {
+  "bid": "1132",
+  "river": "Rofenache",
+  "section": "Hochjoch-Hospiz - Rofenhöfe",
+  "grade": "III-V",
+  "country": "AT"
+ },
+ {
+  "bid": "1141",
+  "river": "Rosanna",
+  "section": "Wolfsschlucht",
+  "grade": "III-V",
+  "country": "AT"
+ },
+ {
+  "bid": "765",
+  "river": "Ruetz",
+  "section": "Parkplatz Sulzenauhütte - Grawa Alm (Oberste)",
+  "grade": "V",
+  "country": "AT"
+ },
+ {
+  "bid": "766",
+  "river": "Ruetz",
+  "section": "Ruetz Katarakt - Klammende (Wasserfallstrecke)",
+  "grade": "V-VI",
+  "country": "AT"
+ },
+ {
+  "bid": "1119",
+  "river": "Schwarzlofer",
+  "section": "Grenze - Mündung (Standardstrecke)",
+  "grade": "III-V",
+  "country": "AT"
+ },
+ {
+  "bid": "1145",
+  "river": "Tauernbach",
+  "section": "Oberer Tauernbach",
+  "grade": "I-III",
+  "country": "AT"
+ },
+ {
+  "bid": "1146",
+  "river": "Tauernbach",
+  "section": "Tauernschlucht",
+  "grade": "III-V",
+  "country": "AT"
+ },
+ {
+  "bid": "1144",
+  "river": "Tauernbach",
+  "section": "Proßeggklamm",
+  "grade": "IV-VI",
+  "country": "AT"
+ },
+ {
+  "bid": "799",
+  "river": "Villgratenbach",
+  "section": "Außervillgraten - Sillian",
+  "grade": "IV-VI",
+  "country": "AT"
+ },
+ {
+  "bid": "1003",
+  "river": "Winkeltalbach",
+  "section": "See - Mündung",
+  "grade": "III-V",
+  "country": "AT"
+ },
+ {
+  "bid": "362",
+  "river": "Alfenz",
+  "section": "Dalaas - Gatschief (Unterer Alfenz)",
+  "grade": "II-V",
+  "country": "AT"
+ },
+ {
+  "bid": "392",
+  "river": "Argenbach",
+  "section": "Damüls - Untertobel",
+  "grade": "III-IV",
+  "country": "AT"
+ },
+ {
+  "bid": "800",
+  "river": "Bolgenach",
+  "section": "Große Schlucht",
+  "grade": "III-V",
+  "country": "AT"
+ },
+ {
+  "bid": "363",
+  "river": "Bregenzer Ache",
+  "section": "Lawinengalerie - Schalzbach (Oberste Bregi)",
+  "grade": "II-IV",
+  "country": "AT"
+ },
+ {
+  "bid": "391",
+  "river": "Bregenzer Ache",
+  "section": "Hof - Egger Wehr (Schwarzenbergschlucht)",
+  "grade": "II-III",
+  "country": "AT"
+ },
+ {
+  "bid": "80",
+  "river": "Bregenzer Ache",
+  "section": "Andelsbuch - Müselbach",
+  "grade": "II-IV",
+  "country": "AT"
+ },
+ {
+  "bid": "393",
+  "river": "Breitach",
+  "section": "Hirschegg - Breitachklamm (Obere Breitach)",
+  "grade": "III-IV",
+  "country": "AT"
+ },
+ {
+  "bid": "394",
+  "river": "Frutz",
+  "section": "Eingangsschlucht",
+  "grade": "III-IV",
+  "country": "AT"
+ },
+ {
+  "bid": "395",
+  "river": "Frutz",
+  "section": "Kernschlucht",
+  "grade": "IV-V",
+  "country": "AT"
+ },
+ {
+  "bid": "364",
+  "river": "Litz",
+  "section": "Silbertal - Schruns",
+  "grade": "III-IV",
+  "country": "AT"
+ },
+ {
+  "bid": "365",
+  "river": "Lutzbach",
+  "section": "Matonabach - Garsella (Standardstrecke)",
+  "grade": "II-IV",
+  "country": "AT"
+ },
+ {
+  "bid": "398",
+  "river": "Mellenbach",
+  "section": "Wehr - Holzbrücke (Mittlerer Mellenbach)",
+  "grade": "II-V",
+  "country": "AT"
+ },
+ {
+  "bid": "397",
+  "river": "Mellenbach",
+  "section": "Holzbrücke - Mündung (Unterer Mellenbach)",
+  "grade": "III-V",
+  "country": "AT"
+ },
+ {
+  "bid": "396",
+  "river": "Rotach",
+  "section": "Eschau - Kennelbach (Rotachschlucht)",
+  "grade": "III-V",
+  "country": "AT"
+ },
+ {
+  "bid": "801",
+  "river": "Schwarzwasserbach",
+  "section": "Mahdtalhaus - Mündung (Unterlauf)",
+  "grade": "III",
+  "country": "AT"
+ },
+ {
+  "bid": "399",
+  "river": "Subersach",
+  "section": "Sibratsgfäll - Lingenau (Wasserhölzer)",
+  "grade": "II-IV",
+  "country": "AT"
+ },
+ {
+  "bid": "366",
+  "river": "Subersach",
+  "section": "Lingenau - Müselbach (Untere)",
+  "grade": "II-V",
+  "country": "AT"
+ },
+ {
+  "bid": "403",
+  "river": "Weißach",
+  "section": "Lanzenbach - Weißach (Steibisaschlucht)",
+  "grade": "V",
+  "country": "AT"
+ },
+ {
+  "bid": "400",
+  "river": "Weißach",
+  "section": "Aach - Hasenbrücke (Golfplatzstrecke)",
+  "grade": "I-II",
+  "country": "AT"
+ },
+ {
+  "bid": "401",
+  "river": "Weißach",
+  "section": "Hasenbrücke - Zwing (Kleine Weißachschlucht)",
+  "grade": "II-III",
+  "country": "AT"
+ },
+ {
+  "bid": "402",
+  "river": "Weißach",
+  "section": "Zwing - Camping Doren (Weißachschlucht)",
+  "grade": "II-V",
+  "country": "AT"
+ },
+ {
+  "bid": "700",
+  "river": "Gurk",
+  "section": "Gurk - Severgraben (Enge Gurk)",
+  "grade": "II-V",
+  "country": "AT"
+ },
+ {
+  "bid": "431",
+  "river": "Gurk",
+  "section": "Althofen - Brückl",
+  "grade": "II",
+  "country": "AT"
+ },
+ {
+  "bid": "704",
+  "river": "Lieser",
+  "section": "Kremsbrücke - Gmünd (Obere Lieser)",
+  "grade": "III",
+  "country": "AT"
+ },
+ {
+  "bid": "701",
+  "river": "Lieser",
+  "section": "Gmünd - Spittal",
+  "grade": "III-IV",
+  "country": "AT"
+ },
+ {
+  "bid": "702",
+  "river": "Lieser",
+  "section": "Lieserbrücke - Spittal (Lieserschlucht)",
+  "grade": "III-IV",
+  "country": "AT"
+ },
+ {
+  "bid": "1059",
+  "river": "Möll",
+  "section": "Putschall - Winklern (obere)",
+  "grade": "II-III",
+  "country": "AT"
+ },
+ {
+  "bid": "1061",
+  "river": "Möll",
+  "section": "Winklern - Lamnitz",
+  "grade": "I-II",
+  "country": "AT"
+ },
+ {
+  "bid": "1060",
+  "river": "Möll",
+  "section": "Lamnitz - Stausee (mittlere)",
+  "grade": "I-III",
+  "country": "AT"
+ },
+ {
+  "bid": "454",
+  "river": "Möll",
+  "section": "Flattach - Obervellach (untere)",
+  "grade": "I-II",
+  "country": "AT"
+ },
+ {
+  "bid": "533",
+  "river": "Möll",
+  "section": "Slalomstrecke",
+  "grade": "III",
+  "country": "AT"
+ },
+ {
+  "bid": "455",
+  "river": "Möll",
+  "section": "Obervellach - Kolbnitz (untere)",
+  "grade": "II-III",
+  "country": "AT"
+ },
+ {
+  "bid": "433",
+  "river": "Gurk",
+  "section": "Brückl - Dullach",
+  "grade": "II",
+  "country": "AT"
+ },
+ {
+  "bid": "705",
+  "river": "Radlbach",
+  "section": "Forststraße - Radlbach Brücke (Obere Etappe)",
+  "grade": "IV-V",
+  "country": "AT"
+ },
+ {
+  "bid": "707",
+  "river": "Radlbach",
+  "section": "Radlbach Brücke - Trebesing (Standardstrecke)",
+  "grade": "IV-V",
+  "country": "AT"
+ },
+ {
+  "bid": "706",
+  "river": "Radlbach",
+  "section": "Radl - Trebesing (Untere Etappe)",
+  "grade": "III-IV",
+  "country": "AT"
+ },
+ {
+  "bid": "699",
+  "river": "Trögernbach",
+  "section": "Koschutabach - Ebriach (Trögerner Klamm)",
+  "grade": "III-IV",
+  "country": "AT"
+ },
+ {
+  "bid": "377",
+  "river": "Altmühl",
+  "section": "Dietfurt - Pappenheim",
+  "grade": "I",
+  "country": "DE"
+ },
+ {
+  "bid": "380",
+  "river": "Altmühl",
+  "section": "Pappenheim - Eßlingen",
+  "grade": "I",
+  "country": "DE"
+ },
+ {
+  "bid": "379",
+  "river": "Altmühl",
+  "section": "Eßlingen - Dollnstein",
+  "grade": "I",
+  "country": "DE"
+ },
+ {
+  "bid": "378",
+  "river": "Altmühl",
+  "section": "Dollnstein - Eichstätt",
+  "grade": "I",
+  "country": "DE"
+ },
+ {
+  "bid": "381",
+  "river": "Altmühl",
+  "section": "Kipfenberg - Beilngries",
+  "grade": "0-I",
+  "country": "DE"
+ },
+ {
+  "bid": "464",
+  "river": "Ammer",
+  "section": "Kammerl - Rottenbuch (Scheibum)",
+  "grade": "I-III",
+  "country": "DE"
+ },
+ {
+  "bid": "465",
+  "river": "Ammer",
+  "section": "Rottenbuch - Böbinger Brücke",
+  "grade": "I-II",
+  "country": "DE"
+ },
+ {
+  "bid": "915",
+  "river": "Argen",
+  "section": "Eistobel ⛔",
+  "grade": "II-V",
+  "country": "DE"
+ },
+ {
+  "bid": "384",
+  "river": "Argen",
+  "section": "Argentobelbrücke - Zwirkenberg (nach Eistobel)",
+  "grade": "I-III",
+  "country": "DE"
+ },
+ {
+  "bid": "1211",
+  "river": "Berchtesgadener Ache",
+  "section": "Berchtesgaden - Marktschellenberg",
+  "grade": "I-III",
+  "country": "DE"
+ },
+ {
+  "bid": "733",
+  "river": "Breitach",
+  "section": "Breitachklamm - Fischen (Untere Breitach)",
+  "grade": "II-III",
+  "country": "DE"
+ },
+ {
+  "bid": "649",
+  "river": "Fränkische Saale",
+  "section": "Bad Kissingen - Hammelburg",
+  "grade": "I",
+  "country": "DE"
+ },
+ {
+  "bid": "650",
+  "river": "Fränkische Saale",
+  "section": "Hammelburg - Gemünden",
+  "grade": "I",
+  "country": "DE"
+ },
+ {
+  "bid": "807",
+  "river": "Große Ohe",
+  "section": "Steinklamm",
+  "grade": "IV-VI",
+  "country": "DE"
+ },
+ {
+  "bid": "85",
+  "river": "Großer Regen",
+  "section": "Bayerisch Eisenstein - Zwiesel",
+  "grade": "I-III",
+  "country": "DE"
+ },
+ {
+  "bid": "1039",
+  "river": "Halbammer",
+  "section": "Ammerschlucht",
+  "grade": "II-IV",
+  "country": "DE"
+ },
+ {
+  "bid": "728",
+  "river": "Haßlach",
+  "section": "Rothenkirchen - Kronach (Standardstrecke)",
+  "grade": "I-II",
+  "country": "DE"
+ },
+ {
+  "bid": "388",
+  "river": "Iller",
+  "section": "Oberstdorf - Immenstadt (Obere)",
+  "grade": "I-IV",
+  "country": "DE"
+ },
+ {
+  "bid": "1121",
+  "river": "Ilz",
+  "section": "Furth - Schrottenbaummühle",
+  "grade": "I-III",
+  "country": "DE"
+ },
+ {
+  "bid": "466",
+  "river": "Isar",
+  "section": "Scharnitz - Krün",
+  "grade": "I-II",
+  "country": "DE"
+ },
+ {
+  "bid": "467",
+  "river": "Isar",
+  "section": "Krün - Vorderriß",
+  "grade": "I-II",
+  "country": "DE"
+ },
+ {
+  "bid": "81",
+  "river": "Isar",
+  "section": "Sylvenstein - Bad Tölz",
+  "grade": "I-II",
+  "country": "DE"
+ },
+ {
+  "bid": "82",
+  "river": "Isar",
+  "section": "Bad Tölz - Schäftlarner Brücke",
+  "grade": "I-II",
+  "country": "DE"
+ },
+ {
+  "bid": "648",
+  "river": "Isar",
+  "section": "Moosburg - Landshut",
+  "grade": "I-II",
+  "country": "DE"
+ },
+ {
+  "bid": "808",
+  "river": "Jugetach",
+  "section": "Wiederhofen - Schüttentobel (Standardstrecke)",
+  "grade": "II-IV",
+  "country": "DE"
+ },
+ {
+  "bid": "1210",
+  "river": "Königsseer Ache",
+  "section": "Wasserfall - Berchtesgaden",
+  "grade": "I-III",
+  "country": "DE"
+ },
+ {
+  "bid": "184",
+  "river": "Kößlarner Bach",
+  "section": "Bärnau - Neuhaus",
+  "grade": "I",
+  "country": "DE"
+ },
+ {
+  "bid": "408",
+  "river": "Krottenbach",
+  "section": "Oedlbach - Sylvensteinspeicher (Klamm)",
+  "grade": "III-V",
+  "country": "DE"
+ },
+ {
+  "bid": "1045",
+  "river": "Kuhflucht",
+  "section": "Wasserfälle - Farchant",
+  "grade": "IV-VI",
+  "country": "DE"
+ },
+ {
+  "bid": "468",
+  "river": "Leitzach",
+  "section": "Osterhofen - Wörnsmühl",
+  "grade": "I-II",
+  "country": "DE"
+ },
+ {
+  "bid": "810",
+  "river": "Loisach",
+  "section": "Ehrwald - Staatsgrenze (Obere)",
+  "grade": "I-III",
+  "country": "DE"
+ },
+ {
+  "bid": "809",
+  "river": "Loisach",
+  "section": "Staatsgrenze - Gschwandtsteg (Mittlere)",
+  "grade": "II",
+  "country": "DE"
+ },
+ {
+  "bid": "180",
+  "river": "Loisach",
+  "section": "Gschwandsteg - Zielhaus (Griesenschlucht)",
+  "grade": "III-IV",
+  "country": "DE"
+ },
+ {
+  "bid": "1042",
+  "river": "Loisach",
+  "section": "Zielhaus Grainau - Farchant",
+  "grade": "I-II",
+  "country": "DE"
+ },
+ {
+  "bid": "1043",
+  "river": "Loisach",
+  "section": "Farchant - Eschenlohe (Raftingstrecke)",
+  "grade": "I",
+  "country": "DE"
+ },
+ {
+  "bid": "651",
+  "river": "Main",
+  "section": "Lichtenfels - Bamberg (Oberer Main)",
+  "grade": "I",
+  "country": "DE"
+ },
+ {
+  "bid": "653",
+  "river": "Main",
+  "section": "Astheim - Sommerach (Volkacher Mainschleife)",
+  "grade": "0",
+  "country": "DE"
+ },
+ {
+  "bid": "652",
+  "river": "Main",
+  "section": "Lohr - Aschaffenburg (Mainviereck)",
+  "grade": "I",
+  "country": "DE"
+ },
+ {
+  "bid": "470",
+  "river": "Mangfall",
+  "section": "Thalham - Valley",
+  "grade": "I-II",
+  "country": "DE"
+ },
+ {
+  "bid": "1035",
+  "river": "Mangfall",
+  "section": "Valley - Westerham (Mittlere)",
+  "grade": "I-III",
+  "country": "DE"
+ },
+ {
+  "bid": "655",
+  "river": "Mud",
+  "section": "Amorbach - Breitendiel",
+  "grade": "I-II",
+  "country": "DE"
+ },
+ {
+  "bid": "1044",
+  "river": "Neidernach",
+  "section": "Neidernach",
+  "grade": "I-III",
+  "country": "DE"
+ },
+ {
+  "bid": "413",
+  "river": "Ostrach",
+  "section": "E-Werk - Hinterstein (Aueleschlucht)",
+  "grade": "III-IV",
+  "country": "DE"
+ },
+ {
+  "bid": "1046",
+  "river": "Partnach",
+  "section": "Klamm",
+  "grade": "IV-VI",
+  "country": "DE"
+ },
+ {
+  "bid": "540",
+  "river": "Ramsauer Ache",
+  "section": "Tunnel - Berchtesgaden (Unterlauf)",
+  "grade": "I-II",
+  "country": "DE"
+ },
+ {
+  "bid": "514",
+  "river": "Regen",
+  "section": "Blaibacher See - Regensburg",
+  "grade": "0-I",
+  "country": "DE"
+ },
+ {
+  "bid": "1120",
+  "river": "Reschbach",
+  "section": "Bierhütte - Wolfsteiner Ohe",
+  "grade": "II-IV",
+  "country": "DE"
+ },
+ {
+  "bid": "536",
+  "river": "Saußbach",
+  "section": "Freyung - Wolfsteiner Ohe",
+  "grade": "II-IV",
+  "country": "DE"
+ },
+ {
+  "bid": "469",
+  "river": "Schwarzer Regen",
+  "section": "Regen Oleumhütte - Teisnach",
+  "grade": "I-II",
+  "country": "DE"
+ },
+ {
+  "bid": "729",
+  "river": "Selbitz",
+  "section": "Hölle - Blechschmidtenhammer (Höllental)",
+  "grade": "II-IV",
+  "country": "DE"
+ },
+ {
+  "bid": "656",
+  "river": "Sinn",
+  "section": "Obersinn - Burgsinn (Mittlere Sinn)",
+  "grade": "I",
+  "country": "DE"
+ },
+ {
+  "bid": "657",
+  "river": "Sinn",
+  "section": "Burgsinn - Gemünden (Untere Sinn)",
+  "grade": "I",
+  "country": "DE"
+ },
+ {
+  "bid": "730",
+  "river": "Tettau",
+  "section": "Schauberg - Pressig",
+  "grade": "I-III",
+  "country": "DE"
+ },
+ {
+  "bid": "203",
+  "river": "Walchen",
+  "section": "Unterer Walchen",
+  "grade": "III-V",
+  "country": "DE"
+ },
+ {
+  "bid": "731",
+  "river": "Waldnaab",
+  "section": "Falkenberg - Windischeschenbach (Waldschlucht)",
+  "grade": "I-III",
+  "country": "DE"
+ },
+ {
+  "bid": "1166",
+  "river": "Weißbach",
+  "section": "Klamm",
+  "grade": "III-V",
+  "country": "DE"
+ },
+ {
+  "bid": "659",
+  "river": "Wiesent",
+  "section": "Doos - Streitberg",
+  "grade": "I-II",
+  "country": "DE"
+ },
+ {
+  "bid": "535",
+  "river": "Wolfsteiner Ohe",
+  "section": "Freyung (Saußbach) - Ringelai",
+  "grade": "II-V",
+  "country": "DE"
+ },
+ {
+  "bid": "1154",
+  "river": "Wössener Bach",
+  "section": "Hammerbach",
+  "grade": "IV",
+  "country": "DE"
+ },
+ {
+  "bid": "787",
+  "river": "Acher",
+  "section": "Hinterseebach - Kappelrodeck",
+  "grade": "III-IV",
+  "country": "DE"
+ },
+ {
+  "bid": "443",
+  "river": "Acher",
+  "section": "Kappelrodeck - Achern",
+  "grade": "IV",
+  "country": "DE"
+ },
+ {
+  "bid": "1049",
+  "river": "Alb",
+  "section": "Ibach - Tiefenstein (Mittlere Schlucht)",
+  "grade": "III-IV",
+  "country": "DE"
+ },
+ {
+  "bid": "385",
+  "river": "Argen",
+  "section": "Brententann - Goppertsweiler (vor Rennstrecke)",
+  "grade": "I-II",
+  "country": "DE"
+ },
+ {
+  "bid": "383",
+  "river": "Argen",
+  "section": "Goppertsweiler - Oberlangnau (Rennstrecke)",
+  "grade": "I-II",
+  "country": "DE"
+ },
+ {
+  "bid": "382",
+  "river": "Argen",
+  "section": "Heggelbach - Gießenbrücke (nach Rennstrecke)",
+  "grade": "I-II",
+  "country": "DE"
+ },
+ {
+  "bid": "446",
+  "river": "Groschenwasser",
+  "section": "Auenheimer See - DJK Sasbach",
+  "grade": "0",
+  "country": "DE"
+ },
+ {
+  "bid": "541",
+  "river": "Hundsbach",
+  "section": "Hundsbach - Erbersbronn (Oberlauf)",
+  "grade": "III-IV",
+  "country": "DE"
+ },
+ {
+  "bid": "542",
+  "river": "Hundsbach",
+  "section": "Erbersbronn - Murg (Unterlauf)",
+  "grade": "III-V",
+  "country": "DE"
+ },
+ {
+  "bid": "386",
+  "river": "Iller",
+  "section": "Illerrieden - Ulm (Untere)",
+  "grade": "I",
+  "country": "DE"
+ },
+ {
+  "bid": "445",
+  "river": "Kinzig (Rhein)",
+  "section": "Hausach - Gengenbach (Mittlere Kinzig)",
+  "grade": "I",
+  "country": "DE"
+ },
+ {
+  "bid": "387",
+  "river": "Schussen",
+  "section": "Ravensburg - Bodensee (Unterlauf)",
+  "grade": "I",
+  "country": "DE"
+ },
+ {
+  "bid": "658",
+  "river": "Tauber",
+  "section": "Gamburg - Wertheim (Untere Tauber)",
+  "grade": "I",
+  "country": "DE"
+ },
+ {
+  "bid": "447",
+  "river": "Rhin",
+  "section": "Rheinsberg - Zippelsförde (Oberer Rhin)",
+  "grade": "0",
+  "country": "DE"
+ },
+ {
+  "bid": "941",
+  "river": "Elbbach",
+  "section": "Lochmühle - Mündung",
+  "grade": "I-II",
+  "country": "DE"
+ },
+ {
+  "bid": "750",
+  "river": "Lahn",
+  "section": "Odenhausen - Gießen",
+  "grade": "I",
+  "country": "DE"
+ },
+ {
+  "bid": "749",
+  "river": "Lahn",
+  "section": "Gießen - Solms",
+  "grade": "I",
+  "country": "DE"
+ },
+ {
+  "bid": "654",
+  "river": "Mümling",
+  "section": "Rai-Breitenbach - Mündung in Main (Untere Mümling)",
+  "grade": "I",
+  "country": "DE"
+ },
+ {
+  "bid": "962",
+  "river": "Weil",
+  "section": "Weilmünster - Mündung",
+  "grade": "I-III",
+  "country": "DE"
+ },
+ {
+  "bid": "937",
+  "river": "Bröl",
+  "section": "Erlinghausen - Bröleck (Oberlauf)",
+  "grade": "I-III",
+  "country": "DE"
+ },
+ {
+  "bid": "938",
+  "river": "Bröl",
+  "section": "Bröleck - Mündung (Unterlauf)",
+  "grade": "I-III",
+  "country": "DE"
+ },
+ {
+  "bid": "943",
+  "river": "Ems",
+  "section": "Hembergen - Rheine",
+  "grade": "I",
+  "country": "DE"
+ },
+ {
+  "bid": "944",
+  "river": "Ems",
+  "section": "Rheine - Lingen",
+  "grade": "I",
+  "country": "DE"
+ },
+ {
+  "bid": "748",
+  "river": "Hönne",
+  "section": "Balve - Menden",
+  "grade": "I-II",
+  "country": "DE"
+ },
+ {
+  "bid": "949",
+  "river": "Kürtener Sülz",
+  "section": "Jörgensmühle - Hommerich",
+  "grade": "I-II",
+  "country": "DE"
+ },
+ {
+  "bid": "950",
+  "river": "Lindlarer Sülz",
+  "section": "Brochhagen - Schmitzhöhe",
+  "grade": "I-II",
+  "country": "DE"
+ },
+ {
+  "bid": "751",
+  "river": "Öse",
+  "section": "Becke - Menden",
+  "grade": "I-III",
+  "country": "DE"
+ },
+ {
+  "bid": "752",
+  "river": "Ruhr",
+  "section": "Bruchhausen - Wickede",
+  "grade": "I",
+  "country": "DE"
+ },
+ {
+  "bid": "753",
+  "river": "Ruhr",
+  "section": "Wickede - Fröndenberg",
+  "grade": "I",
+  "country": "DE"
+ },
+ {
+  "bid": "754",
+  "river": "Ruhr",
+  "section": "Fröndenberg - Schwerte",
+  "grade": "I",
+  "country": "DE"
+ },
+ {
+  "bid": "1185",
+  "river": "Sieg",
+  "section": "Netphen - Siegen (Obere Sieg)",
+  "grade": "I-II",
+  "country": "DE"
+ },
+ {
+  "bid": "1184",
+  "river": "Sieg",
+  "section": "Niederschelden - Betzdorf",
+  "grade": "I-II",
+  "country": "DE"
+ },
+ {
+  "bid": "1188",
+  "river": "Sieg",
+  "section": "Betzdorf - Wissen",
+  "grade": "I-II",
+  "country": "DE"
+ },
+ {
+  "bid": "1187",
+  "river": "Sieg",
+  "section": "Wissen - Schladern",
+  "grade": "I-II",
+  "country": "DE"
+ },
+ {
+  "bid": "1186",
+  "river": "Sieg",
+  "section": "Schladern - Mondorf bei Bonn",
+  "grade": "I",
+  "country": "DE"
+ },
+ {
+  "bid": "960",
+  "river": "Sülz",
+  "section": "Schmitzhöhe - Brücke L84",
+  "grade": "I",
+  "country": "DE"
+ },
+ {
+  "bid": "735",
+  "river": "Sülz",
+  "section": "Mittelsteeg - Rösrath",
+  "grade": "I",
+  "country": "DE"
+ },
+ {
+  "bid": "933",
+  "river": "Ahr",
+  "section": "Ahütte - Müsch",
+  "grade": "I-III",
+  "country": "DE"
+ },
+ {
+  "bid": "934",
+  "river": "Ahr",
+  "section": "Müsch - Insul",
+  "grade": "I-III",
+  "country": "DE"
+ },
+ {
+  "bid": "935",
+  "river": "Ahr",
+  "section": "Insul - Kreuzberg",
+  "grade": "I",
+  "country": "DE"
+ },
+ {
+  "bid": "932",
+  "river": "Ahr",
+  "section": "Kreuzberg - Dernau",
+  "grade": "I",
+  "country": "DE"
+ },
+ {
+  "bid": "936",
+  "river": "Alfbach",
+  "section": "Strohn - Steinbruch",
+  "grade": "I-IV",
+  "country": "DE"
+ },
+ {
+  "bid": "939",
+  "river": "Dörsbach",
+  "section": "Klingelbacher Mühle - Obermühle (Oberlauf)",
+  "grade": "I-II",
+  "country": "DE"
+ },
+ {
+  "bid": "940",
+  "river": "Dörsbach",
+  "section": "Obermühle - Mündung (Unterlauf)",
+  "grade": "I-III",
+  "country": "DE"
+ },
+ {
+  "bid": "942",
+  "river": "Elzbach",
+  "section": "Brücke Roes - Pillig / Mosel",
+  "grade": "I-II",
+  "country": "DE"
+ },
+ {
+  "bid": "1189",
+  "river": "Heller",
+  "section": "Herdorf - Betzdorf",
+  "grade": "II",
+  "country": "DE"
+ },
+ {
+  "bid": "945",
+  "river": "Kleine Kyll",
+  "section": "Schutz - Brücke L46",
+  "grade": "I-IV",
+  "country": "DE"
+ },
+ {
+  "bid": "947",
+  "river": "Kleine Nister",
+  "section": "Langenbach - Mündung",
+  "grade": "I-III",
+  "country": "DE"
+ },
+ {
+  "bid": "946",
+  "river": "Lieser (Mosel)",
+  "section": "Niedermanderscheid - Schladt",
+  "grade": "I-II",
+  "country": "DE"
+ },
+ {
+  "bid": "811",
+  "river": "Lieser (Mosel)",
+  "section": "Schladt - Wittlich",
+  "grade": "I",
+  "country": "DE"
+ },
+ {
+  "bid": "948",
+  "river": "Mosel",
+  "section": "Trier - Koblenz",
+  "grade": "I",
+  "country": "DE"
+ },
+ {
+  "bid": "951",
+  "river": "Mühlbach",
+  "section": "Marienfels - Bergnassau",
+  "grade": "I-III",
+  "country": "DE"
+ },
+ {
+  "bid": "952",
+  "river": "Nims",
+  "section": "Schönecken - Rittersdorf (Oberlauf)",
+  "grade": "I-III",
+  "country": "DE"
+ },
+ {
+  "bid": "953",
+  "river": "Nims",
+  "section": "Rittersdorf - Mündung (Unterlauf)",
+  "grade": "I-II",
+  "country": "DE"
+ },
+ {
+  "bid": "954",
+  "river": "Nister",
+  "section": "Großseifen - Marienstatt (Oberlauf)",
+  "grade": "I-II",
+  "country": "DE"
+ },
+ {
+  "bid": "955",
+  "river": "Nister",
+  "section": "Marienstatt - Stein Wingert (Mittellauf)",
+  "grade": "I-II",
+  "country": "DE"
+ },
+ {
+  "bid": "956",
+  "river": "Nister",
+  "section": "Stein Wingert - Mündung (Unterlauf)",
+  "grade": "I",
+  "country": "DE"
+ },
+ {
+  "bid": "957",
+  "river": "Prüm",
+  "section": "Olzheim - Pronsfeld (Oberlauf)",
+  "grade": "I-II",
+  "country": "DE"
+ },
+ {
+  "bid": "958",
+  "river": "Prüm",
+  "section": "Pronsfeld - Stausee Bitburg (Mittellauf)",
+  "grade": "I-II",
+  "country": "DE"
+ },
+ {
+  "bid": "959",
+  "river": "Prüm",
+  "section": "Stausee Bitburg - Mündung (Unterlauf)",
+  "grade": "I-IV",
+  "country": "DE"
+ },
+ {
+  "bid": "979",
+  "river": "Salm",
+  "section": "Großlittgen - Bruch",
+  "grade": "I-II",
+  "country": "DE"
+ },
+ {
+  "bid": "978",
+  "river": "Salm",
+  "section": "Bruch - Esch",
+  "grade": "I-II",
+  "country": "DE"
+ },
+ {
+  "bid": "961",
+  "river": "Üßbach",
+  "section": "Strotzbüsch - Bad Bertrich",
+  "grade": "I-III",
+  "country": "DE"
+ },
+ {
+  "bid": "981",
+  "river": "Wied",
+  "section": "Oberlahr - Neustadt",
+  "grade": "I-II",
+  "country": "DE"
+ },
+ {
+  "bid": "980",
+  "river": "Wied",
+  "section": "Neustadt - Roßbach",
+  "grade": "I",
+  "country": "DE"
+ },
+ {
+  "bid": "1040",
+  "river": "Wied",
+  "section": "Roßbach - Hausen",
+  "grade": "I-II",
+  "country": "DE"
+ },
+ {
+  "bid": "1041",
+  "river": "Wied",
+  "section": "Hausen - Neuwied",
+  "grade": "II-III",
+  "country": "DE"
+ },
+ {
+  "bid": "963",
+  "river": "Wisserbach",
+  "section": "Steeg - Mündung",
+  "grade": "I-II",
+  "country": "DE"
+ },
+ {
+  "bid": "444",
+  "river": "Blies",
+  "section": "Ottweiler - Wellesweiler (Obere Blies)",
+  "grade": "0",
+  "country": "DE"
+ },
+ {
+  "bid": "448",
+  "river": "Prims",
+  "section": "Büschfeld - Köprich",
+  "grade": "I",
+  "country": "DE"
+ },
+ {
+  "bid": "1201",
+  "river": "Saale",
+  "section": "Camburg - Naumburg",
+  "grade": "0-I",
+  "country": "DE"
+ },
+ {
+  "bid": "1202",
+  "river": "Saale",
+  "section": "Naumburg - Weißenfels",
+  "grade": "0",
+  "country": "DE"
+ },
+ {
+  "bid": "1203",
+  "river": "Saale",
+  "section": "Weißenfels - Bad Dürrenberg",
+  "grade": "0-I",
+  "country": "DE"
+ },
+ {
+  "bid": "1204",
+  "river": "Saale",
+  "section": "Bad Dürrenberg - Merseburg",
+  "grade": "0",
+  "country": "DE"
+ },
+ {
+  "bid": "1205",
+  "river": "Saale",
+  "section": "Merseburg - Halle",
+  "grade": "0",
+  "country": "DE"
+ },
+ {
+  "bid": "1206",
+  "river": "Saale",
+  "section": "Halle - Kloschwitz",
+  "grade": "0-I",
+  "country": "DE"
+ },
+ {
+  "bid": "1207",
+  "river": "Saale",
+  "section": "Kloschwitz - Bernburg",
+  "grade": "0-I",
+  "country": "DE"
+ },
+ {
+  "bid": "1208",
+  "river": "Saale",
+  "section": "Bernburg - Calbe",
+  "grade": "0",
+  "country": "DE"
+ },
+ {
+  "bid": "1209",
+  "river": "Saale",
+  "section": "Calbe - Barby an der Elbe",
+  "grade": "0",
+  "country": "DE"
+ },
+ {
+  "bid": "1193",
+  "river": "Saale",
+  "section": "Hirschberg - Harra",
+  "grade": "I-II",
+  "country": "DE"
+ },
+ {
+  "bid": "1194",
+  "river": "Saale",
+  "section": "Harra - Saalburg Kloster",
+  "grade": "0",
+  "country": "DE"
+ },
+ {
+  "bid": "1195",
+  "river": "Saale",
+  "section": "Ziegenrück - Saalthal Alter",
+  "grade": "0",
+  "country": "DE"
+ },
+ {
+  "bid": "1196",
+  "river": "Saale",
+  "section": "Kaulsdorf - Saalfeld",
+  "grade": "0-I",
+  "country": "DE"
+ },
+ {
+  "bid": "1197",
+  "river": "Saale",
+  "section": "Saalfeld - Uhlstädt",
+  "grade": "0-I",
+  "country": "DE"
+ },
+ {
+  "bid": "1198",
+  "river": "Saale",
+  "section": "Uhlstädt - Kahla",
+  "grade": "0-I",
+  "country": "DE"
+ },
+ {
+  "bid": "1199",
+  "river": "Saale",
+  "section": "Kahla - Jena",
+  "grade": "0-I",
+  "country": "DE"
+ },
+ {
+  "bid": "1200",
+  "river": "Saale",
+  "section": "Jena - Camburg",
+  "grade": "0-I",
+  "country": "DE"
+ },
+ {
+  "bid": "1155",
+  "river": "Ahr (Aurino)",
+  "section": "Speikboden - Sand in Taufers (Schloss)",
+  "grade": "IV-V",
+  "country": "IT"
+ },
+ {
+  "bid": "360",
+  "river": "Arzino",
+  "section": "San Francesco - Ausgang 1. Klamm",
+  "grade": "III-IV",
+  "country": "IT"
+ },
+ {
+  "bid": "359",
+  "river": "Arzino",
+  "section": "4. Canyon - Pert",
+  "grade": "III",
+  "country": "IT"
+ },
+ {
+  "bid": "834",
+  "river": "Aulella (Lucido)",
+  "section": "Monzone - Gragnola (Oberlauf)",
+  "grade": "I-III",
+  "country": "IT"
+ },
+ {
+  "bid": "835",
+  "river": "Aulella (Lucido)",
+  "section": "Gragnola - Rometta (Mittellauf)",
+  "grade": "I-III",
+  "country": "IT"
+ },
+ {
+  "bid": "681",
+  "river": "Ayasse",
+  "section": "Serquere - Hône (Wasserfälle)",
+  "grade": "V-VI",
+  "country": "IT"
+ },
+ {
+  "bid": "696",
+  "river": "Ayasse",
+  "section": "Trambesere - La Chataigne (Obere Ayasse)",
+  "grade": "IV-V",
+  "country": "IT"
+ },
+ {
+  "bid": "836",
+  "river": "Bagnone",
+  "section": "Iera - Valle (Oberlauf)",
+  "grade": "IV-VI",
+  "country": "IT"
+ },
+ {
+  "bid": "585",
+  "river": "Biscubio",
+  "section": "Brücke SS257 - Piobbico",
+  "grade": "I-II",
+  "country": "IT"
+ },
+ {
+  "bid": "912",
+  "river": "Boite",
+  "section": "Cortina - San Vito (Mittellauf)",
+  "grade": "II-IV",
+  "country": "IT"
+ },
+ {
+  "bid": "584",
+  "river": "Bosso",
+  "section": "Pianello - Secchiano",
+  "grade": "I-III",
+  "country": "IT"
+ },
+ {
+  "bid": "92",
+  "river": "Bussento",
+  "section": "Sanza - Stausee (Schlucht)",
+  "grade": "II-IV",
+  "country": "IT"
+ },
+ {
+  "bid": "93",
+  "river": "Bussento",
+  "section": "Sicili - Mündung im Meer",
+  "grade": "I-III",
+  "country": "IT"
+ },
+ {
+  "bid": "989",
+  "river": "Calore Lucano",
+  "section": "Laurino - Remolino (Laurino Klamm)",
+  "grade": "II-V",
+  "country": "IT"
+ },
+ {
+  "bid": "988",
+  "river": "Calore Lucano",
+  "section": "Remolino - Felitto (Felitto Klamm)",
+  "grade": "III-IV",
+  "country": "IT"
+ },
+ {
+  "bid": "610",
+  "river": "Candigliano",
+  "section": "Piobbico - Klamm",
+  "grade": "II-V",
+  "country": "IT"
+ },
+ {
+  "bid": "837",
+  "river": "Caorame",
+  "section": "Salgarda - Busche (Unterlauf)",
+  "grade": "II-III",
+  "country": "IT"
+ },
+ {
+  "bid": "611",
+  "river": "Chiascio",
+  "section": "Barcaccia - Pianello",
+  "grade": "I-II",
+  "country": "IT"
+ },
+ {
+  "bid": "788",
+  "river": "Chiusella",
+  "section": "Fondo - Straßenbrücke (Obere Chiusella)",
+  "grade": "IV-VI",
+  "country": "IT"
+ },
+ {
+  "bid": "586",
+  "river": "Corno",
+  "section": "Serravalle - Triponzo",
+  "grade": "I-II",
+  "country": "IT"
+ },
+ {
+  "bid": "682",
+  "river": "Dora Baltea",
+  "section": "Courmayeur - Pré-Saint-Didier",
+  "grade": "IV-VI",
+  "country": "IT"
+ },
+ {
+  "bid": "683",
+  "river": "Dora Baltea",
+  "section": "Pré-Saint-Didier - Morgex",
+  "grade": "III-IV",
+  "country": "IT"
+ },
+ {
+  "bid": "685",
+  "river": "Dora Baltea",
+  "section": "La Salle - Equilivaz",
+  "grade": "III-IV",
+  "country": "IT"
+ },
+ {
+  "bid": "684",
+  "river": "Dora Baltea",
+  "section": "Avise - Villeneuve (Inferno Canyon)",
+  "grade": "III-V",
+  "country": "IT"
+ },
+ {
+  "bid": "838",
+  "river": "Dora di La Thuile",
+  "section": "La Thuile - La Balme (Obere Schlucht)",
+  "grade": "IV-VI",
+  "country": "IT"
+ },
+ {
+  "bid": "839",
+  "river": "Dora di La Thuile",
+  "section": "La Balme - Elevaz (Mittellauf)",
+  "grade": "III-V",
+  "country": "IT"
+ },
+ {
+  "bid": "1191",
+  "river": "Egua",
+  "section": "Ferrate - Molino",
+  "grade": "V",
+  "country": "IT"
+ },
+ {
+  "bid": "1192",
+  "river": "Egua",
+  "section": "Molino - Lago",
+  "grade": "V",
+  "country": "IT"
+ },
+ {
+  "bid": "621",
+  "river": "Etsch (Adige)",
+  "section": "Laas - Göflan",
+  "grade": "III-IV",
+  "country": "IT"
+ },
+ {
+  "bid": "622",
+  "river": "Etsch (Adige)",
+  "section": "Latsch - Kastelbell (Latschander)",
+  "grade": "II-IV",
+  "country": "IT"
+ },
+ {
+  "bid": "623",
+  "river": "Etsch (Adige)",
+  "section": "Staben - Naturns (Moby Dick)",
+  "grade": "II-III",
+  "country": "IT"
+ },
+ {
+  "bid": "612",
+  "river": "Etsch (Adige)",
+  "section": "Algund - Marling (Forst)",
+  "grade": "III-IV",
+  "country": "IT"
+ },
+ {
+  "bid": "987",
+  "river": "Faraone (Mingardo)",
+  "section": "Rofrano - Alfano (Standardstrecke)",
+  "grade": "III-IV",
+  "country": "IT"
+ },
+ {
+  "bid": "660",
+  "river": "Fella",
+  "section": "Pontebba - Dogna",
+  "grade": "III-IV",
+  "country": "IT"
+ },
+ {
+  "bid": "840",
+  "river": "Frigido",
+  "section": "Forno - Canevara (Mittellauf)",
+  "grade": "III-V",
+  "country": "IT"
+ },
+ {
+  "bid": "842",
+  "river": "Germanasca",
+  "section": "Campolasalza - Plancia (Oberlauf)",
+  "grade": "IV-V",
+  "country": "IT"
+ },
+ {
+  "bid": "841",
+  "river": "Germanasca",
+  "section": "Perrero - Pomaretto (Standardstrecke)",
+  "grade": "III-V",
+  "country": "IT"
+ },
+ {
+  "bid": "744",
+  "river": "Gesso",
+  "section": "Entracque - Andonno",
+  "grade": "II-IV",
+  "country": "IT"
+ },
+ {
+  "bid": "686",
+  "river": "Grand Eyvia",
+  "section": "Cogne - Wasserableitung",
+  "grade": "III-V",
+  "country": "IT"
+ },
+ {
+  "bid": "755",
+  "river": "Gronda",
+  "section": "Wasserfall - Rassa",
+  "grade": "IV-V",
+  "country": "IT"
+ },
+ {
+  "bid": "100",
+  "river": "Lao",
+  "section": "Laino Borgo - Papasidero (Schlucht)",
+  "grade": "III-IV",
+  "country": "IT"
+ },
+ {
+  "bid": "101",
+  "river": "Lao",
+  "section": "Papasidero - Orsomarso",
+  "grade": "I-II",
+  "country": "IT"
+ },
+ {
+  "bid": "1029",
+  "river": "Maè",
+  "section": "Soffranco - Hängebrücke (Obere Klamm)",
+  "grade": "V-VI",
+  "country": "IT"
+ },
+ {
+  "bid": "495",
+  "river": "Maè",
+  "section": "Longarone - Mündung (Untere Klamm)",
+  "grade": "II-III",
+  "country": "IT"
+ },
+ {
+  "bid": "845",
+  "river": "Magra",
+  "section": "Groppodalosio - Molinello (Altissima)",
+  "grade": "IV-V",
+  "country": "IT"
+ },
+ {
+  "bid": "844",
+  "river": "Magra",
+  "section": "Molinello - Pontremoli (Waldschlucht)",
+  "grade": "II-IV",
+  "country": "IT"
+ },
+ {
+  "bid": "843",
+  "river": "Magra",
+  "section": "Pontremoli - Ponticello",
+  "grade": "I-III",
+  "country": "IT"
+ },
+ {
+  "bid": "745",
+  "river": "Maira",
+  "section": "Macra - San Damiano",
+  "grade": "I-III",
+  "country": "IT"
+ },
+ {
+  "bid": "613",
+  "river": "Metauro",
+  "section": "San Giovanni - Fermignano",
+  "grade": "I-II",
+  "country": "IT"
+ },
+ {
+  "bid": "389",
+  "river": "Mühlwalder Bach",
+  "section": "Kraftwerk - Mühlwalder See (Standardstrecke)",
+  "grade": "II-IV",
+  "country": "IT"
+ },
+ {
+  "bid": "99",
+  "river": "Noce Lucano",
+  "section": "Lauria - Parruta",
+  "grade": "III-IV",
+  "country": "IT"
+ },
+ {
+  "bid": "790",
+  "river": "Orco",
+  "section": "Noasca - Campingplatz (Oberer Orco)",
+  "grade": "IV-VI",
+  "country": "IT"
+ },
+ {
+  "bid": "791",
+  "river": "Orco",
+  "section": "Campingplatz - Casetti (Unterer Orco)",
+  "grade": "IV-V",
+  "country": "IT"
+ },
+ {
+  "bid": "846",
+  "river": "Passer",
+  "section": "Moos - Holzbrücke (Passerschlucht)",
+  "grade": "V",
+  "country": "IT"
+ },
+ {
+  "bid": "588",
+  "river": "Passer",
+  "section": "Gomion - St. Leonhard (Hinterpasseier)",
+  "grade": "III-IV",
+  "country": "IT"
+ },
+ {
+  "bid": "592",
+  "river": "Passer",
+  "section": "St.Leonhard - Kuens",
+  "grade": "II-IV",
+  "country": "IT"
+ },
+ {
+  "bid": "589",
+  "river": "Passer",
+  "section": "Quellenhof - Saltaus",
+  "grade": "II-III",
+  "country": "IT"
+ },
+ {
+  "bid": "590",
+  "river": "Passer",
+  "section": "Saltaus - Riffian",
+  "grade": "III-IV",
+  "country": "IT"
+ },
+ {
+  "bid": "587",
+  "river": "Passer",
+  "section": "Meran (Gilfklamm)",
+  "grade": "V",
+  "country": "IT"
+ },
+ {
+  "bid": "591",
+  "river": "Passer",
+  "section": "Meran (Slalomstrecke)",
+  "grade": "III-IV",
+  "country": "IT"
+ },
+ {
+  "bid": "614",
+  "river": "Piave",
+  "section": "Belluno - Ponte di Piave (Mittellauf)",
+  "grade": "I-II",
+  "country": "IT"
+ },
+ {
+  "bid": "615",
+  "river": "Piave",
+  "section": "Ponte di Piave - Lido di Jesolo (Unterlauf)",
+  "grade": "0",
+  "country": "IT"
+ },
+ {
+  "bid": "96",
+  "river": "Platano",
+  "section": "Balvano - Romagnano Stazione",
+  "grade": "II-III",
+  "country": "IT"
+ },
+ {
+  "bid": "390",
+  "river": "Reinbach",
+  "section": "Wasserfälle - Ahr (Unterer Reinbach)",
+  "grade": "III-IV",
+  "country": "IT"
+ },
+ {
+  "bid": "847",
+  "river": "Rienz",
+  "section": "Kiens - Stausee Mühlbach",
+  "grade": "I-III",
+  "country": "IT"
+ },
+ {
+  "bid": "848",
+  "river": "Rienz",
+  "section": "Mühlbach - Putzerhof (Obere Rienzschucht)",
+  "grade": "IV-V",
+  "country": "IT"
+ },
+ {
+  "bid": "849",
+  "river": "Rienz",
+  "section": "Putzerhof - Brixen (Untere Rienzschlucht)",
+  "grade": "III-IV",
+  "country": "IT"
+ },
+ {
+  "bid": "97",
+  "river": "Sele",
+  "section": "Oliveto Citra - Contursi Terme",
+  "grade": "II-IV",
+  "country": "IT"
+ },
+ {
+  "bid": "850",
+  "river": "Slizza (Gailitz)",
+  "section": "Tarvisio - Coccau (Schlucht)",
+  "grade": "III-V",
+  "country": "IT"
+ },
+ {
+  "bid": "789",
+  "river": "Soana",
+  "section": "Villanuova - Stroba (Schlucht)",
+  "grade": "IV-V",
+  "country": "IT"
+ },
+ {
+  "bid": "851",
+  "river": "Strona",
+  "section": "Strona - Omegna (Untere Schlucht)",
+  "grade": "IV-VI",
+  "country": "IT"
+ },
+ {
+  "bid": "697",
+  "river": "Stura di Ala",
+  "section": "Molette - Stura di Ala (Obere)",
+  "grade": "IV-VI",
+  "country": "IT"
+ },
+ {
+  "bid": "698",
+  "river": "Stura di Ala",
+  "section": "Kraftwerk - Chiampermotto (Untere)",
+  "grade": "V-VI",
+  "country": "IT"
+ },
+ {
+  "bid": "854",
+  "river": "Sturla",
+  "section": "Tigliolo - Borzonasca (Sturla Alto)",
+  "grade": "IV-V",
+  "country": "IT"
+ },
+ {
+  "bid": "853",
+  "river": "Sturla",
+  "section": "Barzonasca - Prati (Mittellauf)",
+  "grade": "II-III",
+  "country": "IT"
+ },
+ {
+  "bid": "792",
+  "river": "Talfer (Talvera)",
+  "section": "Bundschen - untere Schlucht (mittlere Talfer)",
+  "grade": "III-IV",
+  "country": "IT"
+ },
+ {
+  "bid": "98",
+  "river": "Tanagro",
+  "section": "Auletta - Stazione di Sicignano",
+  "grade": "II",
+  "country": "IT"
+ },
+ {
+  "bid": "855",
+  "river": "Taverone",
+  "section": "Varano - Licciana Nardi (Schlucht)",
+  "grade": "IV-V",
+  "country": "IT"
+ },
+ {
+  "bid": "1014",
+  "river": "Torre",
+  "section": "Pradielis - Tarcento (Standardstrecke)",
+  "grade": "III-IV",
+  "country": "IT"
+ },
+ {
+  "bid": "496",
+  "river": "Trebbia",
+  "section": "Marsaglia - Bobbio",
+  "grade": "II-III",
+  "country": "IT"
+ },
+ {
+  "bid": "497",
+  "river": "Trebbia",
+  "section": "Bobbio - Perino",
+  "grade": "I-II",
+  "country": "IT"
+ },
+ {
+  "bid": "687",
+  "river": "Urtier",
+  "section": "Lillaz - Cogne (Schlucht)",
+  "grade": "III-IV",
+  "country": "IT"
+ },
+ {
+  "bid": "746",
+  "river": "Vermenagna",
+  "section": "Vernante - Robilante",
+  "grade": "II-IV",
+  "country": "IT"
+ },
+ {
+  "bid": "367",
+  "river": "Averser Rhein",
+  "section": "Campsut - Innerferrera (Oberlauf)",
+  "grade": "IV-VI",
+  "country": "CH"
+ },
+ {
+  "bid": "802",
+  "river": "Calancasca",
+  "section": "Arvigo - Buseno (Standardstrecke)",
+  "grade": "III-V",
+  "country": "CH"
+ },
+ {
+  "bid": "552",
+  "river": "Chiene (Kiene)",
+  "section": "Kiental - Kien",
+  "grade": "IV-VI",
+  "country": "CH"
+ },
+ {
+  "bid": "547",
+  "river": "Chirel",
+  "section": "Horboden - Oey",
+  "grade": "IV-V",
+  "country": "CH"
+ },
+ {
+  "bid": "548",
+  "river": "Emme",
+  "section": "Bumbach - Schangnau",
+  "grade": "III-IV",
+  "country": "CH"
+ },
+ {
+  "bid": "549",
+  "river": "Emme",
+  "section": "Schangnau - Eggiwil, Räbloch",
+  "grade": "III-IV",
+  "country": "CH"
+ },
+ {
+  "bid": "550",
+  "river": "Engstlige",
+  "section": "Achseten - Frutigen",
+  "grade": "III-V",
+  "country": "CH"
+ },
+ {
+  "bid": "551",
+  "river": "Fildrich",
+  "section": "Schwenden - Horboden",
+  "grade": "II-V",
+  "country": "CH"
+ },
+ {
+  "bid": "277",
+  "river": "Glenner",
+  "section": "Uors - Illanz",
+  "grade": "III-IV",
+  "country": "CH"
+ },
+ {
+  "bid": "405",
+  "river": "Goldach",
+  "section": "Chastenloch - Achmüli (Zweibrückenstrecke)",
+  "grade": "II-IV",
+  "country": "CH"
+ },
+ {
+  "bid": "404",
+  "river": "Goldach",
+  "section": "Achmüli - Martinsbrücke (Martinsschlucht)",
+  "grade": "III-IV",
+  "country": "CH"
+ },
+ {
+  "bid": "368",
+  "river": "Hinterrhein",
+  "section": "San Bernardino Tunnel - Splügen (Oberlauf)",
+  "grade": "II-III",
+  "country": "CH"
+ },
+ {
+  "bid": "369",
+  "river": "Hinterrhein",
+  "section": "Viamala Schlucht",
+  "grade": "II-III",
+  "country": "CH"
+ },
+ {
+  "bid": "1151",
+  "river": "Hinterrhein",
+  "section": "Thusis - Reichenau",
+  "grade": "II",
+  "country": "CH"
+ },
+ {
+  "bid": "459",
+  "river": "Inn",
+  "section": "Madulain - S-chanf",
+  "grade": "I-II",
+  "country": "CH"
+ },
+ {
+  "bid": "460",
+  "river": "Inn",
+  "section": "S-chanf - Cinuos-chel (S-chanf Schlucht)",
+  "grade": "II-III",
+  "country": "CH"
+ },
+ {
+  "bid": "461",
+  "river": "Inn",
+  "section": "Cinous-chel - Zernez (Brail Schlucht)",
+  "grade": "IV-V",
+  "country": "CH"
+ },
+ {
+  "bid": "462",
+  "river": "Inn",
+  "section": "Punt Nova - Susch (Zernez Strecke)",
+  "grade": "I-III",
+  "country": "CH"
+ },
+ {
+  "bid": "463",
+  "river": "Inn",
+  "section": "Susch - Giarsun (Lavin Strecke)",
+  "grade": "II-IV",
+  "country": "CH"
+ },
+ {
+  "bid": "102",
+  "river": "Inn",
+  "section": "Lavin - Ardez (Giarsun Schlucht)",
+  "grade": "III-IV",
+  "country": "CH"
+ },
+ {
+  "bid": "103",
+  "river": "Inn",
+  "section": "Ardez - Rafteinstieg (Ardez Schlucht)",
+  "grade": "IV-V",
+  "country": "CH"
+ },
+ {
+  "bid": "1179",
+  "river": "Inn",
+  "section": "Rafteinstieg - Pradella (Scuol Strecke)",
+  "grade": "II-IV",
+  "country": "CH"
+ },
+ {
+  "bid": "644",
+  "river": "Inn",
+  "section": "Pradella - Grenze (Martina Strecke)",
+  "grade": "II-III",
+  "country": "CH"
+ },
+ {
+  "bid": "370",
+  "river": "Landwasser",
+  "section": "Bahnhof Wiesen - Filisur (Unterlauf)",
+  "grade": "III-V",
+  "country": "CH"
+ },
+ {
+  "bid": "553",
+  "river": "Lonza",
+  "section": "Kühmatt - Stausee Ferden",
+  "grade": "IV-VI",
+  "country": "CH"
+ },
+ {
+  "bid": "1159",
+  "river": "Maggia",
+  "section": "Klamm von Brontallo",
+  "grade": "VI",
+  "country": "CH"
+ },
+ {
+  "bid": "1190",
+  "river": "Maggia",
+  "section": "Gordevio - Avegno",
+  "grade": "II-III",
+  "country": "CH"
+ },
+ {
+  "bid": "1160",
+  "river": "Maggia",
+  "section": "Ponte Brolla Schlucht",
+  "grade": "II",
+  "country": "CH"
+ },
+ {
+  "bid": "1152",
+  "river": "Medelser Rhein",
+  "section": "Pardatsch Dadens - Parde (Oberer)",
+  "grade": "IV-V",
+  "country": "CH"
+ },
+ {
+  "bid": "747",
+  "river": "Medelser Rhein",
+  "section": "Parde - Curaglia (Klamm)",
+  "grade": "V",
+  "country": "CH"
+ },
+ {
+  "bid": "803",
+  "river": "Melezza",
+  "section": "Palagnedra - Golino (Centovalli Schlucht)",
+  "grade": "IV-VI",
+  "country": "CH"
+ },
+ {
+  "bid": "677",
+  "river": "Moesa",
+  "section": "Sorte - Cama",
+  "grade": "III-V",
+  "country": "CH"
+ },
+ {
+  "bid": "406",
+  "river": "Necker",
+  "section": "Vordernecker - Schwandsbrugg (Oberste)",
+  "grade": "III-IV",
+  "country": "CH"
+ },
+ {
+  "bid": "407",
+  "river": "Necker",
+  "section": "Schwandsbrugg - St. Peterzell (Obere Necker)",
+  "grade": "II-III",
+  "country": "CH"
+ },
+ {
+  "bid": "555",
+  "river": "Reuss",
+  "section": "Perlen - Bremgarten",
+  "grade": "I",
+  "country": "CH"
+ },
+ {
+  "bid": "554",
+  "river": "Reuss",
+  "section": "Bremgarten - Stilli (Aare)",
+  "grade": "I-II",
+  "country": "CH"
+ },
+ {
+  "bid": "557",
+  "river": "Rhône (Rotten)",
+  "section": "Niederwald - Fiesch (Obere Schlucht)",
+  "grade": "IV-VI",
+  "country": "CH"
+ },
+ {
+  "bid": "556",
+  "river": "Rhône (Rotten)",
+  "section": "Lax - Mörel (Untere Schlucht)",
+  "grade": "IV-V",
+  "country": "CH"
+ },
+ {
+  "bid": "679",
+  "river": "Rhône (Rotten)",
+  "section": "Leuk - Sierre",
+  "grade": "II-IV",
+  "country": "CH"
+ },
+ {
+  "bid": "1150",
+  "river": "Rhône (Rotten)",
+  "section": "St. Maurice - Genfersee",
+  "grade": "I-III",
+  "country": "CH"
+ },
+ {
+  "bid": "1180",
+  "river": "Ribo",
+  "section": "Standardstrecke (Wasserfall)",
+  "grade": "IV-V",
+  "country": "CH"
+ },
+ {
+  "bid": "805",
+  "river": "Rovana",
+  "section": "Piano di Campo - Collinasca (Standardstrecke)",
+  "grade": "IV-VI",
+  "country": "CH"
+ },
+ {
+  "bid": "558",
+  "river": "Saane (Sarine)",
+  "section": "Saanen - Rossinière",
+  "grade": "III-V",
+  "country": "CH"
+ },
+ {
+  "bid": "559",
+  "river": "Saane (Sarine)",
+  "section": "Schiffenen - Aarberg",
+  "grade": "I-II",
+  "country": "CH"
+ },
+ {
+  "bid": "560",
+  "river": "Saane (Sarine)",
+  "section": "Schiffenenstausee",
+  "grade": "0",
+  "country": "CH"
+ },
+ {
+  "bid": "561",
+  "river": "Schwarze Lütschine",
+  "section": "Lütschental - Zweilütschinen",
+  "grade": "III-IV",
+  "country": "CH"
+ },
+ {
+  "bid": "563",
+  "river": "Sense",
+  "section": "Sangerboden - Zollhaus (Kalte Sense)",
+  "grade": "III-IV",
+  "country": "CH"
+ },
+ {
+  "bid": "564",
+  "river": "Sense",
+  "section": "Zollhaus - Guggersbachbrücke",
+  "grade": "II",
+  "country": "CH"
+ },
+ {
+  "bid": "562",
+  "river": "Sense",
+  "section": "Guggersbachbrücke - Sodbachbrücke",
+  "grade": "II-III",
+  "country": "CH"
+ },
+ {
+  "bid": "371",
+  "river": "Sernf",
+  "section": "Elm - Engi",
+  "grade": "II-V",
+  "country": "CH"
+ },
+ {
+  "bid": "565",
+  "river": "Simme",
+  "section": "Boltingen - Erlenbach",
+  "grade": "II-III",
+  "country": "CH"
+ },
+ {
+  "bid": "409",
+  "river": "Sitter",
+  "section": "Appenzell - Haslen (Obere Sitterschlucht)",
+  "grade": "II-V",
+  "country": "CH"
+ },
+ {
+  "bid": "410",
+  "river": "Sitter",
+  "section": "Haslen - St. Gallen (Untere Sitterschlucht)",
+  "grade": "III-V",
+  "country": "CH"
+ },
+ {
+  "bid": "373",
+  "river": "Susasca",
+  "section": "Obere Susasca",
+  "grade": "III-V",
+  "country": "CH"
+ },
+ {
+  "bid": "412",
+  "river": "Thur",
+  "section": "Starkenbach - Stein (Oberste Thur Klammstrecke)",
+  "grade": "II-III",
+  "country": "CH"
+ },
+ {
+  "bid": "411",
+  "river": "Thur",
+  "section": "Stein - Ebnat-Kappel (Oberste Thur Schluchten)",
+  "grade": "II-V",
+  "country": "CH"
+ },
+ {
+  "bid": "372",
+  "river": "Urnäsch",
+  "section": "Zürchersmühle - Hundwiler Brücke (Obere Schlucht)",
+  "grade": "III-V",
+  "country": "CH"
+ },
+ {
+  "bid": "374",
+  "river": "Urnäsch",
+  "section": "Hundwiler Brücke - St. Gallen (Untere Schlucht)",
+  "grade": "III-IV",
+  "country": "CH"
+ },
+ {
+  "bid": "376",
+  "river": "Vallember",
+  "section": "Punt da Splü - Inn (Standardstrecke)",
+  "grade": "II-IV",
+  "country": "CH"
+ },
+ {
+  "bid": "727",
+  "river": "Valser Rhein",
+  "section": "Vals - Lunschania (Schlucht)",
+  "grade": "IV-VI",
+  "country": "CH"
+ },
+ {
+  "bid": "1181",
+  "river": "Verzasca",
+  "section": "Sonogne - Brione (Obere)",
+  "grade": "III-IV",
+  "country": "CH"
+ },
+ {
+  "bid": "1182",
+  "river": "Verzasca",
+  "section": "Brione - Aquino (Mittlere)",
+  "grade": "IV-V",
+  "country": "CH"
+ },
+ {
+  "bid": "1183",
+  "river": "Verzasca",
+  "section": "Aquino - Staustufe (Untere)",
+  "grade": "V-VI",
+  "country": "CH"
+ },
+ {
+  "bid": "375",
+  "river": "Vorderrhein",
+  "section": "Tschamut - Rueras (Oberlauf)",
+  "grade": "III-V",
+  "country": "CH"
+ },
+ {
+  "bid": "1153",
+  "river": "Vorderrhein",
+  "section": "Cumpadials - Trun",
+  "grade": "II-III",
+  "country": "CH"
+ },
+ {
+  "bid": "806",
+  "river": "Vorderrhein",
+  "section": "Rueun - Ilanz",
+  "grade": "II",
+  "country": "CH"
+ },
+ {
+  "bid": "1009",
+  "river": "Vorderrhein",
+  "section": "Ilanz - Reichenau (Flimser Schlucht)",
+  "grade": "II-III",
+  "country": "CH"
+ },
+ {
+  "bid": "566",
+  "river": "Weisse Lütschine",
+  "section": "Lauterbrunnen - Zweilütschinen",
+  "grade": "II-V",
+  "country": "CH"
+ },
+ {
+  "bid": "472",
+  "river": "Allier",
+  "section": "Chapeauroux - Pont d'Alleyras",
+  "grade": "II-III",
+  "country": "FR"
+ },
+ {
+  "bid": "473",
+  "river": "Allier",
+  "section": "Monistrol - Prades",
+  "grade": "II-IV",
+  "country": "FR"
+ },
+ {
+  "bid": "474",
+  "river": "Allier",
+  "section": "Prades - Langeac",
+  "grade": "0-III",
+  "country": "FR"
+ },
+ {
+  "bid": "475",
+  "river": "Allier",
+  "section": "Langeac - Lavoûte-Chilhac",
+  "grade": "0-II",
+  "country": "FR"
+ },
+ {
+  "bid": "568",
+  "river": "Altier",
+  "section": "Villes Basses - Stausee Villefort (Oberlauf)",
+  "grade": "II-IV",
+  "country": "FR"
+ },
+ {
+  "bid": "567",
+  "river": "Altier",
+  "section": "Villefort - Pied de Borne (Mündungsschlucht)",
+  "grade": "V-VI",
+  "country": "FR"
+ },
+ {
+  "bid": "569",
+  "river": "Ardèche",
+  "section": "Astet - Neyrac (Oberster Oberlauf)",
+  "grade": "V-VI",
+  "country": "FR"
+ },
+ {
+  "bid": "571",
+  "river": "Ardèche",
+  "section": "Neyrac - Aubenas (Oberlauf)",
+  "grade": "III-IV",
+  "country": "FR"
+ },
+ {
+  "bid": "570",
+  "river": "Ardèche",
+  "section": "Aubenas - Vogüé (Mittellauf)",
+  "grade": "III",
+  "country": "FR"
+ },
+ {
+  "bid": "477",
+  "river": "Ardèche",
+  "section": "Vogüé - Balazuc",
+  "grade": "I-II",
+  "country": "FR"
+ },
+ {
+  "bid": "476",
+  "river": "Ardèche",
+  "section": "Balazuc - Pradons",
+  "grade": "I-II",
+  "country": "FR"
+ },
+ {
+  "bid": "478",
+  "river": "Ardèche",
+  "section": "Pradons - La Dique",
+  "grade": "I-II",
+  "country": "FR"
+ },
+ {
+  "bid": "479",
+  "river": "Ardèche",
+  "section": "La Dique - Vallon",
+  "grade": "I",
+  "country": "FR"
+ },
+ {
+  "bid": "480",
+  "river": "Ardèche",
+  "section": "Vallon - Chames (Pont d'Arc)",
+  "grade": "I-II",
+  "country": "FR"
+ },
+ {
+  "bid": "481",
+  "river": "Ardèche",
+  "section": "Chames - St. Martin (Schlucht)",
+  "grade": "I-II",
+  "country": "FR"
+ },
+ {
+  "bid": "572",
+  "river": "Ardèche",
+  "section": "St. Martin - Pont St. Esprit (Unterlauf)",
+  "grade": "I",
+  "country": "FR"
+ },
+ {
+  "bid": "671",
+  "river": "Argens",
+  "section": "Bras - Châteauvert",
+  "grade": "I-III",
+  "country": "FR"
+ },
+ {
+  "bid": "672",
+  "river": "Argens",
+  "section": "Châteauvert - Correns",
+  "grade": "I-II",
+  "country": "FR"
+ },
+ {
+  "bid": "673",
+  "river": "Argens",
+  "section": "Correns - Carcès",
+  "grade": "II-III",
+  "country": "FR"
+ },
+ {
+  "bid": "670",
+  "river": "Argens",
+  "section": "Carcès - Le Muy",
+  "grade": "I-II",
+  "country": "FR"
+ },
+ {
+  "bid": "741",
+  "river": "Aveyron",
+  "section": "Monteils - Najac",
+  "grade": "I-II",
+  "country": "FR"
+ },
+ {
+  "bid": "742",
+  "river": "Aveyron",
+  "section": "St. Antonin - Penne",
+  "grade": "I",
+  "country": "FR"
+ },
+ {
+  "bid": "545",
+  "river": "Beaume",
+  "section": "Valgorge - Le Gua (Oberlauf)",
+  "grade": "IV-VI",
+  "country": "FR"
+ },
+ {
+  "bid": "544",
+  "river": "Beaume",
+  "section": "Le Gua - Joyeuse (Mittellauf)",
+  "grade": "III-IV",
+  "country": "FR"
+ },
+ {
+  "bid": "546",
+  "river": "Beaume",
+  "section": "Joyeuse - Ardèche (Untere Schlucht)",
+  "grade": "II-IV",
+  "country": "FR"
+ },
+ {
+  "bid": "543",
+  "river": "Borne",
+  "section": "Borne - St. Laurent (Oberlauf)",
+  "grade": "V-VI",
+  "country": "FR"
+ },
+ {
+  "bid": "574",
+  "river": "Borne",
+  "section": "St. Laurent - Nicoulaud (Mittellauf)",
+  "grade": "III-IV",
+  "country": "FR"
+ },
+ {
+  "bid": "573",
+  "river": "Borne",
+  "section": "Roujanel - Pied de Borne (Mündungsschlucht)",
+  "grade": "V-VI",
+  "country": "FR"
+ },
+ {
+  "bid": "450",
+  "river": "Bruche",
+  "section": "Rothau - Lutzelhouse (Obere Bruche)",
+  "grade": "II-III",
+  "country": "FR"
+ },
+ {
+  "bid": "577",
+  "river": "Chassezac",
+  "section": "Garde Guerin - Pied de Borne (Oberste Schlucht)",
+  "grade": "V-VI",
+  "country": "FR"
+ },
+ {
+  "bid": "576",
+  "river": "Chassezac",
+  "section": "Pied de Borne - Malarce Stausee (Oberlauf)",
+  "grade": "IV-V",
+  "country": "FR"
+ },
+ {
+  "bid": "575",
+  "river": "Chassezac",
+  "section": "Malarce - Marvignes (Mittellauf)",
+  "grade": "III-IV",
+  "country": "FR"
+ },
+ {
+  "bid": "482",
+  "river": "Chassezac",
+  "section": "Marvignes - Maisonneuve",
+  "grade": "I-II",
+  "country": "FR"
+ },
+ {
+  "bid": "483",
+  "river": "Clarée",
+  "section": "Plampinet - La Vachette",
+  "grade": "I-II",
+  "country": "FR"
+ },
+ {
+  "bid": "484",
+  "river": "Coulomp",
+  "section": "Annot - Var",
+  "grade": "II-III",
+  "country": "FR"
+ },
+ {
+  "bid": "451",
+  "river": "Dessoubre",
+  "section": "Rosureux - Alte Mühle (Untere Dessoubre)",
+  "grade": "I-III",
+  "country": "FR"
+ },
+ {
+  "bid": "186",
+  "river": "Doron de Bozel",
+  "section": "Brides les Bains - Salin les Thermes",
+  "grade": "III-IV",
+  "country": "FR"
+ },
+ {
+  "bid": "578",
+  "river": "Drobie",
+  "section": "Sablières - St. Mélany (Oberlauf)",
+  "grade": "IV-V",
+  "country": "FR"
+ },
+ {
+  "bid": "579",
+  "river": "Drobie",
+  "section": "St. Mélany - Beaume (Unterlauf)",
+  "grade": "II-III",
+  "country": "FR"
+ },
+ {
+  "bid": "743",
+  "river": "Drôme",
+  "section": "Die - Saillans",
+  "grade": "I-III",
+  "country": "FR"
+ },
+ {
+  "bid": "485",
+  "river": "Durance",
+  "section": "L'Argentière - St. Clément",
+  "grade": "II",
+  "country": "FR"
+ },
+ {
+  "bid": "486",
+  "river": "Durance",
+  "section": "St. Clément - Embrun",
+  "grade": "II-III",
+  "country": "FR"
+ },
+ {
+  "bid": "814",
+  "river": "Glueyre",
+  "section": "Pont de Champlovier - St. Sauveur (Unterlauf)",
+  "grade": "IV-V",
+  "country": "FR"
+ },
+ {
+  "bid": "187",
+  "river": "Gyr",
+  "section": "St. Antoine - Vallouise",
+  "grade": "IV",
+  "country": "FR"
+ },
+ {
+  "bid": "581",
+  "river": "Ibie",
+  "section": "St. Maurice - Les Salelles (Oberlauf)",
+  "grade": "II-III",
+  "country": "FR"
+ },
+ {
+  "bid": "580",
+  "river": "Ibie",
+  "section": "Les Salelles - Ardeche (Unterlauf)",
+  "grade": "II",
+  "country": "FR"
+ },
+ {
+  "bid": "189",
+  "river": "Isère",
+  "section": "Bourg-St. Maurice - Base de Loisirs",
+  "grade": "II-III",
+  "country": "FR"
+ },
+ {
+  "bid": "190",
+  "river": "Isère",
+  "section": "Base de Loisirs - Centron",
+  "grade": "III-IV",
+  "country": "FR"
+ },
+ {
+  "bid": "608",
+  "river": "Issole",
+  "section": "La Bátie - St André",
+  "grade": "II-III",
+  "country": "FR"
+ },
+ {
+  "bid": "583",
+  "river": "Ligne",
+  "section": "Uzer - Ardeche",
+  "grade": "II-III",
+  "country": "FR"
+ },
+ {
+  "bid": "582",
+  "river": "Lignon",
+  "section": "La Souche - Ardeche",
+  "grade": "III-IV",
+  "country": "FR"
+ },
+ {
+  "bid": "487",
+  "river": "Nive",
+  "section": "Ossès - Bidarray",
+  "grade": "I-III",
+  "country": "FR"
+ },
+ {
+  "bid": "488",
+  "river": "Nive",
+  "section": "Bidarray - Itxassou",
+  "grade": "I-III",
+  "country": "FR"
+ },
+ {
+  "bid": "188",
+  "river": "Onde",
+  "section": "Brücke - Vallouise",
+  "grade": "III-IV",
+  "country": "FR"
+ },
+ {
+  "bid": "1011",
+  "river": "Rivière d´Ay",
+  "section": "Brücke D221 - Sarras (Gorges de Sarras)",
+  "grade": "III-V",
+  "country": "FR"
+ },
+ {
+  "bid": "192",
+  "river": "Romanche",
+  "section": "La Grave - Staumauer",
+  "grade": "III-IV",
+  "country": "FR"
+ },
+ {
+  "bid": "489",
+  "river": "Tarn",
+  "section": "St. Enimie - La Malène",
+  "grade": "I",
+  "country": "FR"
+ },
+ {
+  "bid": "490",
+  "river": "Tarn",
+  "section": "La Malène - Pas de Souci",
+  "grade": "I-II",
+  "country": "FR"
+ },
+ {
+  "bid": "491",
+  "river": "Tarn",
+  "section": "Les Vignes - Le Rozier",
+  "grade": "I-II",
+  "country": "FR"
+ },
+ {
+  "bid": "452",
+  "river": "Thur (Ill)",
+  "section": "Cernay - Pulversheim (Wehrstrecke)",
+  "grade": "II-III",
+  "country": "FR"
+ },
+ {
+  "bid": "453",
+  "river": "Truyere",
+  "section": "St. Leger - Chaliers (Schlucht)",
+  "grade": "II-IV",
+  "country": "FR"
+ },
+ {
+  "bid": "200",
+  "river": "Ubaye",
+  "section": "Le Thuiles - Le Martinet",
+  "grade": "III-IV",
+  "country": "FR"
+ },
+ {
+  "bid": "201",
+  "river": "Ubaye",
+  "section": "Le Martinet - Le Lauzet",
+  "grade": "III-IV",
+  "country": "FR"
+ },
+ {
+  "bid": "816",
+  "river": "Ubaye",
+  "section": "Le Lauzet - Stausee (Royalschlucht)",
+  "grade": "IV-VI",
+  "country": "FR"
+ },
+ {
+  "bid": "492",
+  "river": "Var",
+  "section": "Guillaumes - Daluis (Gorges de Daluis)",
+  "grade": "II-III",
+  "country": "FR"
+ },
+ {
+  "bid": "193",
+  "river": "Vénéon",
+  "section": "La Berarde - Champhorent",
+  "grade": "IV-V",
+  "country": "FR"
+ },
+ {
+  "bid": "817",
+  "river": "Vénéon",
+  "section": "Le Clot - St. Christophe",
+  "grade": "IV-VI",
+  "country": "FR"
+ },
+ {
+  "bid": "680",
+  "river": "Vénéon",
+  "section": "Bourg d'Arud - Les Ougiers (Unterer Vénéon)",
+  "grade": "III-V",
+  "country": "FR"
+ },
+ {
+  "bid": "493",
+  "river": "Verdon",
+  "section": "Beauvezer - Vauclause",
+  "grade": "II-III",
+  "country": "FR"
+ },
+ {
+  "bid": "182",
+  "river": "Verdon",
+  "section": "Carajuan - Stausee (Grand Canyon du Verdon)",
+  "grade": "III-V",
+  "country": "FR"
+ },
+ {
+  "bid": "494",
+  "river": "Vésubie",
+  "section": "St. Jean - Pont du Cros (Standardstrecke)",
+  "grade": "II-IV",
+  "country": "FR"
+ },
+ {
+  "bid": "449",
+  "river": "Zinsel du Nord",
+  "section": "Griesbach - Schweighouse (Untere Zinsel)",
+  "grade": "0",
+  "country": "FR"
+ }
+]

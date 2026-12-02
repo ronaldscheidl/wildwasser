@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-02T06:27:28Z",
+  "generatedAt": "2026-12-02T06:47:22Z",
   "sections": 2802,
   "byCountry": {
     "CH": 313,
@@ -85,5 +85,9 @@
     "unitMatch": 58,
     "medianKm": 3.1,
     "p90Km": 12.8
+  },
+  "lfcLinks": {
+    "linked": 93,
+    "multiple": 7
   }
 }

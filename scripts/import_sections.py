@@ -853,6 +853,103 @@ def borrow_ooe_coordinates(gauges: list[dict]) -> None:
             gauge["lon"] = same[0]["lon"]
 
 
+def squash_name(value: str) -> str:
+    return re.sub(r"(.)\1+", r"\1", norm_token(value))
+
+
+def name_parts(value: str) -> tuple[set[str], set[str]]:
+    parens = re.findall(r"\(([^)]+)\)", value)
+    base = re.sub(r"\([^)]*\)", " ", value)
+    nick: list[str] = []
+    ends: list[str] = []
+    for part in parens:
+        (ends if re.search(r"[-–—]", part) else nick).append(part)
+    if re.search(r"[-–—]", base):
+        ends.append(base)
+    else:
+        nick.append(base)
+    nick_tokens = {token for token in (squash_name(part) for part in nick) if len(token) >= 6}
+    end_tokens: set[str] = set()
+    for block in ends:
+        for piece in re.split(r"\s*[-–—/]\s*", block):
+            token = squash_name(piece)
+            for prefix in ("bahnhof", "gasthaus", "camping", "brucke", "kraftwerk"):
+                if token.startswith(prefix) and len(token) > len(prefix) + 3:
+                    token = token[len(prefix) :]
+            if len(token) >= 5:
+                end_tokens.add(token)
+    return nick_tokens, end_tokens
+
+
+def names_close(left: str, right: str) -> bool:
+    if left == right or left in right or right in left:
+        return True
+    return len(left) >= 8 and len(right) >= 8 and left[:7] == right[:7]
+
+
+def description_score(section: dict, entry: dict) -> int:
+    nick_left, end_left = name_parts(section["name"])
+    nick_right, end_right = name_parts(entry["section"])
+    nick = 0
+    for left in nick_left:
+        for right in nick_right:
+            if names_close(left, right):
+                nick = max(nick, min(len(left), len(right)))
+    shared_ends = 0
+    for left in end_left:
+        if any(names_close(left, right) for right in end_right):
+            shared_ends += 1
+    if nick >= 6:
+        return 80 + min(20, nick)
+    if shared_ends >= 2:
+        return 70 + shared_ends
+    return 0
+
+
+def load_lfc_index() -> list[dict]:
+    path = SOURCE / "lfc_index.json"
+    if not path.exists():
+        print("keine LFC-Linkliste, Beschreibungen von kajak.at/LFC werden nicht ergänzt", flush=True)
+        return []
+    return json.loads(path.read_text())
+
+
+def attach_description_links(sections: list[dict]) -> dict:
+    entries = [entry for entry in load_lfc_index() if entry.get("country") in COUNTRIES and entry.get("bid")]
+    by_river: dict[tuple[str, str], list[dict]] = defaultdict(list)
+    for entry in entries:
+        for alias in alias_set(entry.get("river")):
+            by_river[(entry["country"], alias)].append(entry)
+    linked = 0
+    multi = 0
+    for section in sections:
+        found: list[tuple[int, dict]] = []
+        seen: set[str] = set()
+        for alias in alias_set(section["river"]):
+            for entry in by_river.get((section["country"], alias), []):
+                if entry["bid"] in seen:
+                    continue
+                seen.add(entry["bid"])
+                score = description_score(section, entry)
+                if score:
+                    found.append((score, entry))
+        if not found:
+            continue
+        found.sort(key=lambda item: -item[0])
+        best = found[0][0]
+        chosen = [entry for score, entry in found if score >= max(80, best - 5)][:3]
+        if not chosen:
+            continue
+        links = section.setdefault("links", [])
+        for entry in chosen:
+            add_link(links, f"LFC: {entry['section']}", f"https://lfc.at/fluesse.php?bid={entry['bid']}")
+        linked += 1
+        if len(chosen) > 1:
+            multi += 1
+    print(f"LFC-Beschreibungen verlinkt: {linked}, davon mehrere: {multi}", flush=True)
+    return {"linked": linked, "multiple": multi}
+
+
 def assign_gauges(sections: list[dict], gauges: list[dict]) -> dict:
     by_alias: dict[str, list[dict]] = defaultdict(list)
     for gauge in gauges:
@@ -1127,6 +1224,7 @@ def main() -> int:
     osm_report["countryFix"] = {"sectionsChanged": changed, "sectionsDropped": dropped_country, "poisChanged": poi_changed, "poisDropped": poi_dropped}
     osm_kept, dropped = dedupe_osm(osm_rows, base)
     sections = base + osm_kept
+    lfc_stats = attach_description_links(sections)
     gauges = fetch_gauges(args.offline)
     gauge_stats = assign_gauges(sections, gauges)
     by_country = Counter(section["country"] for section in sections)
@@ -1146,6 +1244,7 @@ def main() -> int:
         "osm": osm_report,
         "gaugesLocated": len(gauges),
         "gaugeMatch": gauge_stats,
+        "lfcLinks": lfc_stats,
     }
     write_outputs(sections, pois, stats)
     upsert_supabase(sections, pois, gauges)
